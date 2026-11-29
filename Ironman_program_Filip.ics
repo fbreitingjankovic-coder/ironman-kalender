@@ -21,7 +21,8 @@ RRULE:FREQ=YEARLY;BYMONTH=10;BYDAY=-1SU
 END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
-UID:2026-08-25-tue_bike_test-6ba9dde5-0f31-5bed-8c30-7c8d42d00c2b@ironman-filip
+UID:2026-08-25-tue_bike_test-6ba9dde5-0f31-5bed-8c30-7c8d42d00c2b@ironman-f
+ ilip
 DTSTAMP:20261108T221447Z
 DTSTART;TZID=Europe/Copenhagen:20260825T173000
 DTEND;TZID=Europe/Copenhagen:20260825T183000
@@ -34,7 +35,8 @@ DESCRIPTION:20 min opvarmning inkl. 3x3 min stigende. Herefter 20 min all-o
  - ERG-mode låser watten fast og giver derfor et misvisende testresultat.
 END:VEVENT
 BEGIN:VEVENT
-UID:2026-08-26-wed_swim_test-68514a3a-de03-5b54-8195-26786a9d1099@ironman-filip
+UID:2026-08-26-wed_swim_test-68514a3a-de03-5b54-8195-26786a9d1099@ironman-f
+ ilip
 DTSTAMP:20261108T221447Z
 DTSTART;TZID=Europe/Copenhagen:20260826T063000
 DTEND;TZID=Europe/Copenhagen:20260826T071500
@@ -78,7 +80,8 @@ DESCRIPTION:7 km i et stille\, roligt tempo (Z1-Z2\, ca. 36 min). Ren grund
  træning/restitution mellem de hårdere løbepas - ingen fartleg.
 END:VEVENT
 BEGIN:VEVENT
-UID:2026-08-31-mon_strength-161763b8-c52b-5997-9a75-8ad5d8d557dc@ironman-filip
+UID:2026-08-31-mon_strength-161763b8-c52b-5997-9a75-8ad5d8d557dc@ironman-fi
+ lip
 DTSTAMP:20261108T221447Z
 DTSTART;TZID=Europe/Copenhagen:20260831T180000
 DTEND;TZID=Europe/Copenhagen:20260831T181600
@@ -110,6 +113,16 @@ DESCRIPTION:22 min i alt. Opvarmning 200m rolig. Drillserie: 6x50m catch-up
  rolig->hurtig) m. 20s pause. Afslut med 200m nedjog i roligt tempo.
 END:VEVENT
 BEGIN:VEVENT
+UID:2026-09-03-thu_run-b1af195e-2c95-585a-8376-349656f41d8c@ironman-filip
+DTSTAMP:20261108T221447Z
+DTSTART;TZID=Europe/Copenhagen:20260903T063000
+DTEND;TZID=Europe/Copenhagen:20260903T070000
+SUMMARY:Løb: Løb – Let progressiv (uge 1)
+DESCRIPTION:6.0 km i alt (ca. 30 min). Rolig Z2\, de sidste 10 min gradvist
+  op mod Z3-tempo. Fokus på at vænne benene til kvalitet\, ikke på at kn
+ okle.
+END:VEVENT
+BEGIN:VEVENT
 UID:2026-09-03-thu_bike-9d43b02d-c75c-559f-aa37-bdb021e95a11@ironman-filip
 DTSTAMP:20261108T221447Z
 DTSTART;TZID=Europe/Copenhagen:20260903T173000
@@ -120,16 +133,6 @@ DESCRIPTION:25 min i alt. Opvarmning 10-15 min stigende. Hovedsæt: 6x3 min
  ten i Z1-Z2. Indendørs på Zwift (Wahoo Kickr Core\, ERG-mode) - sæt wat
  tmålene herover direkte som et custom ERG-workout. Hold kadencen på din 
  Garmin RPM-sensor omkring 85-95 rpm.
-END:VEVENT
-BEGIN:VEVENT
-UID:2026-09-03-thu_run-b1af195e-2c95-585a-8376-349656f41d8c@ironman-filip
-DTSTAMP:20261108T221447Z
-DTSTART;TZID=Europe/Copenhagen:20260903T063000
-DTEND;TZID=Europe/Copenhagen:20260903T070000
-SUMMARY:Løb: Løb – Let progressiv (uge 1)
-DESCRIPTION:6.0 km i alt (ca. 30 min). Rolig Z2\, de sidste 10 min gradvist
-  op mod Z3-tempo. Fokus på at vænne benene til kvalitet\, ikke på at kn
- okle.
 END:VEVENT
 BEGIN:VEVENT
 UID:2026-09-04-fri_swim-7fd594ee-5f41-5718-a2f5-1691d8ae91a6@ironman-filip
@@ -173,7 +176,8 @@ DESCRIPTION:7 km i et stille\, roligt tempo (Z1-Z2\, ca. 36 min). Ren grund
  træning/restitution mellem de hårdere løbepas - ingen fartleg.
 END:VEVENT
 BEGIN:VEVENT
-UID:2026-09-07-mon_strength-273f97d1-576a-565d-8496-82917172e03d@ironman-filip
+UID:2026-09-07-mon_strength-273f97d1-576a-565d-8496-82917172e03d@ironman-fi
+ lip
 DTSTAMP:20261108T221447Z
 DTSTART;TZID=Europe/Copenhagen:20260907T180000
 DTEND;TZID=Europe/Copenhagen:20260907T181600
@@ -205,6 +209,16 @@ DESCRIPTION:22 min i alt. Opvarmning 200m rolig. Drillserie: 6x50m catch-up
  rolig->hurtig) m. 20s pause. Afslut med 200m nedjog i roligt tempo.
 END:VEVENT
 BEGIN:VEVENT
+UID:2026-09-10-thu_run-e6c966b0-7b1d-5778-9ef3-272852e52b84@ironman-filip
+DTSTAMP:20261108T221447Z
+DTSTART;TZID=Europe/Copenhagen:20260910T063000
+DTEND;TZID=Europe/Copenhagen:20260910T070000
+SUMMARY:Løb: Løb – Let progressiv (uge 2)
+DESCRIPTION:6.0 km i alt (ca. 30 min). Rolig Z2\, de sidste 10 min gradvist
+  op mod Z3-tempo. Fokus på at vænne benene til kvalitet\, ikke på at kn
+ okle.
+END:VEVENT
+BEGIN:VEVENT
 UID:2026-09-10-thu_bike-1645b414-e884-568e-bd34-0c4e6704d43a@ironman-filip
 DTSTAMP:20261108T221447Z
 DTSTART;TZID=Europe/Copenhagen:20260910T173000
@@ -215,16 +229,6 @@ DESCRIPTION:25 min i alt. Opvarmning 10-15 min stigende. Hovedsæt: 6x3 min
  ten i Z1-Z2. Indendørs på Zwift (Wahoo Kickr Core\, ERG-mode) - sæt wat
  tmålene herover direkte som et custom ERG-workout. Hold kadencen på din 
  Garmin RPM-sensor omkring 85-95 rpm.
-END:VEVENT
-BEGIN:VEVENT
-UID:2026-09-10-thu_run-e6c966b0-7b1d-5778-9ef3-272852e52b84@ironman-filip
-DTSTAMP:20261108T221447Z
-DTSTART;TZID=Europe/Copenhagen:20260910T063000
-DTEND;TZID=Europe/Copenhagen:20260910T070000
-SUMMARY:Løb: Løb – Let progressiv (uge 2)
-DESCRIPTION:6.0 km i alt (ca. 30 min). Rolig Z2\, de sidste 10 min gradvist
-  op mod Z3-tempo. Fokus på at vænne benene til kvalitet\, ikke på at kn
- okle.
 END:VEVENT
 BEGIN:VEVENT
 UID:2026-09-11-fri_swim-fcdc33c9-ec5b-5a27-8d68-7c9810af5136@ironman-filip
@@ -268,7 +272,8 @@ DESCRIPTION:7 km i et stille\, roligt tempo (Z1-Z2\, ca. 36 min). Ren grund
  træning/restitution mellem de hårdere løbepas - ingen fartleg.
 END:VEVENT
 BEGIN:VEVENT
-UID:2026-09-14-mon_strength-bee778f2-6fe6-510f-a58f-b62a5a693294@ironman-filip
+UID:2026-09-14-mon_strength-bee778f2-6fe6-510f-a58f-b62a5a693294@ironman-fi
+ lip
 DTSTAMP:20261108T221447Z
 DTSTART;TZID=Europe/Copenhagen:20260914T180000
 DTEND;TZID=Europe/Copenhagen:20260914T181700
@@ -300,6 +305,16 @@ DESCRIPTION:22 min i alt. Opvarmning 200m rolig. Drillserie: 6x50m catch-up
  rolig->hurtig) m. 20s pause. Afslut med 200m nedjog i roligt tempo.
 END:VEVENT
 BEGIN:VEVENT
+UID:2026-09-17-thu_run-36d0e4a6-b913-577d-9007-e8f24b4d61ca@ironman-filip
+DTSTAMP:20261108T221447Z
+DTSTART;TZID=Europe/Copenhagen:20260917T063000
+DTEND;TZID=Europe/Copenhagen:20260917T070000
+SUMMARY:Løb: Løb – Let progressiv (uge 3)
+DESCRIPTION:6.0 km i alt (ca. 30 min). Rolig Z2\, de sidste 10 min gradvist
+  op mod Z3-tempo. Fokus på at vænne benene til kvalitet\, ikke på at kn
+ okle.
+END:VEVENT
+BEGIN:VEVENT
 UID:2026-09-17-thu_bike-55de4c67-26e4-59c9-92cc-604e68957b74@ironman-filip
 DTSTAMP:20261108T221447Z
 DTSTART;TZID=Europe/Copenhagen:20260917T173000
@@ -310,16 +325,6 @@ DESCRIPTION:25 min i alt. Opvarmning 10-15 min stigende. Hovedsæt: 6x3 min
  ten i Z1-Z2. Indendørs på Zwift (Wahoo Kickr Core\, ERG-mode) - sæt wat
  tmålene herover direkte som et custom ERG-workout. Hold kadencen på din 
  Garmin RPM-sensor omkring 85-95 rpm.
-END:VEVENT
-BEGIN:VEVENT
-UID:2026-09-17-thu_run-36d0e4a6-b913-577d-9007-e8f24b4d61ca@ironman-filip
-DTSTAMP:20261108T221447Z
-DTSTART;TZID=Europe/Copenhagen:20260917T063000
-DTEND;TZID=Europe/Copenhagen:20260917T070000
-SUMMARY:Løb: Løb – Let progressiv (uge 3)
-DESCRIPTION:6.0 km i alt (ca. 30 min). Rolig Z2\, de sidste 10 min gradvist
-  op mod Z3-tempo. Fokus på at vænne benene til kvalitet\, ikke på at kn
- okle.
 END:VEVENT
 BEGIN:VEVENT
 UID:2026-09-18-fri_swim-8d1ddcbe-222d-5e6b-880e-2e64dde58700@ironman-filip
@@ -363,7 +368,8 @@ DESCRIPTION:5 km i et stille\, roligt tempo (Z1-Z2\, ca. 26 min). Ren grund
  træning/restitution mellem de hårdere løbepas - ingen fartleg.
 END:VEVENT
 BEGIN:VEVENT
-UID:2026-09-21-mon_strength-0a95bbbf-d88c-52b8-8880-9a5f9458205d@ironman-filip
+UID:2026-09-21-mon_strength-0a95bbbf-d88c-52b8-8880-9a5f9458205d@ironman-fi
+ lip
 DTSTAMP:20261108T221447Z
 DTSTART;TZID=Europe/Copenhagen:20260921T180000
 DTEND;TZID=Europe/Copenhagen:20260921T181200
@@ -373,7 +379,8 @@ DESCRIPTION:12 min. Grundlæggende helkrops-styrke: squats\, lunges\, plank
  ning). Lav vægt\, høj kvalitet.
 END:VEVENT
 BEGIN:VEVENT
-UID:2026-09-22-tue_bike_test-ce3ae9bd-afb2-508b-b355-698e9d95769d@ironman-filip
+UID:2026-09-22-tue_bike_test-ce3ae9bd-afb2-508b-b355-698e9d95769d@ironman-f
+ ilip
 DTSTAMP:20261108T221447Z
 DTSTART;TZID=Europe/Copenhagen:20260922T173000
 DTEND;TZID=Europe/Copenhagen:20260922T183000
@@ -386,7 +393,8 @@ DESCRIPTION:20 min opvarmning inkl. 3x3 min stigende. Herefter 20 min all-o
  - ERG-mode låser watten fast og giver derfor et misvisende testresultat.
 END:VEVENT
 BEGIN:VEVENT
-UID:2026-09-23-wed_swim_test-6d0de852-bdbb-52b7-9945-cdfaebf5e143@ironman-filip
+UID:2026-09-23-wed_swim_test-6d0de852-bdbb-52b7-9945-cdfaebf5e143@ironman-f
+ ilip
 DTSTAMP:20261108T221447Z
 DTSTART;TZID=Europe/Copenhagen:20260923T063000
 DTEND;TZID=Europe/Copenhagen:20260923T071500
@@ -395,6 +403,16 @@ DESCRIPTION:Opvarmning 300-400m. Svøm 400m all-out (noter tid)\, 5-8 min p
  ause\, svøm 200m all-out (noter tid). CSS-pace = (400m-tid − 200m-tid) 
  / (400 − 200) × 100. Brug resultatet til at sætte svømmezoner for næ
  ste blok.
+END:VEVENT
+BEGIN:VEVENT
+UID:2026-09-24-thu_run-1757ad6f-b3bc-5184-aa0a-7fb610c9e150@ironman-filip
+DTSTAMP:20261108T221447Z
+DTSTART;TZID=Europe/Copenhagen:20260924T063000
+DTEND;TZID=Europe/Copenhagen:20260924T065500
+SUMMARY:Løb: Løb – Let progressiv (uge 4)
+DESCRIPTION:4.0 km i alt (ca. 25 min). Rolig Z2\, de sidste 10 min gradvist
+  op mod Z3-tempo. Fokus på at vænne benene til kvalitet\, ikke på at kn
+ okle.
 END:VEVENT
 BEGIN:VEVENT
 UID:2026-09-24-thu_bike-3942958f-5f67-5e7e-b78b-a11d54816095@ironman-filip
@@ -407,16 +425,6 @@ DESCRIPTION:25 min i alt. Opvarmning 10-15 min stigende. Hovedsæt: 6x3 min
  ten i Z1-Z2. Indendørs på Zwift (Wahoo Kickr Core\, ERG-mode) - sæt wat
  tmålene herover direkte som et custom ERG-workout. Hold kadencen på din 
  Garmin RPM-sensor omkring 85-95 rpm.
-END:VEVENT
-BEGIN:VEVENT
-UID:2026-09-24-thu_run-1757ad6f-b3bc-5184-aa0a-7fb610c9e150@ironman-filip
-DTSTAMP:20261108T221447Z
-DTSTART;TZID=Europe/Copenhagen:20260924T063000
-DTEND;TZID=Europe/Copenhagen:20260924T065500
-SUMMARY:Løb: Løb – Let progressiv (uge 4)
-DESCRIPTION:4.0 km i alt (ca. 25 min). Rolig Z2\, de sidste 10 min gradvist
-  op mod Z3-tempo. Fokus på at vænne benene til kvalitet\, ikke på at kn
- okle.
 END:VEVENT
 BEGIN:VEVENT
 UID:2026-09-26-sat_run-1e8bfdbc-5d71-59b6-a252-bdc3de362b3a@ironman-filip
@@ -449,7 +457,8 @@ DESCRIPTION:7 km i et stille\, roligt tempo (Z1-Z2\, ca. 36 min). Ren grund
  træning/restitution mellem de hårdere løbepas - ingen fartleg.
 END:VEVENT
 BEGIN:VEVENT
-UID:2026-09-28-mon_strength-81fa2428-5220-5e57-b6d7-a4368dc2f159@ironman-filip
+UID:2026-09-28-mon_strength-81fa2428-5220-5e57-b6d7-a4368dc2f159@ironman-fi
+ lip
 DTSTAMP:20261108T221447Z
 DTSTART;TZID=Europe/Copenhagen:20260928T180000
 DTEND;TZID=Europe/Copenhagen:20260928T181800
@@ -481,6 +490,16 @@ DESCRIPTION:22 min i alt. Opvarmning 200m rolig. Drillserie: 6x50m catch-up
  rolig->hurtig) m. 20s pause. Afslut med 200m nedjog i roligt tempo.
 END:VEVENT
 BEGIN:VEVENT
+UID:2026-10-01-thu_run-0be9ba0e-d72b-50d7-b135-43c6cd1334ad@ironman-filip
+DTSTAMP:20261108T221447Z
+DTSTART;TZID=Europe/Copenhagen:20261001T063000
+DTEND;TZID=Europe/Copenhagen:20261001T070200
+SUMMARY:Løb: Løb – Let progressiv (uge 5)
+DESCRIPTION:6.5 km i alt (ca. 32 min). Rolig Z2\, de sidste 10 min gradvist
+  op mod Z3-tempo. Fokus på at vænne benene til kvalitet\, ikke på at kn
+ okle.
+END:VEVENT
+BEGIN:VEVENT
 UID:2026-10-01-thu_bike-084786f0-e915-500b-afec-857fd5748aff@ironman-filip
 DTSTAMP:20261108T221447Z
 DTSTART;TZID=Europe/Copenhagen:20261001T173000
@@ -491,16 +510,6 @@ DESCRIPTION:25 min i alt. Opvarmning 10-15 min stigende. Hovedsæt: 6x3 min
  ten i Z1-Z2. Indendørs på Zwift (Wahoo Kickr Core\, ERG-mode) - sæt wat
  tmålene herover direkte som et custom ERG-workout. Hold kadencen på din 
  Garmin RPM-sensor omkring 85-95 rpm.
-END:VEVENT
-BEGIN:VEVENT
-UID:2026-10-01-thu_run-0be9ba0e-d72b-50d7-b135-43c6cd1334ad@ironman-filip
-DTSTAMP:20261108T221447Z
-DTSTART;TZID=Europe/Copenhagen:20261001T063000
-DTEND;TZID=Europe/Copenhagen:20261001T070200
-SUMMARY:Løb: Løb – Let progressiv (uge 5)
-DESCRIPTION:6.5 km i alt (ca. 32 min). Rolig Z2\, de sidste 10 min gradvist
-  op mod Z3-tempo. Fokus på at vænne benene til kvalitet\, ikke på at kn
- okle.
 END:VEVENT
 BEGIN:VEVENT
 UID:2026-10-02-fri_swim-305486d0-0989-5a78-a440-7ab3bd0e904c@ironman-filip
@@ -544,7 +553,8 @@ DESCRIPTION:7 km i et stille\, roligt tempo (Z1-Z2\, ca. 36 min). Ren grund
  træning/restitution mellem de hårdere løbepas - ingen fartleg.
 END:VEVENT
 BEGIN:VEVENT
-UID:2026-10-05-mon_strength-20c4cf50-5bdb-589a-bf48-2c15971e9852@ironman-filip
+UID:2026-10-05-mon_strength-20c4cf50-5bdb-589a-bf48-2c15971e9852@ironman-fi
+ lip
 DTSTAMP:20261108T221447Z
 DTSTART;TZID=Europe/Copenhagen:20261005T180000
 DTEND;TZID=Europe/Copenhagen:20261005T181900
@@ -564,6 +574,16 @@ DESCRIPTION:22 min i alt. Opvarmning 200m rolig. Drillserie: 6x50m catch-up
  rolig->hurtig) m. 20s pause. Afslut med 200m nedjog i roligt tempo.
 END:VEVENT
 BEGIN:VEVENT
+UID:2026-10-08-thu_run-b2a0bd5e-dda7-5cce-963e-8c46b63c644e@ironman-filip
+DTSTAMP:20261108T221447Z
+DTSTART;TZID=Europe/Copenhagen:20261008T063000
+DTEND;TZID=Europe/Copenhagen:20261008T070200
+SUMMARY:Løb: Løb – Let progressiv (uge 6)
+DESCRIPTION:6.5 km i alt (ca. 32 min). Rolig Z2\, de sidste 10 min gradvist
+  op mod Z3-tempo. Fokus på at vænne benene til kvalitet\, ikke på at kn
+ okle.
+END:VEVENT
+BEGIN:VEVENT
 UID:2026-10-08-thu_bike-8b4b281a-7b86-5812-bb62-7c50db7f4582@ironman-filip
 DTSTAMP:20261108T221447Z
 DTSTART;TZID=Europe/Copenhagen:20261008T173000
@@ -574,16 +594,6 @@ DESCRIPTION:25 min i alt. Opvarmning 10-15 min stigende. Hovedsæt: 6x3 min
  ten i Z1-Z2. Indendørs på Zwift (Wahoo Kickr Core\, ERG-mode) - sæt wat
  tmålene herover direkte som et custom ERG-workout. Hold kadencen på din 
  Garmin RPM-sensor omkring 85-95 rpm.
-END:VEVENT
-BEGIN:VEVENT
-UID:2026-10-08-thu_run-b2a0bd5e-dda7-5cce-963e-8c46b63c644e@ironman-filip
-DTSTAMP:20261108T221447Z
-DTSTART;TZID=Europe/Copenhagen:20261008T063000
-DTEND;TZID=Europe/Copenhagen:20261008T070200
-SUMMARY:Løb: Løb – Let progressiv (uge 6)
-DESCRIPTION:6.5 km i alt (ca. 32 min). Rolig Z2\, de sidste 10 min gradvist
-  op mod Z3-tempo. Fokus på at vænne benene til kvalitet\, ikke på at kn
- okle.
 END:VEVENT
 BEGIN:VEVENT
 UID:2026-10-09-fri_swim-e34d953e-8fcd-5894-b10a-0ca3188b7fda@ironman-filip
@@ -627,7 +637,8 @@ DESCRIPTION:7 km i et stille\, roligt tempo (Z1-Z2\, ca. 36 min). Ren grund
  træning/restitution mellem de hårdere løbepas - ingen fartleg.
 END:VEVENT
 BEGIN:VEVENT
-UID:2026-10-12-mon_strength-e6f4fc95-6707-5db0-b595-effe8339e94f@ironman-filip
+UID:2026-10-12-mon_strength-e6f4fc95-6707-5db0-b595-effe8339e94f@ironman-fi
+ lip
 DTSTAMP:20261108T221447Z
 DTSTART;TZID=Europe/Copenhagen:20261012T180000
 DTEND;TZID=Europe/Copenhagen:20261012T181900
@@ -659,6 +670,16 @@ DESCRIPTION:22 min i alt. Opvarmning 200m rolig. Drillserie: 6x50m catch-up
  rolig->hurtig) m. 20s pause. Afslut med 200m nedjog i roligt tempo.
 END:VEVENT
 BEGIN:VEVENT
+UID:2026-10-15-thu_run-b2421097-3142-5460-b2e3-3d2d943d60f2@ironman-filip
+DTSTAMP:20261108T221447Z
+DTSTART;TZID=Europe/Copenhagen:20261015T063000
+DTEND;TZID=Europe/Copenhagen:20261015T070200
+SUMMARY:Løb: Løb – Let progressiv (uge 7)
+DESCRIPTION:6.5 km i alt (ca. 32 min). Rolig Z2\, de sidste 10 min gradvist
+  op mod Z3-tempo. Fokus på at vænne benene til kvalitet\, ikke på at kn
+ okle.
+END:VEVENT
+BEGIN:VEVENT
 UID:2026-10-15-thu_bike-d4db1a96-6322-5af5-86b0-0b63b20c1550@ironman-filip
 DTSTAMP:20261108T221447Z
 DTSTART;TZID=Europe/Copenhagen:20261015T173000
@@ -669,16 +690,6 @@ DESCRIPTION:25 min i alt. Opvarmning 10-15 min stigende. Hovedsæt: 6x3 min
  ten i Z1-Z2. Indendørs på Zwift (Wahoo Kickr Core\, ERG-mode) - sæt wat
  tmålene herover direkte som et custom ERG-workout. Hold kadencen på din 
  Garmin RPM-sensor omkring 85-95 rpm.
-END:VEVENT
-BEGIN:VEVENT
-UID:2026-10-15-thu_run-b2421097-3142-5460-b2e3-3d2d943d60f2@ironman-filip
-DTSTAMP:20261108T221447Z
-DTSTART;TZID=Europe/Copenhagen:20261015T063000
-DTEND;TZID=Europe/Copenhagen:20261015T070200
-SUMMARY:Løb: Løb – Let progressiv (uge 7)
-DESCRIPTION:6.5 km i alt (ca. 32 min). Rolig Z2\, de sidste 10 min gradvist
-  op mod Z3-tempo. Fokus på at vænne benene til kvalitet\, ikke på at kn
- okle.
 END:VEVENT
 BEGIN:VEVENT
 UID:2026-10-16-fri_swim-acea5c25-df40-56e8-9f41-f370ff7dd66d@ironman-filip
@@ -722,7 +733,8 @@ DESCRIPTION:5 km i et stille\, roligt tempo (Z1-Z2\, ca. 26 min). Ren grund
  træning/restitution mellem de hårdere løbepas - ingen fartleg.
 END:VEVENT
 BEGIN:VEVENT
-UID:2026-10-19-mon_strength-4f0c08ea-9756-58e7-b817-3545f65b6901@ironman-filip
+UID:2026-10-19-mon_strength-4f0c08ea-9756-58e7-b817-3545f65b6901@ironman-fi
+ lip
 DTSTAMP:20261108T221447Z
 DTSTART;TZID=Europe/Copenhagen:20261019T180000
 DTEND;TZID=Europe/Copenhagen:20261019T181400
@@ -754,6 +766,16 @@ DESCRIPTION:40 min i alt. Opvarmning 200m rolig. Drillserie: 6x50m catch-up
  rolig->hurtig) m. 20s pause. Afslut med 200m nedjog i roligt tempo.
 END:VEVENT
 BEGIN:VEVENT
+UID:2026-10-22-thu_run-24ff8062-0f27-5822-985f-0a8250a478ed@ironman-filip
+DTSTAMP:20261108T221447Z
+DTSTART;TZID=Europe/Copenhagen:20261022T063000
+DTEND;TZID=Europe/Copenhagen:20261022T065500
+SUMMARY:Løb: Løb – Let progressiv (uge 8)
+DESCRIPTION:4.5 km i alt (ca. 25 min). Rolig Z2\, de sidste 10 min gradvist
+  op mod Z3-tempo. Fokus på at vænne benene til kvalitet\, ikke på at kn
+ okle.
+END:VEVENT
+BEGIN:VEVENT
 UID:2026-10-22-thu_bike-1d3c99a2-59b5-54aa-b467-282402719ad4@ironman-filip
 DTSTAMP:20261108T221447Z
 DTSTART;TZID=Europe/Copenhagen:20261022T173000
@@ -764,16 +786,6 @@ DESCRIPTION:25 min i alt. Opvarmning 10-15 min stigende. Hovedsæt: 6x3 min
  ten i Z1-Z2. Indendørs på Zwift (Wahoo Kickr Core\, ERG-mode) - sæt wat
  tmålene herover direkte som et custom ERG-workout. Hold kadencen på din 
  Garmin RPM-sensor omkring 85-95 rpm.
-END:VEVENT
-BEGIN:VEVENT
-UID:2026-10-22-thu_run-24ff8062-0f27-5822-985f-0a8250a478ed@ironman-filip
-DTSTAMP:20261108T221447Z
-DTSTART;TZID=Europe/Copenhagen:20261022T063000
-DTEND;TZID=Europe/Copenhagen:20261022T065500
-SUMMARY:Løb: Løb – Let progressiv (uge 8)
-DESCRIPTION:4.5 km i alt (ca. 25 min). Rolig Z2\, de sidste 10 min gradvist
-  op mod Z3-tempo. Fokus på at vænne benene til kvalitet\, ikke på at kn
- okle.
 END:VEVENT
 BEGIN:VEVENT
 UID:2026-10-24-sat_run-15adeb42-9d88-56c8-94d2-23d101f51ad8@ironman-filip
@@ -806,7 +818,8 @@ DESCRIPTION:7 km i et stille\, roligt tempo (Z1-Z2\, ca. 36 min). Ren grund
  træning/restitution mellem de hårdere løbepas - ingen fartleg.
 END:VEVENT
 BEGIN:VEVENT
-UID:2026-10-26-mon_strength-a80c130b-fc65-5d15-9d90-177805f9ace1@ironman-filip
+UID:2026-10-26-mon_strength-a80c130b-fc65-5d15-9d90-177805f9ace1@ironman-fi
+ lip
 DTSTAMP:20261108T221447Z
 DTSTART;TZID=Europe/Copenhagen:20261026T180000
 DTEND;TZID=Europe/Copenhagen:20261026T182000
@@ -816,7 +829,8 @@ DESCRIPTION:20 min. Fokus på cykel/løbe-specifik styrke: enbens squats\,
   Progressiv belastning.
 END:VEVENT
 BEGIN:VEVENT
-UID:2026-10-27-tue_bike_test-c5d4710b-5606-5dd7-94a5-5a22d2836806@ironman-filip
+UID:2026-10-27-tue_bike_test-c5d4710b-5606-5dd7-94a5-5a22d2836806@ironman-f
+ ilip
 DTSTAMP:20261108T221447Z
 DTSTART;TZID=Europe/Copenhagen:20261027T173000
 DTEND;TZID=Europe/Copenhagen:20261027T183000
@@ -829,7 +843,8 @@ DESCRIPTION:20 min opvarmning inkl. 3x3 min stigende. Herefter 20 min all-o
  - ERG-mode låser watten fast og giver derfor et misvisende testresultat.
 END:VEVENT
 BEGIN:VEVENT
-UID:2026-10-28-wed_swim_test-7a2d9f5d-8e5c-52ee-8891-f7928d9def23@ironman-filip
+UID:2026-10-28-wed_swim_test-7a2d9f5d-8e5c-52ee-8891-f7928d9def23@ironman-f
+ ilip
 DTSTAMP:20261108T221447Z
 DTSTART;TZID=Europe/Copenhagen:20261028T063000
 DTEND;TZID=Europe/Copenhagen:20261028T071500
@@ -838,6 +853,17 @@ DESCRIPTION:Opvarmning 300-400m. Svøm 400m all-out (noter tid)\, 5-8 min p
  ause\, svøm 200m all-out (noter tid). CSS-pace = (400m-tid − 200m-tid) 
  / (400 − 200) × 100. Brug resultatet til at sætte svømmezoner for næ
  ste blok.
+END:VEVENT
+BEGIN:VEVENT
+UID:2026-10-29-thu_run_test-7023af17-d042-5f6e-bf3f-665bf6b5bda7@ironman-fi
+ lip
+DTSTAMP:20261108T221447Z
+DTSTART;TZID=Europe/Copenhagen:20261029T063000
+DTEND;TZID=Europe/Copenhagen:20261029T072500
+SUMMARY:Løb: Løb – 5 km test (uge 9)
+DESCRIPTION:15 min opvarmning. 5 km all-out på bane/fladt underlag. Brug r
+ esultatet til at genberegne løbetempo-zoner og maratonpace-target. 10 min
+  nedjog.
 END:VEVENT
 BEGIN:VEVENT
 UID:2026-10-29-thu_bike-8c5cc549-2570-5020-9905-26bb8a08e057@ironman-filip
@@ -849,16 +875,6 @@ DESCRIPTION:60 min jævnt Z2 (160-185 W). Testuge - ingen intervaller\, så
   testene ikke bliver påvirket. Indendørs på Zwift (Wahoo Kickr Core\, E
  RG-mode) - sæt wattmålene herover direkte som et custom ERG-workout. Hol
  d kadencen på din Garmin RPM-sensor omkring 85-95 rpm.
-END:VEVENT
-BEGIN:VEVENT
-UID:2026-10-29-thu_run_test-7023af17-d042-5f6e-bf3f-665bf6b5bda7@ironman-filip
-DTSTAMP:20261108T221447Z
-DTSTART;TZID=Europe/Copenhagen:20261029T063000
-DTEND;TZID=Europe/Copenhagen:20261029T072500
-SUMMARY:Løb: Løb – 5 km test (uge 9)
-DESCRIPTION:15 min opvarmning. 5 km all-out på bane/fladt underlag. Brug r
- esultatet til at genberegne løbetempo-zoner og maratonpace-target. 10 min
-  nedjog.
 END:VEVENT
 BEGIN:VEVENT
 UID:2026-10-30-fri_swim-7b279a12-1f32-5165-9293-85bf0de933d1@ironman-filip
@@ -903,7 +919,8 @@ DESCRIPTION:7 km i et stille\, roligt tempo (Z1-Z2\, ca. 36 min). Ren grund
  træning/restitution mellem de hårdere løbepas - ingen fartleg.
 END:VEVENT
 BEGIN:VEVENT
-UID:2026-11-02-mon_strength-8e015b42-3414-5b15-99a9-06778a574db9@ironman-filip
+UID:2026-11-02-mon_strength-8e015b42-3414-5b15-99a9-06778a574db9@ironman-fi
+ lip
 DTSTAMP:20261108T221447Z
 DTSTART;TZID=Europe/Copenhagen:20261102T180000
 DTEND;TZID=Europe/Copenhagen:20261102T182100
@@ -936,6 +953,15 @@ DESCRIPTION:22 min i alt. Opvarmning 200m rolig. Drillserie: 6x50m catch-up
  rolig->hurtig) m. 20s pause. Afslut med 200m nedjog i roligt tempo.
 END:VEVENT
 BEGIN:VEVENT
+UID:2026-11-05-thu_run-0dac153e-de6a-5e5f-b6a6-d271da3f0222@ironman-filip
+DTSTAMP:20261108T221447Z
+DTSTART;TZID=Europe/Copenhagen:20261105T063000
+DTEND;TZID=Europe/Copenhagen:20261105T070500
+SUMMARY:Løb: Løb – Tempo-intervaller (uge 10)
+DESCRIPTION:7.0 km i alt (ca. 35 min) inkl. opvarmning/nedjog. Hovedsæt: 4
+ -6x1000m @ Z3-Z4\, 2 min let jog mellem. Reps øges gennem blokken.
+END:VEVENT
+BEGIN:VEVENT
 UID:2026-11-05-thu_bike-2829fbd5-aa8c-5fd5-93c7-0ee73e95b82b@ironman-filip
 DTSTAMP:20261108T221447Z
 DTSTART;TZID=Europe/Copenhagen:20261105T173000
@@ -949,15 +975,6 @@ DESCRIPTION:60 min i alt. Opvarmning 15 min stigende. Hovedsæt: 4x8 min @
  nal om at FTP endnu ikke er fulgt med. Indendørs på Zwift (Wahoo Kickr C
  ore\, ERG-mode) - sæt wattmålene herover direkte som et custom ERG-worko
  ut. Hold kadencen på din Garmin RPM-sensor omkring 90-100 rpm.
-END:VEVENT
-BEGIN:VEVENT
-UID:2026-11-05-thu_run-0dac153e-de6a-5e5f-b6a6-d271da3f0222@ironman-filip
-DTSTAMP:20261108T221447Z
-DTSTART;TZID=Europe/Copenhagen:20261105T063000
-DTEND;TZID=Europe/Copenhagen:20261105T070500
-SUMMARY:Løb: Løb – Tempo-intervaller (uge 10)
-DESCRIPTION:7.0 km i alt (ca. 35 min) inkl. opvarmning/nedjog. Hovedsæt: 4
- -6x1000m @ Z3-Z4\, 2 min let jog mellem. Reps øges gennem blokken.
 END:VEVENT
 BEGIN:VEVENT
 UID:2026-11-06-fri_swim-e66d719e-38e5-59e9-90e5-779ae6c07114@ironman-filip
@@ -993,7 +1010,8 @@ DESCRIPTION:135 min (2.2 t). Z2 (170-195 W) med 2x15 min @ 225-235 W sweet
  mkring 85-95 rpm.
 END:VEVENT
 BEGIN:VEVENT
-UID:2026-11-09-mon_strength-cdca82be-e88d-5844-899f-6783894cd54a@ironman-filip
+UID:2026-11-09-mon_strength-cdca82be-e88d-5844-899f-6783894cd54a@ironman-fi
+ lip
 DTSTAMP:20261108T221447Z
 DTSTART;TZID=Europe/Copenhagen:20261109T180000
 DTEND;TZID=Europe/Copenhagen:20261109T182200
@@ -1026,6 +1044,15 @@ DESCRIPTION:20 km (1.7 t). Z2 base med 2x15 min @ maratontempo (4:35-4:45/k
  po = dit Ironman-maratonmål på 3:15 (~4:37/km).
 END:VEVENT
 BEGIN:VEVENT
+UID:2026-11-12-thu_run-247500e6-35a1-5704-8fb7-774a98ce0d0f@ironman-filip
+DTSTAMP:20261108T221447Z
+DTSTART;TZID=Europe/Copenhagen:20261112T063000
+DTEND;TZID=Europe/Copenhagen:20261112T070500
+SUMMARY:Løb: Løb – Tempo-intervaller (uge 11)
+DESCRIPTION:7.0 km i alt (ca. 35 min) inkl. opvarmning/nedjog. Hovedsæt: 4
+ -6x1000m @ Z3-Z4\, 2 min let jog mellem. Reps øges gennem blokken.
+END:VEVENT
+BEGIN:VEVENT
 UID:2026-11-12-thu_bike-f3fa76e9-1ae7-5e14-9b7a-c7b017f02bcf@ironman-filip
 DTSTAMP:20261108T221447Z
 DTSTART;TZID=Europe/Copenhagen:20261112T173000
@@ -1039,15 +1066,6 @@ DESCRIPTION:60 min i alt. Opvarmning 15 min stigende. Hovedsæt: 4x8 min @
  nal om at FTP endnu ikke er fulgt med. Indendørs på Zwift (Wahoo Kickr C
  ore\, ERG-mode) - sæt wattmålene herover direkte som et custom ERG-worko
  ut. Hold kadencen på din Garmin RPM-sensor omkring 90-100 rpm.
-END:VEVENT
-BEGIN:VEVENT
-UID:2026-11-12-thu_run-247500e6-35a1-5704-8fb7-774a98ce0d0f@ironman-filip
-DTSTAMP:20261108T221447Z
-DTSTART;TZID=Europe/Copenhagen:20261112T063000
-DTEND;TZID=Europe/Copenhagen:20261112T070500
-SUMMARY:Løb: Løb – Tempo-intervaller (uge 11)
-DESCRIPTION:7.0 km i alt (ca. 35 min) inkl. opvarmning/nedjog. Hovedsæt: 4
- -6x1000m @ Z3-Z4\, 2 min let jog mellem. Reps øges gennem blokken.
 END:VEVENT
 BEGIN:VEVENT
 UID:2026-11-13-fri_swim-204a5bf3-67fb-5568-ad63-04fe6abc2b9b@ironman-filip
@@ -1093,7 +1111,8 @@ DESCRIPTION:30 min jævnt Z2-løb direkte efter den lange tur (ca. 6 km). E
   efter cyklen (T2-træning).
 END:VEVENT
 BEGIN:VEVENT
-UID:2026-11-16-mon_strength-2e159be2-3b76-5b55-b9d0-e23824d24bda@ironman-filip
+UID:2026-11-16-mon_strength-2e159be2-3b76-5b55-b9d0-e23824d24bda@ironman-fi
+ lip
 DTSTAMP:20261108T221447Z
 DTSTART;TZID=Europe/Copenhagen:20261116T180000
 DTEND;TZID=Europe/Copenhagen:20261116T181600
@@ -1123,6 +1142,15 @@ DESCRIPTION:11 km (0.9 t) jævnt Z2\, ingen maratontempo denne gang (restit
  utionsuge). Rolig\, sammenhængende distance.
 END:VEVENT
 BEGIN:VEVENT
+UID:2026-11-19-thu_run-64a706db-378c-50ce-b360-0c1c1bd20d51@ironman-filip
+DTSTAMP:20261108T221447Z
+DTSTART;TZID=Europe/Copenhagen:20261119T063000
+DTEND;TZID=Europe/Copenhagen:20261119T065500
+SUMMARY:Løb: Løb – Tempo-intervaller (uge 12)
+DESCRIPTION:5.0 km i alt (ca. 25 min) inkl. opvarmning/nedjog. Hovedsæt: 4
+ -6x1000m @ Z3-Z4\, 2 min let jog mellem. Reps øges gennem blokken.
+END:VEVENT
+BEGIN:VEVENT
 UID:2026-11-19-thu_bike-653760a3-0083-5ced-b9f6-468df30773e7@ironman-filip
 DTSTAMP:20261108T221447Z
 DTSTART;TZID=Europe/Copenhagen:20261119T173000
@@ -1132,15 +1160,6 @@ DESCRIPTION:45 min rolig Z1-Z2 (150-185 W) med 4x30s høj kadence (105+ rpm
  ). Restitutionsuge - ingen intervaller. Indendørs på Zwift (Wahoo Kickr 
  Core\, ERG-mode) - sæt wattmålene herover direkte som et custom ERG-work
  out. Hold kadencen på din Garmin RPM-sensor omkring 85-95 rpm.
-END:VEVENT
-BEGIN:VEVENT
-UID:2026-11-19-thu_run-64a706db-378c-50ce-b360-0c1c1bd20d51@ironman-filip
-DTSTAMP:20261108T221447Z
-DTSTART;TZID=Europe/Copenhagen:20261119T063000
-DTEND;TZID=Europe/Copenhagen:20261119T065500
-SUMMARY:Løb: Løb – Tempo-intervaller (uge 12)
-DESCRIPTION:5.0 km i alt (ca. 25 min) inkl. opvarmning/nedjog. Hovedsæt: 4
- -6x1000m @ Z3-Z4\, 2 min let jog mellem. Reps øges gennem blokken.
 END:VEVENT
 BEGIN:VEVENT
 UID:2026-11-21-sat_swim-e6cd2083-8d64-5c2f-8d83-d1e6e5781252@ironman-filip
@@ -1174,7 +1193,8 @@ DESCRIPTION:15 min let løb direkte efter cyklen\, Z2. Restitutionsuge - ba
  re find løbebenene og hold frekvensen.
 END:VEVENT
 BEGIN:VEVENT
-UID:2026-11-23-mon_strength-f865deed-6011-5666-8f28-7acb0461b65b@ironman-filip
+UID:2026-11-23-mon_strength-f865deed-6011-5666-8f28-7acb0461b65b@ironman-fi
+ lip
 DTSTAMP:20261108T221447Z
 DTSTART;TZID=Europe/Copenhagen:20261123T180000
 DTEND;TZID=Europe/Copenhagen:20261123T182300
@@ -1207,6 +1227,15 @@ DESCRIPTION:22 km (1.9 t). Z2 base med 3x15 min @ maratontempo (4:35-4:45/k
  ætte ben. Maratontempo = dit Ironman-maratonmål på 3:15 (~4:37/km).
 END:VEVENT
 BEGIN:VEVENT
+UID:2026-11-26-thu_run-c4139d64-d250-540d-9458-17c08e4dd9b3@ironman-filip
+DTSTAMP:20261108T221447Z
+DTSTART;TZID=Europe/Copenhagen:20261126T063000
+DTEND;TZID=Europe/Copenhagen:20261126T070800
+SUMMARY:Løb: Løb – Tempo-intervaller (uge 13)
+DESCRIPTION:7.5 km i alt (ca. 38 min) inkl. opvarmning/nedjog. Hovedsæt: 4
+ -6x1000m @ Z3-Z4\, 2 min let jog mellem. Reps øges gennem blokken.
+END:VEVENT
+BEGIN:VEVENT
 UID:2026-11-26-thu_bike-b65c45a2-4834-5ffa-a9ef-b7ac4730866c@ironman-filip
 DTSTAMP:20261108T221447Z
 DTSTART;TZID=Europe/Copenhagen:20261126T173000
@@ -1220,15 +1249,6 @@ DESCRIPTION:60 min i alt. Opvarmning 15 min stigende. Hovedsæt: 3x12 min @
  gnal om at FTP endnu ikke er fulgt med. Indendørs på Zwift (Wahoo Kickr 
  Core\, ERG-mode) - sæt wattmålene herover direkte som et custom ERG-work
  out. Hold kadencen på din Garmin RPM-sensor omkring 90-100 rpm.
-END:VEVENT
-BEGIN:VEVENT
-UID:2026-11-26-thu_run-c4139d64-d250-540d-9458-17c08e4dd9b3@ironman-filip
-DTSTAMP:20261108T221447Z
-DTSTART;TZID=Europe/Copenhagen:20261126T063000
-DTEND;TZID=Europe/Copenhagen:20261126T070800
-SUMMARY:Løb: Løb – Tempo-intervaller (uge 13)
-DESCRIPTION:7.5 km i alt (ca. 38 min) inkl. opvarmning/nedjog. Hovedsæt: 4
- -6x1000m @ Z3-Z4\, 2 min let jog mellem. Reps øges gennem blokken.
 END:VEVENT
 BEGIN:VEVENT
 UID:2026-11-27-fri_swim-979df6a8-7410-5714-a83e-436dfa1ecfdb@ironman-filip
@@ -1274,7 +1294,8 @@ DESCRIPTION:30 min jævnt Z2-løb direkte efter den lange tur (ca. 6 km). E
   efter cyklen (T2-træning).
 END:VEVENT
 BEGIN:VEVENT
-UID:2026-11-30-mon_strength-b8d3507b-51f2-5fdc-a883-c34fcab1e3a1@ironman-filip
+UID:2026-11-30-mon_strength-b8d3507b-51f2-5fdc-a883-c34fcab1e3a1@ironman-fi
+ lip
 DTSTAMP:20261108T221447Z
 DTSTART;TZID=Europe/Copenhagen:20261130T180000
 DTEND;TZID=Europe/Copenhagen:20261130T182300
@@ -1285,16 +1306,14 @@ DESCRIPTION:23 min. Fokus på cykel/løbe-specifik styrke: enbens squats\,
 END:VEVENT
 BEGIN:VEVENT
 UID:2026-12-01-tue_bike-ece8743b-dce7-5e73-84cf-823c552c5f30@ironman-filip
-DTSTAMP:20261108T221447Z
+DTSTAMP:20261129T074432Z
 DTSTART;TZID=Europe/Copenhagen:20261201T173000
 DTEND;TZID=Europe/Copenhagen:20261201T183000
 SUMMARY:Cykel: Cykel – VO2max (løft FTP) (uge 14)
 DESCRIPTION:60 min i alt. Opvarmning 15 min inkl. 3x1 min stigende. Hoveds
  æt: 5x4 min @ 295-315 W (108-115% FTP)\, 4 min let (140 W) mellem. Udkør
- sel Z1-Z2. Formål: hæve loftet - 250 W-målet kræver en FTP omkring 300
- + W. Indendørs på Zwift (Wahoo Kickr Core\, ERG-mode) - sæt wattmålene
-  herover direkte som et custom ERG-workout. Hold kadencen på din Garmin R
- PM-sensor omkring 90-100 rpm.
+ sel Z1-Z2. Formål: hæve loftet\, så både FTP og race-watt kan stige. I
+ ndendørs på Zwift (Wahoo Kickr Core\, ERG-mode). Kadence 90-100 rpm.
 END:VEVENT
 BEGIN:VEVENT
 UID:2026-12-02-wed_run-c9c9e193-4cbb-5499-bd70-a48e5f5f4570@ironman-filip
@@ -1307,21 +1326,6 @@ DESCRIPTION:22 km (1.9 t). Z2 base med 3x15 min @ maratontempo (4:35-4:45/k
  ætte ben. Maratontempo = dit Ironman-maratonmål på 3:15 (~4:37/km).
 END:VEVENT
 BEGIN:VEVENT
-UID:2026-12-03-thu_bike-002ed23c-09ea-5ccc-b325-3e02175acb23@ironman-filip
-DTSTAMP:20261108T221447Z
-DTSTART;TZID=Europe/Copenhagen:20261203T173000
-DTEND;TZID=Europe/Copenhagen:20261203T183000
-SUMMARY:Cykel: Cykel – 250W-intervaller (3x12 min) (uge 14)
-DESCRIPTION:60 min i alt. Opvarmning 15 min stigende. Hovedsæt: 3x12 min @
-  præcis 250 W i ERG\, 4-5 min let (150 W) mellem. Resten Z2. (250 W = ca.
-  91% af din nuværende FTP på ~275 W - procenten falder\, efterhånden so
- m FTP stiger.) Formålet er at vænne krop og hoved til race-watten. Kan d
- u ikke gennemføre sidste blok\, så stop den og notér det - det er et si
- gnal om at FTP endnu ikke er fulgt med. Indendørs på Zwift (Wahoo Kickr 
- Core\, ERG-mode) - sæt wattmålene herover direkte som et custom ERG-work
- out. Hold kadencen på din Garmin RPM-sensor omkring 90-100 rpm.
-END:VEVENT
-BEGIN:VEVENT
 UID:2026-12-03-thu_run-dc24b7e9-11b3-52b3-8eb4-96999d5174cc@ironman-filip
 DTSTAMP:20261108T221447Z
 DTSTART;TZID=Europe/Copenhagen:20261203T063000
@@ -1329,6 +1333,19 @@ DTEND;TZID=Europe/Copenhagen:20261203T070800
 SUMMARY:Løb: Løb – Tempo-intervaller (uge 14)
 DESCRIPTION:7.5 km i alt (ca. 38 min) inkl. opvarmning/nedjog. Hovedsæt: 4
  -6x1000m @ Z3-Z4\, 2 min let jog mellem. Reps øges gennem blokken.
+END:VEVENT
+BEGIN:VEVENT
+UID:2026-12-03-thu_bike-002ed23c-09ea-5ccc-b325-3e02175acb23@ironman-filip
+DTSTAMP:20261129T074432Z
+DTSTART;TZID=Europe/Copenhagen:20261203T173000
+DTEND;TZID=Europe/Copenhagen:20261203T183000
+SUMMARY:Cykel: Cykel – Threshold 250 W (3x12 min) (uge 14)
+DESCRIPTION:60 min i alt. Opvarmning 15 min stigende. Hovedsæt: 3x12 min @
+  250 W\, 4-5 min let (150 W) mellem. Resten Z2. 250 W er ca. 91 % af din F
+ TP (275 W) – det er threshold-træning\, der løfter FTP\, ikke din race
+ -watt (race-watt = 210-215 W). Kan du ikke gennemføre sidste blok\, så s
+ top og notér det. Indendørs på Zwift (Wahoo Kickr Core\, ERG-mode). Kad
+ ence 90-100 rpm.
 END:VEVENT
 BEGIN:VEVENT
 UID:2026-12-04-fri_swim-5d36b863-6bba-5372-8936-b994aca744f7@ironman-filip
@@ -1374,7 +1391,8 @@ DESCRIPTION:30 min jævnt Z2-løb direkte efter den lange tur (ca. 6 km). E
   efter cyklen (T2-træning).
 END:VEVENT
 BEGIN:VEVENT
-UID:2026-12-07-mon_strength-32d6409e-d34c-5db2-9589-ea30eaa3ff35@ironman-filip
+UID:2026-12-07-mon_strength-32d6409e-d34c-5db2-9589-ea30eaa3ff35@ironman-fi
+ lip
 DTSTAMP:20261108T221447Z
 DTSTART;TZID=Europe/Copenhagen:20261207T180000
 DTEND;TZID=Europe/Copenhagen:20261207T182400
@@ -1385,16 +1403,14 @@ DESCRIPTION:24 min. Fokus på cykel/løbe-specifik styrke: enbens squats\,
 END:VEVENT
 BEGIN:VEVENT
 UID:2026-12-08-tue_bike-386552b2-f6bc-5203-943d-f418a639fad2@ironman-filip
-DTSTAMP:20261108T221447Z
+DTSTAMP:20261129T074432Z
 DTSTART;TZID=Europe/Copenhagen:20261208T173000
 DTEND;TZID=Europe/Copenhagen:20261208T183000
 SUMMARY:Cykel: Cykel – VO2max (løft FTP) (uge 15)
 DESCRIPTION:60 min i alt. Opvarmning 15 min inkl. 3x1 min stigende. Hoveds
  æt: 5x4 min @ 295-315 W (108-115% FTP)\, 4 min let (140 W) mellem. Udkør
- sel Z1-Z2. Formål: hæve loftet - 250 W-målet kræver en FTP omkring 300
- + W. Indendørs på Zwift (Wahoo Kickr Core\, ERG-mode) - sæt wattmålene
-  herover direkte som et custom ERG-workout. Hold kadencen på din Garmin R
- PM-sensor omkring 90-100 rpm.
+ sel Z1-Z2. Formål: hæve loftet\, så både FTP og race-watt kan stige. I
+ ndendørs på Zwift (Wahoo Kickr Core\, ERG-mode). Kadence 90-100 rpm.
 END:VEVENT
 BEGIN:VEVENT
 UID:2026-12-09-wed_run-18c5b057-2c85-57eb-9979-f8efce993ab2@ironman-filip
@@ -1407,21 +1423,6 @@ DESCRIPTION:22 km (1.9 t). Z2 base med 3x15 min @ maratontempo (4:35-4:45/k
  ætte ben. Maratontempo = dit Ironman-maratonmål på 3:15 (~4:37/km).
 END:VEVENT
 BEGIN:VEVENT
-UID:2026-12-10-thu_bike-037a78b2-5dec-5023-b34e-084c200c2334@ironman-filip
-DTSTAMP:20261108T221447Z
-DTSTART;TZID=Europe/Copenhagen:20261210T173000
-DTEND;TZID=Europe/Copenhagen:20261210T183000
-SUMMARY:Cykel: Cykel – 250W-intervaller (3x12 min) (uge 15)
-DESCRIPTION:60 min i alt. Opvarmning 15 min stigende. Hovedsæt: 3x12 min @
-  præcis 250 W i ERG\, 4-5 min let (150 W) mellem. Resten Z2. (250 W = ca.
-  91% af din nuværende FTP på ~275 W - procenten falder\, efterhånden so
- m FTP stiger.) Formålet er at vænne krop og hoved til race-watten. Kan d
- u ikke gennemføre sidste blok\, så stop den og notér det - det er et si
- gnal om at FTP endnu ikke er fulgt med. Indendørs på Zwift (Wahoo Kickr 
- Core\, ERG-mode) - sæt wattmålene herover direkte som et custom ERG-work
- out. Hold kadencen på din Garmin RPM-sensor omkring 90-100 rpm.
-END:VEVENT
-BEGIN:VEVENT
 UID:2026-12-10-thu_run-9daf4386-cefd-588b-ac36-32b852a6964d@ironman-filip
 DTSTAMP:20261108T221447Z
 DTSTART;TZID=Europe/Copenhagen:20261210T063000
@@ -1429,6 +1430,19 @@ DTEND;TZID=Europe/Copenhagen:20261210T070800
 SUMMARY:Løb: Løb – Tempo-intervaller (uge 15)
 DESCRIPTION:7.5 km i alt (ca. 38 min) inkl. opvarmning/nedjog. Hovedsæt: 4
  -6x1000m @ Z3-Z4\, 2 min let jog mellem. Reps øges gennem blokken.
+END:VEVENT
+BEGIN:VEVENT
+UID:2026-12-10-thu_bike-037a78b2-5dec-5023-b34e-084c200c2334@ironman-filip
+DTSTAMP:20261129T074432Z
+DTSTART;TZID=Europe/Copenhagen:20261210T173000
+DTEND;TZID=Europe/Copenhagen:20261210T183000
+SUMMARY:Cykel: Cykel – Threshold 250 W (3x12 min) (uge 15)
+DESCRIPTION:60 min i alt. Opvarmning 15 min stigende. Hovedsæt: 3x12 min @
+  250 W\, 4-5 min let (150 W) mellem. Resten Z2. 250 W er ca. 91 % af din F
+ TP (275 W) – det er threshold-træning\, der løfter FTP\, ikke din race
+ -watt (race-watt = 210-215 W). Kan du ikke gennemføre sidste blok\, så s
+ top og notér det. Indendørs på Zwift (Wahoo Kickr Core\, ERG-mode). Kad
+ ence 90-100 rpm.
 END:VEVENT
 BEGIN:VEVENT
 UID:2026-12-11-fri_swim-8b44fd49-a934-5b72-a165-a9ad065095c4@ironman-filip
@@ -1474,7 +1488,8 @@ DESCRIPTION:30 min jævnt Z2-løb direkte efter den lange tur (ca. 6 km). E
   efter cyklen (T2-træning).
 END:VEVENT
 BEGIN:VEVENT
-UID:2026-12-14-mon_strength-c6ce8665-c152-5578-8694-ad75c5e75898@ironman-filip
+UID:2026-12-14-mon_strength-c6ce8665-c152-5578-8694-ad75c5e75898@ironman-fi
+ lip
 DTSTAMP:20261108T221447Z
 DTSTART;TZID=Europe/Copenhagen:20261214T180000
 DTEND;TZID=Europe/Copenhagen:20261214T181700
@@ -1504,6 +1519,15 @@ DESCRIPTION:12 km (1.0 t) jævnt Z2\, ingen maratontempo denne gang (restit
  utionsuge). Rolig\, sammenhængende distance.
 END:VEVENT
 BEGIN:VEVENT
+UID:2026-12-17-thu_run-47557229-d867-5291-9c61-ada45c8e68e8@ironman-filip
+DTSTAMP:20261108T221447Z
+DTSTART;TZID=Europe/Copenhagen:20261217T063000
+DTEND;TZID=Europe/Copenhagen:20261217T065500
+SUMMARY:Løb: Løb – Tempo-intervaller (uge 16)
+DESCRIPTION:5.0 km i alt (ca. 25 min) inkl. opvarmning/nedjog. Hovedsæt: 4
+ -6x1000m @ Z3-Z4\, 2 min let jog mellem. Reps øges gennem blokken.
+END:VEVENT
+BEGIN:VEVENT
 UID:2026-12-17-thu_bike-0d7f03a2-3f99-5e33-8b11-754276356212@ironman-filip
 DTSTAMP:20261108T221447Z
 DTSTART;TZID=Europe/Copenhagen:20261217T173000
@@ -1513,15 +1537,6 @@ DESCRIPTION:45 min rolig Z1-Z2 (150-185 W) med 4x30s høj kadence (105+ rpm
  ). Restitutionsuge - ingen intervaller. Indendørs på Zwift (Wahoo Kickr 
  Core\, ERG-mode) - sæt wattmålene herover direkte som et custom ERG-work
  out. Hold kadencen på din Garmin RPM-sensor omkring 85-95 rpm.
-END:VEVENT
-BEGIN:VEVENT
-UID:2026-12-17-thu_run-47557229-d867-5291-9c61-ada45c8e68e8@ironman-filip
-DTSTAMP:20261108T221447Z
-DTSTART;TZID=Europe/Copenhagen:20261217T063000
-DTEND;TZID=Europe/Copenhagen:20261217T065500
-SUMMARY:Løb: Løb – Tempo-intervaller (uge 16)
-DESCRIPTION:5.0 km i alt (ca. 25 min) inkl. opvarmning/nedjog. Hovedsæt: 4
- -6x1000m @ Z3-Z4\, 2 min let jog mellem. Reps øges gennem blokken.
 END:VEVENT
 BEGIN:VEVENT
 UID:2026-12-19-sat_swim-63f44f58-da9a-5a25-8cc1-5459ffdcc3a6@ironman-filip
@@ -1555,7 +1570,8 @@ DESCRIPTION:15 min let løb direkte efter cyklen\, Z2. Restitutionsuge - ba
  re find løbebenene og hold frekvensen.
 END:VEVENT
 BEGIN:VEVENT
-UID:2026-12-21-mon_strength-065f39f7-0ff1-5a24-83ec-26a188fb4fbe@ironman-filip
+UID:2026-12-21-mon_strength-065f39f7-0ff1-5a24-83ec-26a188fb4fbe@ironman-fi
+ lip
 DTSTAMP:20261108T221447Z
 DTSTART;TZID=Europe/Copenhagen:20261221T180000
 DTEND;TZID=Europe/Copenhagen:20261221T182500
@@ -1565,7 +1581,8 @@ DESCRIPTION:25 min. Fokus på cykel/løbe-specifik styrke: enbens squats\,
   Progressiv belastning.
 END:VEVENT
 BEGIN:VEVENT
-UID:2026-12-22-tue_bike_test-91b0cfd9-680d-5fcb-aa08-5124470e1cc3@ironman-filip
+UID:2026-12-22-tue_bike_test-91b0cfd9-680d-5fcb-aa08-5124470e1cc3@ironman-f
+ ilip
 DTSTAMP:20261108T221447Z
 DTSTART;TZID=Europe/Copenhagen:20261222T173000
 DTEND;TZID=Europe/Copenhagen:20261222T183000
@@ -1588,6 +1605,15 @@ DESCRIPTION:24 km (2.0 t). Z2 base med 2x25 min @ maratontempo (4:35-4:45/k
  ætte ben. Maratontempo = dit Ironman-maratonmål på 3:15 (~4:37/km).
 END:VEVENT
 BEGIN:VEVENT
+UID:2026-12-24-thu_run-d0fd2a15-6bdc-5caf-b5ef-47547c595645@ironman-filip
+DTSTAMP:20261108T221447Z
+DTSTART;TZID=Europe/Copenhagen:20261224T063000
+DTEND;TZID=Europe/Copenhagen:20261224T071000
+SUMMARY:Løb: Løb – Threshold-intervaller (uge 17)
+DESCRIPTION:8.0 km i alt (ca. 40 min). Hovedsæt: 3-5x1\,6 km @ Z4 threshol
+ d\, 90s let jog mellem.
+END:VEVENT
+BEGIN:VEVENT
 UID:2026-12-24-thu_bike-3fa9bf97-5781-5954-84bb-10b5b10f3d33@ironman-filip
 DTSTAMP:20261108T221447Z
 DTSTART;TZID=Europe/Copenhagen:20261224T173000
@@ -1597,15 +1623,6 @@ DESCRIPTION:70 min jævnt Z2 (170-200 W). Testuge - ingen intervaller\, så
   testene ikke bliver påvirket. Indendørs på Zwift (Wahoo Kickr Core\, E
  RG-mode) - sæt wattmålene herover direkte som et custom ERG-workout. Hol
  d kadencen på din Garmin RPM-sensor omkring 85-95 rpm.
-END:VEVENT
-BEGIN:VEVENT
-UID:2026-12-24-thu_run-d0fd2a15-6bdc-5caf-b5ef-47547c595645@ironman-filip
-DTSTAMP:20261108T221447Z
-DTSTART;TZID=Europe/Copenhagen:20261224T063000
-DTEND;TZID=Europe/Copenhagen:20261224T071000
-SUMMARY:Løb: Løb – Threshold-intervaller (uge 17)
-DESCRIPTION:8.0 km i alt (ca. 40 min). Hovedsæt: 3-5x1\,6 km @ Z4 threshol
- d\, 90s let jog mellem.
 END:VEVENT
 BEGIN:VEVENT
 UID:2026-12-25-fri_swim-e341d5bc-9d70-5b9f-81d7-fd5457983252@ironman-filip
@@ -1619,7 +1636,8 @@ DESCRIPTION:42 min i alt. Opvarmning 300m. Hovedsæt: intervaller omkring C
  . Nedjog 200m.
 END:VEVENT
 BEGIN:VEVENT
-UID:2026-12-26-sat_swim_test-404f3036-1ab2-5c97-8f7a-be2ab9c245ab@ironman-filip
+UID:2026-12-26-sat_swim_test-404f3036-1ab2-5c97-8f7a-be2ab9c245ab@ironman-f
+ ilip
 DTSTAMP:20261108T221447Z
 DTSTART;TZID=Europe/Copenhagen:20261226T090000
 DTEND;TZID=Europe/Copenhagen:20261226T094500
@@ -1631,18 +1649,14 @@ DESCRIPTION:Opvarmning 300-400m. Svøm 400m all-out (noter tid)\, 5-8 min p
 END:VEVENT
 BEGIN:VEVENT
 UID:2026-12-27-sun_bike-1ece104e-0c39-5bfc-8cec-9c50db82b251@ironman-filip
-DTSTAMP:20261108T221447Z
+DTSTAMP:20261129T074432Z
 DTSTART;TZID=Europe/Copenhagen:20261227T090000
 DTEND;TZID=Europe/Copenhagen:20261227T120000
-SUMMARY:Cykel: Cykel – Lang tur m. 250W-blokke (uge 17)
-DESCRIPTION:180 min (3.0 t). Z2 (180-205 W) med 3x15 min @ 250 W i anden ha
- lvdel\, 5-10 min Z2 mellem - dog højst 90% af din aktuelle FTP\, så læn
- ge 250 W ligger over det. (250 W = ca. 91% af din nuværende FTP på ~275 
- W - procenten falder\, efterhånden som FTP stiger.) Praktiser race-nutrit
- ion for fuld distance. Direkte efter: 30 min brick-løb (se separat pas). 
- Indendørs på Zwift (Wahoo Kickr Core\, ERG-mode) - sæt wattmålene hero
- ver direkte som et custom ERG-workout. Hold kadencen på din Garmin RPM-se
- nsor omkring 85-95 rpm.
+SUMMARY:Cykel: Cykel – Lang tur m. race-watt-blokke (uge 17)
+DESCRIPTION:180 min (3.0 t). Z2 (180-205 W) med 3x15 min @ race-watt 210-21
+ 5 W (76-78 % af FTP 275 W) i anden halvdel\, 5-10 min Z2 mellem. Øv race-
+ nutrition (60-90 g kulhydrat/t). Direkte efter: 30 min brick-løb (se sepa
+ rat pas). Indendørs på Zwift (ERG-mode)\, kadence 85-95 rpm.
 END:VEVENT
 BEGIN:VEVENT
 UID:2026-12-27-sun_brick-61de8329-b878-5b80-8daa-b5e3d72a2b61@ironman-filip
@@ -1656,7 +1670,19 @@ DESCRIPTION:30 min løb direkte efter den lange tur. Første 10 min Z2 for
  ykelben.
 END:VEVENT
 BEGIN:VEVENT
-UID:2026-12-28-mon_strength-4e7a6361-76a4-501a-8d5d-b814bf0f0159@ironman-filip
+UID:2026-12-28-mon_bike-2f9752c1-735e-56d7-90db-43075304ce9e@ironman-filip
+DTSTAMP:20261129T074432Z
+DTSTART;TZID=Europe/Copenhagen:20261228T160000
+DTEND;TZID=Europe/Copenhagen:20261228T170000
+SUMMARY:Cykel: Cykel – Ekstra Z2-tur (valgfri) (uge 18)
+DESCRIPTION:60 min jævnt i Z2 (180-205 W)\, kadence 85-95 rpm. Ekstra pas\
+ , der bygger cykelvolumen op før de tre uger uden cykel i Vietnam. Valgfr
+ i: spring den over\, hvis du er træt\, sover dårligt eller benene ikke f
+ øles gode – intet andet i ugen ændres. Zwift i ERG.
+END:VEVENT
+BEGIN:VEVENT
+UID:2026-12-28-mon_strength-4e7a6361-76a4-501a-8d5d-b814bf0f0159@ironman-fi
+ lip
 DTSTAMP:20261108T221447Z
 DTSTART;TZID=Europe/Copenhagen:20261228T180000
 DTEND;TZID=Europe/Copenhagen:20261228T182600
@@ -1688,21 +1714,6 @@ DESCRIPTION:24 km (2.0 t). Z2 base med 2x25 min @ maratontempo (4:35-4:45/k
  ætte ben. Maratontempo = dit Ironman-maratonmål på 3:15 (~4:37/km).
 END:VEVENT
 BEGIN:VEVENT
-UID:2026-12-31-thu_bike-87ff6bb6-0202-59c0-a42b-4ea9ccde0c3c@ironman-filip
-DTSTAMP:20261108T221447Z
-DTSTART;TZID=Europe/Copenhagen:20261231T173000
-DTEND;TZID=Europe/Copenhagen:20261231T184000
-SUMMARY:Cykel: Cykel – 250W-intervaller (3x15 min) (uge 18)
-DESCRIPTION:70 min i alt. Opvarmning 15 min stigende. Hovedsæt: 3x15 min @
-  præcis 250 W i ERG\, 4-5 min let (150 W) mellem. Resten Z2. (250 W = ca.
-  91% af din nuværende FTP på ~275 W - procenten falder\, efterhånden so
- m FTP stiger.) Formålet er at vænne krop og hoved til race-watten. Kan d
- u ikke gennemføre sidste blok\, så stop den og notér det - det er et si
- gnal om at FTP endnu ikke er fulgt med. Indendørs på Zwift (Wahoo Kickr 
- Core\, ERG-mode) - sæt wattmålene herover direkte som et custom ERG-work
- out. Hold kadencen på din Garmin RPM-sensor omkring 90-100 rpm.
-END:VEVENT
-BEGIN:VEVENT
 UID:2026-12-31-thu_run-05a10546-aab5-514e-98a6-833a920f1df1@ironman-filip
 DTSTAMP:20261108T221447Z
 DTSTART;TZID=Europe/Copenhagen:20261231T063000
@@ -1710,6 +1721,19 @@ DTEND;TZID=Europe/Copenhagen:20261231T071000
 SUMMARY:Løb: Løb – Threshold-intervaller (uge 18)
 DESCRIPTION:8.0 km i alt (ca. 40 min). Hovedsæt: 3-5x1\,6 km @ Z4 threshol
  d\, 90s let jog mellem.
+END:VEVENT
+BEGIN:VEVENT
+UID:2026-12-31-thu_bike-87ff6bb6-0202-59c0-a42b-4ea9ccde0c3c@ironman-filip
+DTSTAMP:20261129T074432Z
+DTSTART;TZID=Europe/Copenhagen:20261231T173000
+DTEND;TZID=Europe/Copenhagen:20261231T184000
+SUMMARY:Cykel: Cykel – Threshold 250 W (3x15 min) (uge 18)
+DESCRIPTION:70 min i alt. Opvarmning 15 min stigende. Hovedsæt: 3x15 min @
+  250 W\, 4-5 min let (150 W) mellem. Resten Z2. 250 W er ca. 91 % af din F
+ TP (275 W) – det er threshold-træning\, der løfter FTP\, ikke din race
+ -watt (race-watt = 210-215 W). Kan du ikke gennemføre sidste blok\, så s
+ top og notér det. Indendørs på Zwift (Wahoo Kickr Core\, ERG-mode). Kad
+ ence 90-100 rpm.
 END:VEVENT
 BEGIN:VEVENT
 UID:2027-01-01-fri_swim-dcf3fa91-9a36-5656-a92a-d4e0fb31d888@ironman-filip
@@ -1734,18 +1758,15 @@ DESCRIPTION:28 min i alt. Opvarmning 300m. Sculling-serie (front/mid/hip sc
 END:VEVENT
 BEGIN:VEVENT
 UID:2027-01-03-sun_bike-12ab0e1c-815b-5cae-9f56-8e815adb9a4e@ironman-filip
-DTSTAMP:20261108T221447Z
+DTSTAMP:20261129T074432Z
 DTSTART;TZID=Europe/Copenhagen:20270103T090000
-DTEND;TZID=Europe/Copenhagen:20270103T121500
-SUMMARY:Cykel: Cykel – Lang tur m. 250W-blokke (uge 18)
-DESCRIPTION:195 min (3.2 t). Z2 (180-205 W) med 3x15 min @ 250 W i anden ha
- lvdel\, 5-10 min Z2 mellem - dog højst 90% af din aktuelle FTP\, så læn
- ge 250 W ligger over det. (250 W = ca. 91% af din nuværende FTP på ~275 
- W - procenten falder\, efterhånden som FTP stiger.) Praktiser race-nutrit
- ion for fuld distance. Direkte efter: 30 min brick-løb (se separat pas). 
- Indendørs på Zwift (Wahoo Kickr Core\, ERG-mode) - sæt wattmålene hero
- ver direkte som et custom ERG-workout. Hold kadencen på din Garmin RPM-se
- nsor omkring 85-95 rpm.
+DTEND;TZID=Europe/Copenhagen:20270103T123000
+SUMMARY:Cykel: Cykel – Lang tur m. race-watt-blokke (uge 18)
+DESCRIPTION:210 min (3.5 t). Forlænget for at bygge cykelvolumen op før V
+ ietnam. Z2 (180-205 W) med 3x20 min @ race-watt 210-215 W (76-78 % af FTP 
+ 275 W) i anden halvdel\, 5-10 min Z2 mellem. Øv race-nutrition (60-90 g k
+ ulhydrat/t). Direkte efter: 30 min brick-løb (se separat pas). Indendørs
+  på Zwift (ERG-mode)\, kadence 85-95 rpm.
 END:VEVENT
 BEGIN:VEVENT
 UID:2027-01-03-sun_brick-95a675c9-75dc-5572-80a9-23f108e9ecb6@ironman-filip
@@ -1759,7 +1780,19 @@ DESCRIPTION:30 min løb direkte efter den lange tur. Første 10 min Z2 for
  ykelben.
 END:VEVENT
 BEGIN:VEVENT
-UID:2027-01-04-mon_strength-6a7a42c8-a72f-518a-bcd7-0b760fb53f15@ironman-filip
+UID:2027-01-04-mon_bike-f98f98d4-93ce-58d8-9f3e-73c8703e8f83@ironman-filip
+DTSTAMP:20261129T074432Z
+DTSTART;TZID=Europe/Copenhagen:20270104T160000
+DTEND;TZID=Europe/Copenhagen:20270104T172500
+SUMMARY:Cykel: Cykel – Ekstra Z2-tur (valgfri) (uge 19)
+DESCRIPTION:75-90 min jævnt i Z2 (180-205 W)\, kadence 85-95 rpm. Ekstra p
+ as\, der bygger cykelvolumen op før de tre uger uden cykel i Vietnam. Val
+ gfri: spring den over\, hvis du er træt\, sover dårligt eller benene ikk
+ e føles gode – intet andet i ugen ændres. Zwift i ERG.
+END:VEVENT
+BEGIN:VEVENT
+UID:2027-01-04-mon_strength-6a7a42c8-a72f-518a-bcd7-0b760fb53f15@ironman-fi
+ lip
 DTSTAMP:20261108T221447Z
 DTSTART;TZID=Europe/Copenhagen:20270104T180000
 DTEND;TZID=Europe/Copenhagen:20270104T182600
@@ -1791,21 +1824,6 @@ DESCRIPTION:24 km (2.0 t). Z2 base med 2x25 min @ maratontempo (4:35-4:45/k
  ætte ben. Maratontempo = dit Ironman-maratonmål på 3:15 (~4:37/km).
 END:VEVENT
 BEGIN:VEVENT
-UID:2027-01-07-thu_bike-89e22bcf-4d7c-5da2-8ac7-f2e1d931f96b@ironman-filip
-DTSTAMP:20261108T221447Z
-DTSTART;TZID=Europe/Copenhagen:20270107T173000
-DTEND;TZID=Europe/Copenhagen:20270107T184000
-SUMMARY:Cykel: Cykel – 250W-intervaller (3x15 min) (uge 19)
-DESCRIPTION:70 min i alt. Opvarmning 15 min stigende. Hovedsæt: 3x15 min @
-  præcis 250 W i ERG\, 4-5 min let (150 W) mellem. Resten Z2. (250 W = ca.
-  91% af din nuværende FTP på ~275 W - procenten falder\, efterhånden so
- m FTP stiger.) Formålet er at vænne krop og hoved til race-watten. Kan d
- u ikke gennemføre sidste blok\, så stop den og notér det - det er et si
- gnal om at FTP endnu ikke er fulgt med. Indendørs på Zwift (Wahoo Kickr 
- Core\, ERG-mode) - sæt wattmålene herover direkte som et custom ERG-work
- out. Hold kadencen på din Garmin RPM-sensor omkring 90-100 rpm.
-END:VEVENT
-BEGIN:VEVENT
 UID:2027-01-07-thu_run-738d9d5e-a33d-5dcf-9659-82e0b1da163b@ironman-filip
 DTSTAMP:20261108T221447Z
 DTSTART;TZID=Europe/Copenhagen:20270107T063000
@@ -1813,6 +1831,19 @@ DTEND;TZID=Europe/Copenhagen:20270107T071000
 SUMMARY:Løb: Løb – Threshold-intervaller (uge 19)
 DESCRIPTION:8.0 km i alt (ca. 40 min). Hovedsæt: 3-5x1\,6 km @ Z4 threshol
  d\, 90s let jog mellem.
+END:VEVENT
+BEGIN:VEVENT
+UID:2027-01-07-thu_bike-89e22bcf-4d7c-5da2-8ac7-f2e1d931f96b@ironman-filip
+DTSTAMP:20261129T074432Z
+DTSTART;TZID=Europe/Copenhagen:20270107T173000
+DTEND;TZID=Europe/Copenhagen:20270107T184000
+SUMMARY:Cykel: Cykel – Threshold 250 W (3x15 min) (uge 19)
+DESCRIPTION:70 min i alt. Opvarmning 15 min stigende. Hovedsæt: 3x15 min @
+  250 W\, 4-5 min let (150 W) mellem. Resten Z2. 250 W er ca. 91 % af din F
+ TP (275 W) – det er threshold-træning\, der løfter FTP\, ikke din race
+ -watt (race-watt = 210-215 W). Kan du ikke gennemføre sidste blok\, så s
+ top og notér det. Indendørs på Zwift (Wahoo Kickr Core\, ERG-mode). Kad
+ ence 90-100 rpm.
 END:VEVENT
 BEGIN:VEVENT
 UID:2027-01-08-fri_swim-da54c88b-e905-5a22-ba1c-72d2f3648cea@ironman-filip
@@ -1837,18 +1868,16 @@ DESCRIPTION:28 min i alt. Opvarmning 300m. Sculling-serie (front/mid/hip sc
 END:VEVENT
 BEGIN:VEVENT
 UID:2027-01-10-sun_bike-f36aa10f-279c-5109-a03d-df4bb0f67966@ironman-filip
-DTSTAMP:20261108T221447Z
+DTSTAMP:20261129T074432Z
 DTSTART;TZID=Europe/Copenhagen:20270110T090000
-DTEND;TZID=Europe/Copenhagen:20270110T123000
-SUMMARY:Cykel: Cykel – Lang tur m. 250W-blokke (uge 19)
-DESCRIPTION:210 min (3.5 t). Z2 (180-205 W) med 3x15 min @ 250 W i anden ha
- lvdel\, 5-10 min Z2 mellem - dog højst 90% af din aktuelle FTP\, så læn
- ge 250 W ligger over det. (250 W = ca. 91% af din nuværende FTP på ~275 
- W - procenten falder\, efterhånden som FTP stiger.) Praktiser race-nutrit
- ion for fuld distance. Direkte efter: 30 min brick-løb (se separat pas). 
- Indendørs på Zwift (Wahoo Kickr Core\, ERG-mode) - sæt wattmålene hero
- ver direkte som et custom ERG-workout. Hold kadencen på din Garmin RPM-se
- nsor omkring 85-95 rpm.
+DTEND;TZID=Europe/Copenhagen:20270110T130000
+SUMMARY:Cykel: Cykel – Lang tur m. race-watt-blokke (uge 19)
+DESCRIPTION:240 min (4.0 t). Forlænget for at bygge cykelvolumen op før V
+ ietnam. Brug FTP fra testen 22. dec\, hvis den er ændret. Z2 (180-205 W) 
+ med 3x20 min @ race-watt 210-215 W (76-78 % af FTP 275 W) i anden halvdel\
+ , 5-10 min Z2 mellem. Øv race-nutrition (60-90 g kulhydrat/t). Direkte ef
+ ter: 30 min brick-løb (se separat pas). Indendørs på Zwift (ERG-mode)\,
+  kadence 85-95 rpm.
 END:VEVENT
 BEGIN:VEVENT
 UID:2027-01-10-sun_brick-523299d4-9cb6-5d71-a8cf-53146ee7d522@ironman-filip
@@ -1862,7 +1891,18 @@ DESCRIPTION:30 min løb direkte efter den lange tur. Første 10 min Z2 for
  ykelben.
 END:VEVENT
 BEGIN:VEVENT
-UID:2027-01-11-mon_strength-12b36ac6-4028-5e70-9ecc-296befc6a8f1@ironman-filip
+UID:2027-01-11-mon_bike-7ea736f6-5ad5-59e3-be12-12cc66ab67c8@ironman-filip
+DTSTAMP:20261129T074432Z
+DTSTART;TZID=Europe/Copenhagen:20270111T160000
+DTEND;TZID=Europe/Copenhagen:20270111T170000
+SUMMARY:Cykel: Cykel – Z2 (cykelblok før Vietnam) (uge 20)
+DESCRIPTION:60 min jævnt i Z2 (180-205 W)\, kadence 85-95 rpm. Dag 1 af en
+  kort cykelblok (man-ons) inden afrejsen. Valgfri\, hvis du er træt efter
+  uge 18-19. Zwift i ERG.
+END:VEVENT
+BEGIN:VEVENT
+UID:2027-01-11-mon_strength-12b36ac6-4028-5e70-9ecc-296befc6a8f1@ironman-fi
+ lip
 DTSTAMP:20261108T221447Z
 DTSTART;TZID=Europe/Copenhagen:20270111T180000
 DTEND;TZID=Europe/Copenhagen:20270111T181900
@@ -1873,350 +1913,233 @@ DESCRIPTION:19 min. Fokus på cykel/løbe-specifik styrke: enbens squats\,
 END:VEVENT
 BEGIN:VEVENT
 UID:2027-01-12-tue_bike-585f2d3f-acb8-5e9f-ba44-511035dd69d0@ironman-filip
-DTSTAMP:20261108T221447Z
+DTSTAMP:20261129T074432Z
 DTSTART;TZID=Europe/Copenhagen:20270112T173000
-DTEND;TZID=Europe/Copenhagen:20270112T181500
-SUMMARY:Cykel: Cykel – Let restitutionstur (uge 20)
-DESCRIPTION:45 min rolig Z1-Z2 (150-185 W) med 4x30s høj kadence (105+ rpm
- ). Restitutionsuge - ingen intervaller. Indendørs på Zwift (Wahoo Kickr 
- Core\, ERG-mode) - sæt wattmålene herover direkte som et custom ERG-work
- out. Hold kadencen på din Garmin RPM-sensor omkring 85-95 rpm.
+DTEND;TZID=Europe/Copenhagen:20270112T184000
+SUMMARY:Cykel: Cykel – Threshold (løft FTP) (uge 20)
+DESCRIPTION:70 min i alt. Opvarmning 15 min. Hovedsæt: 2x20 min @ 260-275 
+ W (95-100% FTP – brug FTP fra testen 22. dec)\, 5 min let mellem. Udkør
+ sel Z1-Z2. Sidste hårde cykelpas i tre uger. Zwift i ERG\, kadence 90-100
+  rpm.
 END:VEVENT
 BEGIN:VEVENT
 UID:2027-01-13-wed_run-0293fa0d-df15-5bfb-a404-831a618e8fc4@ironman-filip
-DTSTAMP:20261108T221447Z
-DTSTART;TZID=Europe/Copenhagen:20270113T170000
-DTEND;TZID=Europe/Copenhagen:20270113T180600
-SUMMARY:Løb: Løb – Langtur (uge 20)
-DESCRIPTION:13 km (1.1 t) jævnt Z2\, ingen maratontempo denne gang (restit
- utionsuge). Rolig\, sammenhængende distance.
+DTSTAMP:20261129T074432Z
+DTSTART;TZID=Europe/Copenhagen:20270113T070000
+DTEND;TZID=Europe/Copenhagen:20270113T074200
+SUMMARY:Løb: Løb – Rolig (uge 20)
+DESCRIPTION:8 km roligt (Z1-Z2\, 5:05-5:30/km)\, gerne om morgenen før den
+  lange Z2-tur. Ingen fart – dagens hovedpas er cyklen.
 END:VEVENT
 BEGIN:VEVENT
-UID:2027-01-14-thu_bike-9d677c03-de04-52fb-8963-d73f48cdde85@ironman-filip
-DTSTAMP:20261108T221447Z
-DTSTART;TZID=Europe/Copenhagen:20270114T173000
-DTEND;TZID=Europe/Copenhagen:20270114T181500
-SUMMARY:Cykel: Cykel – Let restitutionstur (uge 20)
-DESCRIPTION:45 min rolig Z1-Z2 (150-185 W) med 4x30s høj kadence (105+ rpm
- ). Restitutionsuge - ingen intervaller. Indendørs på Zwift (Wahoo Kickr 
- Core\, ERG-mode) - sæt wattmålene herover direkte som et custom ERG-work
- out. Hold kadencen på din Garmin RPM-sensor omkring 85-95 rpm.
+UID:2027-01-13-wed_bike-9fbe9cc0-46c0-593a-b4e9-e3e4dee5983c@ironman-filip
+DTSTAMP:20261129T074432Z
+DTSTART;TZID=Europe/Copenhagen:20270113T100000
+DTEND;TZID=Europe/Copenhagen:20270113T123000
+SUMMARY:Cykel: Cykel – Lang Z2-tur (før Vietnam) (uge 20)
+DESCRIPTION:150 min (2\,5 t) jævnt i Z2 (180-205 W)\, ingen blokke. Øv nu
+ trition (60-90 g kulhydrat/t). Sidste cykeltur før Vietnam. Zwift i ERG\,
+  kadence 85-95 rpm.
 END:VEVENT
 BEGIN:VEVENT
-UID:2027-01-14-thu_run-1a2a30be-6198-5e97-9e03-00d6f1cc4ef2@ironman-filip
-DTSTAMP:20261108T221447Z
-DTSTART;TZID=Europe/Copenhagen:20270114T063000
-DTEND;TZID=Europe/Copenhagen:20270114T065800
-SUMMARY:Løb: Løb – Threshold-intervaller (uge 20)
-DESCRIPTION:5.5 km i alt (ca. 28 min). Hovedsæt: 3-5x1\,6 km @ Z4 threshol
- d\, 90s let jog mellem.
-END:VEVENT
-BEGIN:VEVENT
-UID:2027-01-16-sat_swim-95e1c9fb-9205-50ae-a564-a58e431f6a60@ironman-filip
-DTSTAMP:20261108T221447Z
+UID:2027-01-16-sat_run-bfeea3c0-9224-53da-abf7-8c8be9ab404b@ironman-filip
+DTSTAMP:20261129T074432Z
 DTSTART;TZID=Europe/Copenhagen:20270116T090000
-DTEND;TZID=Europe/Copenhagen:20270116T095000
-SUMMARY:Svøm: Svøm – Teknik & sculling (uge 20)
-DESCRIPTION:50 min i alt. Opvarmning 300m. Sculling-serie (front/mid/hip sc
- ull 4x50m)\, 6x50m med paddles/bøjer hvis til rådighed\, 4x100m build. N
- edjog 200m. Teknik forbliver prioritet selv når farten stiger.
+DTEND;TZID=Europe/Copenhagen:20270116T093200
+SUMMARY:Løb: Løb – Rolig (jetlag) (uge 20)
+DESCRIPTION:6 km meget roligt. Mest for at få rejsen ud af benene og vænn
+ e sig til varmen. Spring over\, hvis du er meget træt efter flyet.
 END:VEVENT
 BEGIN:VEVENT
-UID:2027-01-17-sun_bike-56116ece-955f-54d9-8220-0f575b30fda1@ironman-filip
-DTSTAMP:20261108T221447Z
-DTSTART;TZID=Europe/Copenhagen:20270117T090000
-DTEND;TZID=Europe/Copenhagen:20270117T110000
-SUMMARY:Cykel: Cykel – Rolig langtur (restitution) (uge 20)
-DESCRIPTION:120 min (2.0 t) jævnt i Z2 (165-190 W). Ingen blokke - restitu
- tionsuge. Direkte efter: 15 min brick-løb (se separat pas). Indendørs p
- å Zwift (Wahoo Kickr Core\, ERG-mode) - sæt wattmålene herover direkte 
- som et custom ERG-workout. Hold kadencen på din Garmin RPM-sensor omkring
-  85-95 rpm.
+UID:2027-01-17-sun_run-427a9bb1-00c8-583f-b178-e6a5ba1efb92@ironman-filip
+DTSTAMP:20261129T074432Z
+DTSTART;TZID=Europe/Copenhagen:20270117T070000
+DTEND;TZID=Europe/Copenhagen:20270117T074200
+SUMMARY:Løb: Løb – Rolig (uge 20)
+DESCRIPTION:8 km roligt\, tidligt om morgenen før varmen. Styr efter puls 
+ og fornemmelse – i 30 °C er det helt fint at løbe 10-20 s/km langsomme
+ re end herhjemme.
 END:VEVENT
 BEGIN:VEVENT
-UID:2027-01-17-sun_brick-b34bb0a7-b2db-5be1-ad4c-ce9a7a1fa204@ironman-filip
-DTSTAMP:20261108T221447Z
-DTSTART;TZID=Europe/Copenhagen:20270117T110000
-DTEND;TZID=Europe/Copenhagen:20270117T111500
-SUMMARY:Løb: Løb – Brick (af cyklen) (uge 20)
-DESCRIPTION:15 min let løb direkte efter cyklen\, Z2. Restitutionsuge - ba
- re find løbebenene og hold frekvensen.
+UID:2027-01-18-mon_run-8cf2e251-79d9-561b-a31e-03be0f33b740@ironman-filip
+DTSTAMP:20261129T074432Z
+DTSTART;TZID=Europe/Copenhagen:20270118T063000
+DTEND;TZID=Europe/Copenhagen:20270118T071200
+SUMMARY:Løb: Løb – Rolig (uge 21)
+DESCRIPTION:8 km roligt\, tidligt om morgenen før varmen. Styr efter puls 
+ og fornemmelse.
 END:VEVENT
 BEGIN:VEVENT
-UID:2027-01-18-mon_strength-cbb0bea8-3555-5bf1-a942-e3627c476c6d@ironman-filip
-DTSTAMP:20261108T221447Z
+UID:2027-01-18-mon_strength-cbb0bea8-3555-5bf1-a942-e3627c476c6d@ironman-fi
+ lip
+DTSTAMP:20261129T074432Z
 DTSTART;TZID=Europe/Copenhagen:20270118T180000
-DTEND;TZID=Europe/Copenhagen:20270118T182800
-SUMMARY:Styrke: Styrketræning – Skadesforebyggelse (uge 21)
-DESCRIPTION:28 min. Fokus på cykel/løbe-specifik styrke: enbens squats\, 
- nordic hamstring\, core (anti-rotation)\, skulder/rygstabilitet til svøm.
-  Progressiv belastning.
+DTEND;TZID=Europe/Copenhagen:20270118T183000
+SUMMARY:Styrke: Styrke – Kropsvægt (2×15 min) (uge 21)
+DESCRIPTION:2x15 min kropsvægt i ugen (mandag og torsdag): enbens squats\,
+  hoftebro på ét ben\, planke og sideplanke\, lægløft på trappetrin (l
+ angsomt ned)\, clamshells med miniband. Erstatter delvis svømmepassenes o
+ verkropsarbejde. Kan laves på hotelværelset.
 END:VEVENT
 BEGIN:VEVENT
-UID:2027-01-19-tue_bike-87ce0f51-9a4d-54fc-95ae-65e7b7ea9950@ironman-filip
-DTSTAMP:20261108T221447Z
-DTSTART;TZID=Europe/Copenhagen:20270119T173000
-DTEND;TZID=Europe/Copenhagen:20270119T184000
-SUMMARY:Cykel: Cykel – Threshold (løft FTP) (uge 21)
-DESCRIPTION:70 min i alt. Opvarmning 15 min. Hovedsæt: 2x20 min @ 260-275 
- W (95-100% FTP)\, 5 min let mellem. Udkørsel Z1-Z2. Indendørs på Zwift 
- (Wahoo Kickr Core\, ERG-mode) - sæt wattmålene herover direkte som et cu
- stom ERG-workout. Hold kadencen på din Garmin RPM-sensor omkring 90-100 r
- pm.
+UID:2027-01-19-tue_run-4c3cad37-40fd-596a-87f8-ccd61638f2e5@ironman-filip
+DTSTAMP:20261129T074432Z
+DTSTART;TZID=Europe/Copenhagen:20270119T063000
+DTEND;TZID=Europe/Copenhagen:20270119T071800
+SUMMARY:Løb: Løb – Threshold-intervaller (uge 21)
+DESCRIPTION:10 km i alt: 2 km opvarmning\, 4x1\,6 km @ threshold (3:58-4:05
+ /km herhjemme) med 90 s jog mellem\, resten nedjog. I varmen: styr efter p
+ uls/anstrengelse og lad tempoet falde 5-10 s/km frem for at presse. Løb t
+ idligt.
 END:VEVENT
 BEGIN:VEVENT
 UID:2027-01-20-wed_run-57b258ae-553f-512b-90de-75732866ee82@ironman-filip
-DTSTAMP:20261108T221447Z
+DTSTAMP:20261129T074432Z
 DTSTART;TZID=Europe/Copenhagen:20270120T170000
-DTEND;TZID=Europe/Copenhagen:20270120T191100
-SUMMARY:Løb: Løb – Langtur m. maratontempo (lang blok) (uge 21)
-DESCRIPTION:26 km (2.2 t). Z2 base med 50 min sammenhængende @ maratontemp
- o (4:35-4:45/km)\, placeret i anden halvdel af turen\, så du løber marat
- ontempo på trætte ben. Maratontempo = dit Ironman-maratonmål på 3:15 (
- ~4:37/km).
+DTEND;TZID=Europe/Copenhagen:20270120T184000
+SUMMARY:Løb: Løb – Langtur m. maratontempo (uge 21)
+DESCRIPTION:20 km (ca. 1\,7 t). Z2 (5:00-5:20/km) med 30 min sammenhængend
+ e @ maratontempo (4:35-4:45/km) i anden halvdel. Løb ved solopgang før v
+ armen\, tag væske og salt med. Er det meget varmt\, løb blokken efter pu
+ ls frem for pace.
 END:VEVENT
 BEGIN:VEVENT
-UID:2027-01-21-thu_bike-a9415a40-613d-5106-94d3-58b3651c66ee@ironman-filip
-DTSTAMP:20261108T221447Z
-DTSTART;TZID=Europe/Copenhagen:20270121T173000
-DTEND;TZID=Europe/Copenhagen:20270121T184000
-SUMMARY:Cykel: Cykel – 250W-intervaller (2x25 min) (uge 21)
-DESCRIPTION:70 min i alt. Opvarmning 15 min stigende. Hovedsæt: 2x25 min @
-  præcis 250 W i ERG\, 4-5 min let (150 W) mellem. Resten Z2. (250 W = ca.
-  91% af din nuværende FTP på ~275 W - procenten falder\, efterhånden so
- m FTP stiger.) Formålet er at vænne krop og hoved til race-watten. Kan d
- u ikke gennemføre sidste blok\, så stop den og notér det - det er et si
- gnal om at FTP endnu ikke er fulgt med. Indendørs på Zwift (Wahoo Kickr 
- Core\, ERG-mode) - sæt wattmålene herover direkte som et custom ERG-work
- out. Hold kadencen på din Garmin RPM-sensor omkring 90-100 rpm.
-END:VEVENT
-BEGIN:VEVENT
-UID:2027-01-21-thu_run-69c27098-8160-56eb-b891-7689fe82a6b0@ironman-filip
-DTSTAMP:20261108T221447Z
-DTSTART;TZID=Europe/Copenhagen:20270121T063000
-DTEND;TZID=Europe/Copenhagen:20270121T071200
-SUMMARY:Løb: Løb – Threshold-intervaller (uge 21)
-DESCRIPTION:8.5 km i alt (ca. 42 min). Hovedsæt: 3-5x1\,6 km @ Z4 threshol
- d\, 90s let jog mellem.
-END:VEVENT
-BEGIN:VEVENT
-UID:2027-01-22-fri_swim-3bb73338-762b-5971-8f54-8e43685675fb@ironman-filip
-DTSTAMP:20261108T221447Z
+UID:2027-01-22-fri_run-33b4de63-b333-5e05-a4b8-b25b3c6c17c4@ironman-filip
+DTSTAMP:20261129T074432Z
 DTSTART;TZID=Europe/Copenhagen:20270122T063000
-DTEND;TZID=Europe/Copenhagen:20270122T072100
-SUMMARY:Svøm: Svøm – CSS-intervaller (udholdenhed) (uge 21)
-DESCRIPTION:51 min i alt. Opvarmning 300m. Hovedsæt: intervaller omkring C
- SS-tempo (din kritiske svømmehastighed fra testen)\, fx 8-12x100m @ CSS-t
- empo +3-5s\, 15-20s pause. Byg reps/distance uge for uge inden for blokken
- . Nedjog 200m.
+DTEND;TZID=Europe/Copenhagen:20270122T070700
+SUMMARY:Løb: Løb – Rolig + strides (uge 21)
+DESCRIPTION:7 km roligt (5:05-5:30/km) med 6x20 s strides til sidst. Stride
+ s er korte\, afslappede accelerationer – ikke sprint.
 END:VEVENT
 BEGIN:VEVENT
-UID:2027-01-23-sat_swim-350290ea-fa45-5745-9061-170b4e9f4ed6@ironman-filip
-DTSTAMP:20261108T221447Z
-DTSTART;TZID=Europe/Copenhagen:20270123T090000
-DTEND;TZID=Europe/Copenhagen:20270123T093400
-SUMMARY:Svøm: Svøm – Teknik & sculling (uge 21)
-DESCRIPTION:34 min i alt. Opvarmning 300m. Sculling-serie (front/mid/hip sc
- ull 4x50m)\, 6x50m med paddles/bøjer hvis til rådighed\, 4x100m build. N
- edjog 200m. Teknik forbliver prioritet selv når farten stiger.
+UID:2027-01-24-sun_run-ad0b6909-9944-5bff-89ef-f6d16fa34eb9@ironman-filip
+DTSTAMP:20261129T074432Z
+DTSTART;TZID=Europe/Copenhagen:20270124T070000
+DTEND;TZID=Europe/Copenhagen:20270124T074200
+SUMMARY:Løb: Løb – Rolig (uge 21)
+DESCRIPTION:8 km roligt\, tidligt om morgenen. Ugen i alt: ca. 53 km (loft 
+ 55 km).
 END:VEVENT
 BEGIN:VEVENT
-UID:2027-01-24-sun_bike-c2ec4fc4-71f5-5cdd-9533-9785510fc71a@ironman-filip
-DTSTAMP:20261108T221447Z
-DTSTART;TZID=Europe/Copenhagen:20270124T090000
-DTEND;TZID=Europe/Copenhagen:20270124T123000
-SUMMARY:Cykel: Cykel – Lang tur m. 250W-blokke (uge 21)
-DESCRIPTION:210 min (3.5 t). Z2 (180-205 W) med 3x20 min @ 250 W i anden ha
- lvdel\, 5-10 min Z2 mellem - dog højst 90% af din aktuelle FTP\, så læn
- ge 250 W ligger over det. (250 W = ca. 91% af din nuværende FTP på ~275 
- W - procenten falder\, efterhånden som FTP stiger.) Praktiser race-nutrit
- ion for fuld distance. Direkte efter: 30 min brick-løb (se separat pas). 
- Indendørs på Zwift (Wahoo Kickr Core\, ERG-mode) - sæt wattmålene hero
- ver direkte som et custom ERG-workout. Hold kadencen på din Garmin RPM-se
- nsor omkring 85-95 rpm.
+UID:2027-01-25-mon_run-c076a61c-8400-56b4-84aa-16899413e33c@ironman-filip
+DTSTAMP:20261129T074432Z
+DTSTART;TZID=Europe/Copenhagen:20270125T063000
+DTEND;TZID=Europe/Copenhagen:20270125T071200
+SUMMARY:Løb: Løb – Rolig (uge 22)
+DESCRIPTION:8 km roligt\, tidligt om morgenen før varmen. Styr efter puls 
+ og fornemmelse.
 END:VEVENT
 BEGIN:VEVENT
-UID:2027-01-24-sun_brick-2efd7b98-258f-5cc3-80bf-a298ad3a0b26@ironman-filip
-DTSTAMP:20261108T221447Z
-DTSTART;TZID=Europe/Copenhagen:20270124T123000
-DTEND;TZID=Europe/Copenhagen:20270124T130000
-SUMMARY:Løb: Løb – Brick (af cyklen) (uge 21)
-DESCRIPTION:30 min løb direkte efter den lange tur. Første 10 min Z2 for 
- at finde løbebenene\, derefter 15 min @ maratontempo (4:35-4:45/km)\, 5 m
- in let. Erstatter mandagens rolige tur - øv skiftet og løb på trætte c
- ykelben.
-END:VEVENT
-BEGIN:VEVENT
-UID:2027-01-25-mon_strength-f806ba1b-77a9-5e86-981e-74c72a8b0b07@ironman-filip
-DTSTAMP:20261108T221447Z
+UID:2027-01-25-mon_strength-f806ba1b-77a9-5e86-981e-74c72a8b0b07@ironman-fi
+ lip
+DTSTAMP:20261129T074432Z
 DTSTART;TZID=Europe/Copenhagen:20270125T180000
-DTEND;TZID=Europe/Copenhagen:20270125T182800
-SUMMARY:Styrke: Styrketræning – Skadesforebyggelse (uge 22)
-DESCRIPTION:28 min. Fokus på cykel/løbe-specifik styrke: enbens squats\, 
- nordic hamstring\, core (anti-rotation)\, skulder/rygstabilitet til svøm.
-  Progressiv belastning.
+DTEND;TZID=Europe/Copenhagen:20270125T183000
+SUMMARY:Styrke: Styrke – Kropsvægt (2×15 min) (uge 22)
+DESCRIPTION:2x15 min kropsvægt i ugen (mandag og torsdag): enbens squats\,
+  hoftebro på ét ben\, planke og sideplanke\, lægløft på trappetrin (l
+ angsomt ned)\, clamshells med miniband. Erstatter delvis svømmepassenes o
+ verkropsarbejde. Kan laves på hotelværelset.
 END:VEVENT
 BEGIN:VEVENT
-UID:2027-01-26-tue_bike-037df59e-bdb9-520c-aebc-98b38205cca6@ironman-filip
-DTSTAMP:20261108T221447Z
-DTSTART;TZID=Europe/Copenhagen:20270126T173000
-DTEND;TZID=Europe/Copenhagen:20270126T184000
-SUMMARY:Cykel: Cykel – Threshold (løft FTP) (uge 22)
-DESCRIPTION:70 min i alt. Opvarmning 15 min. Hovedsæt: 2x20 min @ 260-275 
- W (95-100% FTP)\, 5 min let mellem. Udkørsel Z1-Z2. Indendørs på Zwift 
- (Wahoo Kickr Core\, ERG-mode) - sæt wattmålene herover direkte som et cu
- stom ERG-workout. Hold kadencen på din Garmin RPM-sensor omkring 90-100 r
- pm.
+UID:2027-01-26-tue_run-8bc0f72c-353b-5bc4-8aa2-256ed740cc4c@ironman-filip
+DTSTAMP:20261129T074432Z
+DTSTART;TZID=Europe/Copenhagen:20270126T063000
+DTEND;TZID=Europe/Copenhagen:20270126T071800
+SUMMARY:Løb: Løb – Threshold-intervaller (uge 22)
+DESCRIPTION:10 km i alt: 2 km opvarmning\, 4x1\,6 km @ threshold (3:58-4:05
+ /km herhjemme) med 90 s jog mellem\, resten nedjog. I varmen: styr efter p
+ uls/anstrengelse og lad tempoet falde 5-10 s/km frem for at presse. Løb t
+ idligt.
 END:VEVENT
 BEGIN:VEVENT
 UID:2027-01-27-wed_run-8279dda0-0512-5824-b75a-3796655d25fb@ironman-filip
-DTSTAMP:20261108T221447Z
+DTSTAMP:20261129T074432Z
 DTSTART;TZID=Europe/Copenhagen:20270127T170000
-DTEND;TZID=Europe/Copenhagen:20270127T191100
-SUMMARY:Løb: Løb – Langtur m. maratontempo (lang blok) (uge 22)
-DESCRIPTION:26 km (2.2 t). Z2 base med 50 min sammenhængende @ maratontemp
- o (4:35-4:45/km)\, placeret i anden halvdel af turen\, så du løber marat
- ontempo på trætte ben. Maratontempo = dit Ironman-maratonmål på 3:15 (
- ~4:37/km).
+DTEND;TZID=Europe/Copenhagen:20270127T185000
+SUMMARY:Løb: Løb – Langtur m. maratontempo (uge 22)
+DESCRIPTION:22 km (ca. 1\,8 t). Z2 (5:00-5:20/km) med 40 min sammenhængend
+ e @ maratontempo (4:35-4:45/km) i anden halvdel. Løb ved solopgang før v
+ armen\, tag væske og salt med. Er det meget varmt\, løb blokken efter pu
+ ls frem for pace.
 END:VEVENT
 BEGIN:VEVENT
-UID:2027-01-28-thu_bike-9ac46b7a-553b-50b2-a888-26b8f6c98b76@ironman-filip
-DTSTAMP:20261108T221447Z
-DTSTART;TZID=Europe/Copenhagen:20270128T173000
-DTEND;TZID=Europe/Copenhagen:20270128T184000
-SUMMARY:Cykel: Cykel – 250W-intervaller (2x25 min) (uge 22)
-DESCRIPTION:70 min i alt. Opvarmning 15 min stigende. Hovedsæt: 2x25 min @
-  præcis 250 W i ERG\, 4-5 min let (150 W) mellem. Resten Z2. (250 W = ca.
-  91% af din nuværende FTP på ~275 W - procenten falder\, efterhånden so
- m FTP stiger.) Formålet er at vænne krop og hoved til race-watten. Kan d
- u ikke gennemføre sidste blok\, så stop den og notér det - det er et si
- gnal om at FTP endnu ikke er fulgt med. Indendørs på Zwift (Wahoo Kickr 
- Core\, ERG-mode) - sæt wattmålene herover direkte som et custom ERG-work
- out. Hold kadencen på din Garmin RPM-sensor omkring 90-100 rpm.
-END:VEVENT
-BEGIN:VEVENT
-UID:2027-01-28-thu_run-461ace57-b8e8-5907-bf38-a15238d839db@ironman-filip
-DTSTAMP:20261108T221447Z
-DTSTART;TZID=Europe/Copenhagen:20270128T063000
-DTEND;TZID=Europe/Copenhagen:20270128T071200
-SUMMARY:Løb: Løb – Threshold-intervaller (uge 22)
-DESCRIPTION:8.5 km i alt (ca. 42 min). Hovedsæt: 3-5x1\,6 km @ Z4 threshol
- d\, 90s let jog mellem.
-END:VEVENT
-BEGIN:VEVENT
-UID:2027-01-29-fri_swim-7d6fedc6-d110-5dc6-91e6-617e7b7c46d8@ironman-filip
-DTSTAMP:20261108T221447Z
+UID:2027-01-29-fri_run-2f939713-5ea5-5b6f-ad6b-9f6c321df3b8@ironman-filip
+DTSTAMP:20261129T074432Z
 DTSTART;TZID=Europe/Copenhagen:20270129T063000
-DTEND;TZID=Europe/Copenhagen:20270129T072100
-SUMMARY:Svøm: Svøm – CSS-intervaller (udholdenhed) (uge 22)
-DESCRIPTION:51 min i alt. Opvarmning 300m. Hovedsæt: intervaller omkring C
- SS-tempo (din kritiske svømmehastighed fra testen)\, fx 8-12x100m @ CSS-t
- empo +3-5s\, 15-20s pause. Byg reps/distance uge for uge inden for blokken
- . Nedjog 200m.
+DTEND;TZID=Europe/Copenhagen:20270129T070700
+SUMMARY:Løb: Løb – Rolig + strides (uge 22)
+DESCRIPTION:7 km roligt (5:05-5:30/km) med 6x20 s strides til sidst. Stride
+ s er korte\, afslappede accelerationer – ikke sprint.
 END:VEVENT
 BEGIN:VEVENT
-UID:2027-01-30-sat_swim-41644e2f-8555-5389-a899-0eae89f1e9df@ironman-filip
-DTSTAMP:20261108T221447Z
-DTSTART;TZID=Europe/Copenhagen:20270130T090000
-DTEND;TZID=Europe/Copenhagen:20270130T093400
-SUMMARY:Svøm: Svøm – Teknik & sculling (uge 22)
-DESCRIPTION:34 min i alt. Opvarmning 300m. Sculling-serie (front/mid/hip sc
- ull 4x50m)\, 6x50m med paddles/bøjer hvis til rådighed\, 4x100m build. N
- edjog 200m. Teknik forbliver prioritet selv når farten stiger.
+UID:2027-01-31-sun_run-1589fc41-6e7b-5595-ba71-28864e3e69af@ironman-filip
+DTSTAMP:20261129T074432Z
+DTSTART;TZID=Europe/Copenhagen:20270131T070000
+DTEND;TZID=Europe/Copenhagen:20270131T074200
+SUMMARY:Løb: Løb – Rolig (uge 22)
+DESCRIPTION:8 km roligt\, tidligt om morgenen. Ugen i alt: ca. 55 km (lofte
+ t).
 END:VEVENT
 BEGIN:VEVENT
-UID:2027-01-31-sun_bike-58ceabad-f90f-5a8d-9ee7-6b5faa9882ed@ironman-filip
-DTSTAMP:20261108T221447Z
-DTSTART;TZID=Europe/Copenhagen:20270131T090000
-DTEND;TZID=Europe/Copenhagen:20270131T124500
-SUMMARY:Cykel: Cykel – Lang tur m. 250W-blokke (uge 22)
-DESCRIPTION:225 min (3.8 t). Z2 (180-205 W) med 3x20 min @ 250 W i anden ha
- lvdel\, 5-10 min Z2 mellem - dog højst 90% af din aktuelle FTP\, så læn
- ge 250 W ligger over det. (250 W = ca. 91% af din nuværende FTP på ~275 
- W - procenten falder\, efterhånden som FTP stiger.) Praktiser race-nutrit
- ion for fuld distance. Direkte efter: 30 min brick-løb (se separat pas). 
- Indendørs på Zwift (Wahoo Kickr Core\, ERG-mode) - sæt wattmålene hero
- ver direkte som et custom ERG-workout. Hold kadencen på din Garmin RPM-se
- nsor omkring 85-95 rpm.
+UID:2027-02-01-mon_run-675dd017-d612-5f78-94f1-d0856bc56ec4@ironman-filip
+DTSTAMP:20261129T074432Z
+DTSTART;TZID=Europe/Copenhagen:20270201T063000
+DTEND;TZID=Europe/Copenhagen:20270201T071200
+SUMMARY:Løb: Løb – Rolig (uge 23)
+DESCRIPTION:8 km roligt\, tidligt om morgenen. Sidste uge i Vietnam – lø
+ bet trappes ned til ca. 32 km\, så du kommer frisk hjem til cyklen.
 END:VEVENT
 BEGIN:VEVENT
-UID:2027-01-31-sun_brick-3b37caed-78b8-5fea-a049-9310277c300f@ironman-filip
-DTSTAMP:20261108T221447Z
-DTSTART;TZID=Europe/Copenhagen:20270131T124500
-DTEND;TZID=Europe/Copenhagen:20270131T131500
-SUMMARY:Løb: Løb – Brick (af cyklen) (uge 22)
-DESCRIPTION:30 min løb direkte efter den lange tur. Første 10 min Z2 for 
- at finde løbebenene\, derefter 15 min @ maratontempo (4:35-4:45/km)\, 5 m
- in let. Erstatter mandagens rolige tur - øv skiftet og løb på trætte c
- ykelben.
-END:VEVENT
-BEGIN:VEVENT
-UID:2027-02-01-mon_strength-e6881dd2-56e6-55f8-807b-1655cdb04775@ironman-filip
-DTSTAMP:20261108T221447Z
+UID:2027-02-01-mon_strength-e6881dd2-56e6-55f8-807b-1655cdb04775@ironman-fi
+ lip
+DTSTAMP:20261129T074432Z
 DTSTART;TZID=Europe/Copenhagen:20270201T180000
-DTEND;TZID=Europe/Copenhagen:20270201T182900
-SUMMARY:Styrke: Styrketræning – Skadesforebyggelse (uge 23)
-DESCRIPTION:29 min. Fokus på cykel/løbe-specifik styrke: enbens squats\, 
- nordic hamstring\, core (anti-rotation)\, skulder/rygstabilitet til svøm.
-  Progressiv belastning.
+DTEND;TZID=Europe/Copenhagen:20270201T181500
+SUMMARY:Styrke: Styrke – Kropsvægt (15 min) (uge 23)
+DESCRIPTION:15 min kropsvægt: enbens squats\, hoftebro på ét ben\, plank
+ e og sideplanke\, lægløft på trappetrin\, clamshells med miniband. Kun 
+ én gang denne uge – du rejser hjem torsdag.
 END:VEVENT
 BEGIN:VEVENT
-UID:2027-02-02-tue_bike-81f64142-aeb6-5ed7-96f3-b918e4f5e12f@ironman-filip
-DTSTAMP:20261108T221447Z
-DTSTART;TZID=Europe/Copenhagen:20270202T173000
-DTEND;TZID=Europe/Copenhagen:20270202T184000
-SUMMARY:Cykel: Cykel – Threshold (løft FTP) (uge 23)
-DESCRIPTION:70 min i alt. Opvarmning 15 min. Hovedsæt: 2x20 min @ 260-275 
- W (95-100% FTP)\, 5 min let mellem. Udkørsel Z1-Z2. Indendørs på Zwift 
- (Wahoo Kickr Core\, ERG-mode) - sæt wattmålene herover direkte som et cu
- stom ERG-workout. Hold kadencen på din Garmin RPM-sensor omkring 90-100 r
- pm.
+UID:2027-02-02-tue_run-12310d0a-f656-5577-a1a7-40ebc2ee22db@ironman-filip
+DTSTAMP:20261129T074432Z
+DTSTART;TZID=Europe/Copenhagen:20270202T063000
+DTEND;TZID=Europe/Copenhagen:20270202T071000
+SUMMARY:Løb: Løb – Threshold-intervaller (kort) (uge 23)
+DESCRIPTION:8 km i alt: 2 km opvarmning\, 3x1\,6 km @ threshold (3:58-4:05/
+ km herhjemme) med 90 s jog\, resten nedjog. Styr efter puls i varmen.
 END:VEVENT
 BEGIN:VEVENT
 UID:2027-02-03-wed_run-17ccf588-1a66-5f3f-822f-90ba9f2f11e7@ironman-filip
-DTSTAMP:20261108T221447Z
+DTSTAMP:20261129T074432Z
 DTSTART;TZID=Europe/Copenhagen:20270203T170000
-DTEND;TZID=Europe/Copenhagen:20270203T191100
-SUMMARY:Løb: Løb – Langtur m. maratontempo (lang blok) (uge 23)
-DESCRIPTION:26 km (2.2 t). Z2 base med 50 min sammenhængende @ maratontemp
- o (4:35-4:45/km)\, placeret i anden halvdel af turen\, så du løber marat
- ontempo på trætte ben. Maratontempo = dit Ironman-maratonmål på 3:15 (
- ~4:37/km).
-END:VEVENT
-BEGIN:VEVENT
-UID:2027-02-04-thu_bike-333bf921-dcb7-563f-8c5c-4b231a0d97da@ironman-filip
-DTSTAMP:20261108T221447Z
-DTSTART;TZID=Europe/Copenhagen:20270204T173000
-DTEND;TZID=Europe/Copenhagen:20270204T184000
-SUMMARY:Cykel: Cykel – 250W-intervaller (2x25 min) (uge 23)
-DESCRIPTION:70 min i alt. Opvarmning 15 min stigende. Hovedsæt: 2x25 min @
-  præcis 250 W i ERG\, 4-5 min let (150 W) mellem. Resten Z2. (250 W = ca.
-  91% af din nuværende FTP på ~275 W - procenten falder\, efterhånden so
- m FTP stiger.) Formålet er at vænne krop og hoved til race-watten. Kan d
- u ikke gennemføre sidste blok\, så stop den og notér det - det er et si
- gnal om at FTP endnu ikke er fulgt med. Indendørs på Zwift (Wahoo Kickr 
- Core\, ERG-mode) - sæt wattmålene herover direkte som et custom ERG-work
- out. Hold kadencen på din Garmin RPM-sensor omkring 90-100 rpm.
-END:VEVENT
-BEGIN:VEVENT
-UID:2027-02-04-thu_run-5508c15a-dc7f-582f-b50d-36cf609a2752@ironman-filip
-DTSTAMP:20261108T221447Z
-DTSTART;TZID=Europe/Copenhagen:20270204T063000
-DTEND;TZID=Europe/Copenhagen:20270204T071200
-SUMMARY:Løb: Løb – Threshold-intervaller (uge 23)
-DESCRIPTION:8.5 km i alt (ca. 42 min). Hovedsæt: 3-5x1\,6 km @ Z4 threshol
- d\, 90s let jog mellem.
+DTEND;TZID=Europe/Copenhagen:20270203T182200
+SUMMARY:Løb: Løb – Langtur (nedtrappet) (uge 23)
+DESCRIPTION:16 km (ca. 1\,4 t). Z2 (5:00-5:20/km) med 20 min @ maratontempo
+  (4:35-4:45/km) mod slutningen. Kortere end de to foregående uger – dag
+ en før hjemrejsen.
 END:VEVENT
 BEGIN:VEVENT
 UID:2027-02-05-fri_swim-86bcb222-aa7f-5239-984c-5f3a7654df8e@ironman-filip
-DTSTAMP:20261108T221447Z
+DTSTAMP:20261129T074432Z
 DTSTART;TZID=Europe/Copenhagen:20270205T063000
-DTEND;TZID=Europe/Copenhagen:20270205T072100
-SUMMARY:Svøm: Svøm – CSS-intervaller (udholdenhed) (uge 23)
-DESCRIPTION:51 min i alt. Opvarmning 300m. Hovedsæt: intervaller omkring C
- SS-tempo (din kritiske svømmehastighed fra testen)\, fx 8-12x100m @ CSS-t
- empo +3-5s\, 15-20s pause. Byg reps/distance uge for uge inden for blokken
- . Nedjog 200m.
+DTEND;TZID=Europe/Copenhagen:20270205T070000
+SUMMARY:Svøm: Svøm – Genstart (rolig) (uge 23)
+DESCRIPTION:30 min roligt efter tre uger uden svømning: 300 m opvarmning\,
+  6x50 m catch-up\, 6x50 m fingertip drag\, 4x100 m rolig crawl\, 200 m ned
+ svøm. Ingen fart – jetlag og vandfornemmelse først.
+END:VEVENT
+BEGIN:VEVENT
+UID:2027-02-05-fri_bike-8a13cd34-e83f-5edb-9084-cdf4c4712a75@ironman-filip
+DTSTAMP:20261129T074432Z
+DTSTART;TZID=Europe/Copenhagen:20270205T173000
+DTEND;TZID=Europe/Copenhagen:20270205T183000
+SUMMARY:Cykel: Cykel – Genstart Z2 (uge 23)
+DESCRIPTION:60 min jævnt i Z2 (170-200 W)\, kadence 85-95 rpm. Første cyk
+ eltur efter tre uger – hold det roligt\, også hvis benene føles friske
+ . Zwift i ERG.
 END:VEVENT
 BEGIN:VEVENT
 UID:2027-02-06-sat_swim-56787df0-218e-57f9-83b1-d74cdd119710@ironman-filip
@@ -2230,32 +2153,37 @@ DESCRIPTION:34 min i alt. Opvarmning 300m. Sculling-serie (front/mid/hip sc
 END:VEVENT
 BEGIN:VEVENT
 UID:2027-02-07-sun_bike-9a823565-fcf1-5ac8-b5ba-cb6f8fa88072@ironman-filip
-DTSTAMP:20261108T221447Z
+DTSTAMP:20261129T074432Z
 DTSTART;TZID=Europe/Copenhagen:20270207T090000
-DTEND;TZID=Europe/Copenhagen:20270207T130000
-SUMMARY:Cykel: Cykel – Lang tur m. 250W-blokke (uge 23)
-DESCRIPTION:240 min (4.0 t). Z2 (180-205 W) med 3x20 min @ 250 W i anden ha
- lvdel\, 5-10 min Z2 mellem - dog højst 90% af din aktuelle FTP\, så læn
- ge 250 W ligger over det. (250 W = ca. 91% af din nuværende FTP på ~275 
- W - procenten falder\, efterhånden som FTP stiger.) Praktiser race-nutrit
- ion for fuld distance. Direkte efter: 30 min brick-løb (se separat pas). 
- Indendørs på Zwift (Wahoo Kickr Core\, ERG-mode) - sæt wattmålene hero
- ver direkte som et custom ERG-workout. Hold kadencen på din Garmin RPM-se
- nsor omkring 85-95 rpm.
+DTEND;TZID=Europe/Copenhagen:20270207T120000
+SUMMARY:Cykel: Cykel – Lang Z2-tur (genstart) (uge 23)
+DESCRIPTION:180 min (3\,0 t) jævnt i Z2 (180-205 W)\, ingen blokke. Øv nu
+ trition (60-90 g kulhydrat/t). Direkte efter: 15 min rolig brick-løb. Zwi
+ ft i ERG\, kadence 85-95 rpm.
 END:VEVENT
 BEGIN:VEVENT
 UID:2027-02-07-sun_brick-397aed41-3bf3-5541-ab73-0a21b5856cf6@ironman-filip
-DTSTAMP:20261108T221447Z
-DTSTART;TZID=Europe/Copenhagen:20270207T130000
-DTEND;TZID=Europe/Copenhagen:20270207T133000
+DTSTAMP:20261129T074432Z
+DTSTART;TZID=Europe/Copenhagen:20270207T120000
+DTEND;TZID=Europe/Copenhagen:20270207T121500
 SUMMARY:Løb: Løb – Brick (af cyklen) (uge 23)
-DESCRIPTION:30 min løb direkte efter den lange tur. Første 10 min Z2 for 
- at finde løbebenene\, derefter 15 min @ maratontempo (4:35-4:45/km)\, 5 m
- in let. Erstatter mandagens rolige tur - øv skiftet og løb på trætte c
- ykelben.
+DESCRIPTION:15 min roligt løb direkte efter cyklen\, Z2. Bare find løbebe
+ nene igen af cyklen.
 END:VEVENT
 BEGIN:VEVENT
-UID:2027-02-08-mon_strength-8aa62c5c-4ac8-565d-8711-be43ae3e66f8@ironman-filip
+UID:2027-02-08-mon_swim-94df4c42-4dba-569b-b188-cc4b0bae8dd8@ironman-filip
+DTSTAMP:20261129T074432Z
+DTSTART;TZID=Europe/Copenhagen:20270208T063000
+DTEND;TZID=Europe/Copenhagen:20270208T071000
+SUMMARY:Svøm: Svøm – Teknik (ekstra efter Vietnam) (uge 24)
+DESCRIPTION:40 min: 300 m opvarmning\, sculling-serie (front/mid/hip 4x50 m
+ )\, 6x50 m med pullbuoy\, 4x100 m build\, 200 m nedsvøm. Ekstra pas i uge
+  24-25\, fordi svømning er din svageste disciplin og har stået stille i 
+ tre uger.
+END:VEVENT
+BEGIN:VEVENT
+UID:2027-02-08-mon_strength-8aa62c5c-4ac8-565d-8711-be43ae3e66f8@ironman-fi
+ lip
 DTSTAMP:20261108T221447Z
 DTSTART;TZID=Europe/Copenhagen:20270208T180000
 DTEND;TZID=Europe/Copenhagen:20270208T182100
@@ -2266,14 +2194,13 @@ DESCRIPTION:21 min. Fokus på cykel/løbe-specifik styrke: enbens squats\,
 END:VEVENT
 BEGIN:VEVENT
 UID:2027-02-09-tue_bike-1bd6ab3a-7d5f-5b04-bff6-82149ba79430@ironman-filip
-DTSTAMP:20261108T221447Z
+DTSTAMP:20261129T074432Z
 DTSTART;TZID=Europe/Copenhagen:20270209T173000
-DTEND;TZID=Europe/Copenhagen:20270209T181500
-SUMMARY:Cykel: Cykel – Let restitutionstur (uge 24)
-DESCRIPTION:45 min rolig Z1-Z2 (150-185 W) med 4x30s høj kadence (105+ rpm
- ). Restitutionsuge - ingen intervaller. Indendørs på Zwift (Wahoo Kickr 
- Core\, ERG-mode) - sæt wattmålene herover direkte som et custom ERG-work
- out. Hold kadencen på din Garmin RPM-sensor omkring 85-95 rpm.
+DTEND;TZID=Europe/Copenhagen:20270209T184000
+SUMMARY:Cykel: Cykel – Threshold (løft FTP) (uge 24)
+DESCRIPTION:70 min i alt. Opvarmning 15 min. Hovedsæt: 2x20 min @ 255-270 
+ W (ca. 93-98 % af FTP – lidt under normalt\, da du lige er tilbage)\, 5 
+ min let mellem. Udkørsel Z1-Z2. Zwift i ERG\, kadence 90-100 rpm.
 END:VEVENT
 BEGIN:VEVENT
 UID:2027-02-10-wed_run-c791911a-fa4f-5ba1-905b-ff91e482d6d3@ironman-filip
@@ -2285,17 +2212,6 @@ DESCRIPTION:14 km (1.2 t) jævnt Z2\, ingen maratontempo denne gang (restit
  utionsuge). Rolig\, sammenhængende distance.
 END:VEVENT
 BEGIN:VEVENT
-UID:2027-02-11-thu_bike-efa57235-9b51-5f05-9361-b6cc9de3f522@ironman-filip
-DTSTAMP:20261108T221447Z
-DTSTART;TZID=Europe/Copenhagen:20270211T173000
-DTEND;TZID=Europe/Copenhagen:20270211T181500
-SUMMARY:Cykel: Cykel – Let restitutionstur (uge 24)
-DESCRIPTION:45 min rolig Z1-Z2 (150-185 W) med 4x30s høj kadence (105+ rpm
- ). Restitutionsuge - ingen intervaller. Indendørs på Zwift (Wahoo Kickr 
- Core\, ERG-mode) - sæt wattmålene herover direkte som et custom ERG-work
- out. Hold kadencen på din Garmin RPM-sensor omkring 85-95 rpm.
-END:VEVENT
-BEGIN:VEVENT
 UID:2027-02-11-thu_run-17383478-cdeb-5d1d-84c8-3da434ec47b0@ironman-filip
 DTSTAMP:20261108T221447Z
 DTSTART;TZID=Europe/Copenhagen:20270211T063000
@@ -2305,35 +2221,54 @@ DESCRIPTION:6.0 km i alt (ca. 30 min). Hovedsæt: 3-5x1\,6 km @ Z4 threshol
  d\, 90s let jog mellem.
 END:VEVENT
 BEGIN:VEVENT
+UID:2027-02-11-thu_bike-efa57235-9b51-5f05-9361-b6cc9de3f522@ironman-filip
+DTSTAMP:20261129T074432Z
+DTSTART;TZID=Europe/Copenhagen:20270211T173000
+DTEND;TZID=Europe/Copenhagen:20270211T184000
+SUMMARY:Cykel: Cykel – Threshold 250 W (3x15 min) (uge 24)
+DESCRIPTION:70 min i alt. Opvarmning 15 min stigende. Hovedsæt: 3x15 min @
+  250 W\, 4-5 min let (150 W) mellem. Resten Z2. Threshold-træning (ca. 91
+  % af FTP)\, ikke race-watt. Kan du ikke gennemføre sidste blok efter pau
+ sen\, så stop og notér det. Zwift i ERG\, kadence 90-100 rpm.
+END:VEVENT
+BEGIN:VEVENT
+UID:2027-02-12-fri_swim-a19e99ac-03af-580a-a9ec-ddc1a4e11587@ironman-filip
+DTSTAMP:20261129T074432Z
+DTSTART;TZID=Europe/Copenhagen:20270212T063000
+DTEND;TZID=Europe/Copenhagen:20270212T071500
+SUMMARY:Svøm: Svøm – CSS-intervaller (udholdenhed) (uge 24)
+DESCRIPTION:45 min i alt. Opvarmning 300 m. Hovedsæt: 8-10x100 m @ CSS-tem
+ po +3-5 s\, 15-20 s pause. Nedsvøm 200 m. Ekstra svømmepas efter Vietnam
+  (erstatter fredagens hviledag denne uge).
+END:VEVENT
+BEGIN:VEVENT
 UID:2027-02-13-sat_swim-5713d65f-50d8-5dc5-8921-c690ce040f6f@ironman-filip
-DTSTAMP:20261108T221447Z
+DTSTAMP:20261129T074432Z
 DTSTART;TZID=Europe/Copenhagen:20270213T090000
-DTEND;TZID=Europe/Copenhagen:20270213T095500
+DTEND;TZID=Europe/Copenhagen:20270213T094000
 SUMMARY:Svøm: Svøm – Teknik & sculling (uge 24)
-DESCRIPTION:55 min i alt. Opvarmning 300m. Sculling-serie (front/mid/hip sc
+DESCRIPTION:40 min i alt. Opvarmning 300m. Sculling-serie (front/mid/hip sc
  ull 4x50m)\, 6x50m med paddles/bøjer hvis til rådighed\, 4x100m build. N
  edjog 200m. Teknik forbliver prioritet selv når farten stiger.
 END:VEVENT
 BEGIN:VEVENT
 UID:2027-02-14-sun_bike-c2166119-981e-5412-acec-8f40b20282ed@ironman-filip
-DTSTAMP:20261108T221447Z
+DTSTAMP:20261129T074432Z
 DTSTART;TZID=Europe/Copenhagen:20270214T090000
-DTEND;TZID=Europe/Copenhagen:20270214T111500
-SUMMARY:Cykel: Cykel – Rolig langtur (restitution) (uge 24)
-DESCRIPTION:135 min (2.2 t) jævnt i Z2 (165-190 W). Ingen blokke - restitu
- tionsuge. Direkte efter: 15 min brick-løb (se separat pas). Indendørs p
- å Zwift (Wahoo Kickr Core\, ERG-mode) - sæt wattmålene herover direkte 
- som et custom ERG-workout. Hold kadencen på din Garmin RPM-sensor omkring
-  85-95 rpm.
+DTEND;TZID=Europe/Copenhagen:20270214T130000
+SUMMARY:Cykel: Cykel – Lang tur m. race-watt-blokke (uge 24)
+DESCRIPTION:240 min (4\,0 t). Z2 (180-205 W) med 2x45 min @ race-watt 210-2
+ 15 W (76-78 % af FTP)\, 10 min Z2 mellem. Race-nutrition (60-90 g kulhydra
+ t/t). Direkte efter: 20 min brick-løb. Zwift i ERG\, kadence 85-95 rpm.
 END:VEVENT
 BEGIN:VEVENT
 UID:2027-02-14-sun_brick-87fe9138-2a8f-5e93-9eec-5bd5b0c83177@ironman-filip
-DTSTAMP:20261108T221447Z
-DTSTART;TZID=Europe/Copenhagen:20270214T111500
-DTEND;TZID=Europe/Copenhagen:20270214T113000
+DTSTAMP:20261129T074432Z
+DTSTART;TZID=Europe/Copenhagen:20270214T130000
+DTEND;TZID=Europe/Copenhagen:20270214T132000
 SUMMARY:Løb: Løb – Brick (af cyklen) (uge 24)
-DESCRIPTION:15 min let løb direkte efter cyklen\, Z2. Restitutionsuge - ba
- re find løbebenene og hold frekvensen.
+DESCRIPTION:20 min løb direkte efter den lange tur\, Z2 (5:00-5:20/km). Fo
+ kus på hurtigt at finde rytme og kadence efter cyklen.
 END:VEVENT
 BEGIN:VEVENT
 UID:2027-02-15-mon_run-5395890b-183f-5d5b-b720-2b7dad636b1a@ironman-filip
@@ -2345,7 +2280,18 @@ DESCRIPTION:7 km i et stille\, roligt tempo (Z1-Z2\, ca. 36 min). Ren grund
  træning/restitution mellem de hårdere løbepas - ingen fartleg.
 END:VEVENT
 BEGIN:VEVENT
-UID:2027-02-15-mon_strength-0fa850c1-8d27-5d25-88fc-989d28dfef1c@ironman-filip
+UID:2027-02-15-mon_swim-311694b0-2f7e-5741-8e9a-8b7f6ceb9373@ironman-filip
+DTSTAMP:20261129T074432Z
+DTSTART;TZID=Europe/Copenhagen:20270215T063000
+DTEND;TZID=Europe/Copenhagen:20270215T071000
+SUMMARY:Svøm: Svøm – Teknik (ekstra efter Vietnam) (uge 25)
+DESCRIPTION:40 min: 300 m opvarmning\, sculling-serie (front/mid/hip 4x50 m
+ )\, 6x50 m med pullbuoy\, 4x100 m build\, 200 m nedsvøm. Sidste ekstra sv
+ ømmepas efter Vietnam. Roligt – CSS-testen ligger lørdag.
+END:VEVENT
+BEGIN:VEVENT
+UID:2027-02-15-mon_strength-0fa850c1-8d27-5d25-88fc-989d28dfef1c@ironman-fi
+ lip
 DTSTAMP:20261108T221447Z
 DTSTART;TZID=Europe/Copenhagen:20270215T180000
 DTEND;TZID=Europe/Copenhagen:20270215T183000
@@ -2354,48 +2300,39 @@ DESCRIPTION:30 min. Vedligeholdelse - let belastning\, mobilitet og aktiver
  ing. Ikke tung styrke tæt på race-specifik belastning.
 END:VEVENT
 BEGIN:VEVENT
-UID:2027-02-16-tue_bike_test-f2b12fc7-7d3d-54d2-aff8-1b132b75276f@ironman-filip
-DTSTAMP:20261108T221447Z
+UID:2027-02-16-tue_bike-b46abbe5-444d-5e9e-ac54-1aee7d775823@ironman-filip
+DTSTAMP:20261129T074432Z
 DTSTART;TZID=Europe/Copenhagen:20270216T173000
-DTEND;TZID=Europe/Copenhagen:20270216T183000
-SUMMARY:Cykel: Cykel – FTP-test (uge 25)
-DESCRIPTION:20 min opvarmning inkl. 3x3 min stigende. Herefter 20 min all-o
- ut tidsforsøg (eller ramp-test). FTP ≈ 95% af 20-min gennemsnitseffekt.
-  Brug resultatet til at opdatere effektzonerne og race-watten. 15 min nedj
- og. Udføres på Zwift/Kickr: kør opvarmningen i ERG-mode\, men skift til
-  almindelig modstand (Zwift 'Sim'/frikørsel) til selve de 20 min all-out 
- - ERG-mode låser watten fast og giver derfor et misvisende testresultat.
+DTEND;TZID=Europe/Copenhagen:20270216T184500
+SUMMARY:Cykel: Cykel – Rolig Z2 (testuge) (uge 25)
+DESCRIPTION:75 min jævnt Z2 (170-200 W). Testuge – ingen intervaller\, s
+ å FTP-testen torsdag ikke bliver påvirket. Zwift i ERG\, kadence 85-95 r
+ pm.
 END:VEVENT
 BEGIN:VEVENT
 UID:2027-02-17-wed_run-6d533bc4-57c6-55da-975e-671aa673ae8d@ironman-filip
-DTSTAMP:20261108T221447Z
+DTSTAMP:20261129T074432Z
 DTSTART;TZID=Europe/Copenhagen:20270217T170000
-DTEND;TZID=Europe/Copenhagen:20270217T192100
+DTEND;TZID=Europe/Copenhagen:20270217T184100
 SUMMARY:Løb: Løb – Langtur (uge 25)
-DESCRIPTION:28 km (2.4 t) jævnt Z2\, ingen maratontempo denne gang (testug
- e - benene skal være friske til testene). Rolig\, sammenhængende distanc
- e.
+DESCRIPTION:20 km (ca. 1\,7 t) jævnt Z2 (5:00-5:20/km)\, ingen maratontemp
+ o (testuge – benene skal være friske til 5 km-testen fredag). Kortere e
+ nd planlagt\, da FTP- og løbetesten er flyttet til torsdag/fredag.
 END:VEVENT
 BEGIN:VEVENT
-UID:2027-02-18-thu_bike-c4704533-2ec2-5626-976d-a348b990fbf4@ironman-filip
-DTSTAMP:20261108T221447Z
+UID:2027-02-18-thu_bike_test-bae56abd-700b-564b-a219-4f22bd2425cb@ironman-f
+ ilip
+DTSTAMP:20261129T074432Z
 DTSTART;TZID=Europe/Copenhagen:20270218T173000
-DTEND;TZID=Europe/Copenhagen:20270218T184500
-SUMMARY:Cykel: Cykel – Rolig Z2 (testuge) (uge 25)
-DESCRIPTION:75 min jævnt Z2 (170-200 W). Testuge - ingen intervaller\, så
-  testene ikke bliver påvirket. Indendørs på Zwift (Wahoo Kickr Core\, E
- RG-mode) - sæt wattmålene herover direkte som et custom ERG-workout. Hol
- d kadencen på din Garmin RPM-sensor omkring 85-95 rpm.
-END:VEVENT
-BEGIN:VEVENT
-UID:2027-02-18-thu_run_test-fccef7fd-207f-5aca-9769-ae373abeece0@ironman-filip
-DTSTAMP:20261108T221447Z
-DTSTART;TZID=Europe/Copenhagen:20270218T063000
-DTEND;TZID=Europe/Copenhagen:20270218T072500
-SUMMARY:Løb: Løb – 5 km test (uge 25)
-DESCRIPTION:15 min opvarmning. 5 km all-out på bane/fladt underlag. Brug r
- esultatet til at genberegne løbetempo-zoner og maratonpace-target. 10 min
-  nedjog.
+DTEND;TZID=Europe/Copenhagen:20270218T183000
+SUMMARY:Cykel: Cykel – FTP-test (uge 25)
+DESCRIPTION:Flyttet fra tirsdag til torsdag\, så du er friskere efter Viet
+ nam og uge 24. 20 min opvarmning inkl. 3x3 min stigende. Herefter 20 min a
+ ll-out tidsforsøg (eller ramp-test). FTP ≈ 95% af 20-min gennemsnitseff
+ ekt. Brug resultatet til at opdatere effektzonerne og race-watten (76-78 %
+  af FTP). 15 min nedjog. På Zwift/Kickr: kør opvarmningen i ERG\, men sk
+ ift til almindelig modstand (Sim/frikørsel) til de 20 min all-out – ERG
+  låser watten og giver et misvisende resultat.
 END:VEVENT
 BEGIN:VEVENT
 UID:2027-02-19-fri_swim-ead83d00-e26d-5b0c-9210-0f658de14d94@ironman-filip
@@ -2409,7 +2346,21 @@ DESCRIPTION:60 min i alt. Opvarmning 300m. Hovedsæt: intervaller omkring C
  . Nedjog 200m.
 END:VEVENT
 BEGIN:VEVENT
-UID:2027-02-20-sat_swim_test-c332f258-a8a4-5d0b-9afc-3b65ac62d61f@ironman-filip
+UID:2027-02-19-fri_run_test-c158bc76-de00-57e2-a987-d11bf0587609@ironman-fi
+ lip
+DTSTAMP:20261129T074432Z
+DTSTART;TZID=Europe/Copenhagen:20270219T170000
+DTEND;TZID=Europe/Copenhagen:20270219T175500
+SUMMARY:Løb: Løb – 5 km test (uge 25)
+DESCRIPTION:Flyttet fra torsdag til fredag\, så den ikke ligger lige efter
+  langturen. 15 min opvarmning. 5 km all-out på bane/fladt underlag. Resul
+ tatet bruges til at genberegne løbezoner og maratontempo (mål 3:15 = ca.
+  4:37/km). 10 min nedjog. Svøm fredagens CSS-pas om morgenen og testen om
+  eftermiddagen – eller byt dem\, hvis det passer bedre.
+END:VEVENT
+BEGIN:VEVENT
+UID:2027-02-20-sat_swim_test-c332f258-a8a4-5d0b-9afc-3b65ac62d61f@ironman-f
+ ilip
 DTSTAMP:20261108T221447Z
 DTSTART;TZID=Europe/Copenhagen:20270220T090000
 DTEND;TZID=Europe/Copenhagen:20270220T094500
@@ -2421,16 +2372,14 @@ DESCRIPTION:Opvarmning 300-400m. Svøm 400m all-out (noter tid)\, 5-8 min p
 END:VEVENT
 BEGIN:VEVENT
 UID:2027-02-21-sun_bike-c16a4775-2284-5b82-a0d7-507866468e4c@ironman-filip
-DTSTAMP:20261108T221447Z
+DTSTAMP:20261129T074432Z
 DTSTART;TZID=Europe/Copenhagen:20270221T090000
 DTEND;TZID=Europe/Copenhagen:20270221T130000
 SUMMARY:Cykel: Cykel – Lang tur m. lange race-watt-blokke (uge 25)
-DESCRIPTION:240 min (4.0 t). Z2 (180-205 W) med 2x45 min @ race-watt (op mo
- d 250 W - højst ca. 80% af din aktuelle FTP)\, 10 min Z2 mellem. Simulere
- r race-pacing over lang tid. Direkte efter: 20 min brick-løb (se separat 
- pas). Indendørs på Zwift (Wahoo Kickr Core\, ERG-mode) - sæt wattmålen
- e herover direkte som et custom ERG-workout. Hold kadencen på din Garmin 
- RPM-sensor omkring 85-95 rpm.
+DESCRIPTION:240 min (4.0 t). Z2 (180-205 W) med 2x45 min @ race-watt 210-21
+ 5 W (76-78 % af FTP – brug FTP fra testen torsdag)\, 10 min Z2 mellem. S
+ imulerer race-pacing over lang tid. Direkte efter: 20 min brick-løb (se s
+ eparat pas). Indendørs på Zwift (ERG-mode)\, kadence 85-95 rpm.
 END:VEVENT
 BEGIN:VEVENT
 UID:2027-02-21-sun_brick-9f56d3c4-b3cb-5a38-8a78-6f7c94b750cb@ironman-filip
@@ -2451,7 +2400,8 @@ DESCRIPTION:7 km i et stille\, roligt tempo (Z1-Z2\, ca. 36 min). Ren grund
  træning/restitution mellem de hårdere løbepas - ingen fartleg.
 END:VEVENT
 BEGIN:VEVENT
-UID:2027-02-22-mon_strength-63538ef0-8e46-52ef-b8b1-87ed65b6360e@ironman-filip
+UID:2027-02-22-mon_strength-63538ef0-8e46-52ef-b8b1-87ed65b6360e@ironman-fi
+ lip
 DTSTAMP:20261108T221447Z
 DTSTART;TZID=Europe/Copenhagen:20270222T180000
 DTEND;TZID=Europe/Copenhagen:20270222T183100
@@ -2483,21 +2433,6 @@ DESCRIPTION:28 km (2.4 t). Z2 base med 2x30 min @ maratontempo (4:35-4:45/k
   sko/tøj/nutrition som på racedagen.
 END:VEVENT
 BEGIN:VEVENT
-UID:2027-02-25-thu_bike-dea9671c-4ff8-577a-9346-ed642c587bee@ironman-filip
-DTSTAMP:20261108T221447Z
-DTSTART;TZID=Europe/Copenhagen:20270225T173000
-DTEND;TZID=Europe/Copenhagen:20270225T184500
-SUMMARY:Cykel: Cykel – 250W-intervaller (2x30 min) (uge 26)
-DESCRIPTION:75 min i alt. Opvarmning 15 min stigende. Hovedsæt: 2x30 min @
-  præcis 250 W i ERG\, 4-5 min let (150 W) mellem. Resten Z2. (250 W = ca.
-  91% af din nuværende FTP på ~275 W - procenten falder\, efterhånden so
- m FTP stiger.) Formålet er at vænne krop og hoved til race-watten. Kan d
- u ikke gennemføre sidste blok\, så stop den og notér det - det er et si
- gnal om at FTP endnu ikke er fulgt med. Indendørs på Zwift (Wahoo Kickr 
- Core\, ERG-mode) - sæt wattmålene herover direkte som et custom ERG-work
- out. Hold kadencen på din Garmin RPM-sensor omkring 90-100 rpm.
-END:VEVENT
-BEGIN:VEVENT
 UID:2027-02-25-thu_run-92c18e5a-28f2-5faf-8042-ccb483c98900@ironman-filip
 DTSTAMP:20261108T221447Z
 DTSTART;TZID=Europe/Copenhagen:20270225T063000
@@ -2505,6 +2440,19 @@ DTEND;TZID=Europe/Copenhagen:20270225T071500
 SUMMARY:Løb: Løb – Race-pace segmenter (uge 26)
 DESCRIPTION:9.0 km i alt (ca. 45 min). Hovedsæt: 3x10 min @ maratontempo (
  4:35-4:45/km)\, 2 min let jog mellem. Fokus på løbeøkonomi.
+END:VEVENT
+BEGIN:VEVENT
+UID:2027-02-25-thu_bike-dea9671c-4ff8-577a-9346-ed642c587bee@ironman-filip
+DTSTAMP:20261129T074432Z
+DTSTART;TZID=Europe/Copenhagen:20270225T173000
+DTEND;TZID=Europe/Copenhagen:20270225T184500
+SUMMARY:Cykel: Cykel – Threshold 250 W (2x30 min) (uge 26)
+DESCRIPTION:75 min i alt. Opvarmning 15 min stigende. Hovedsæt: 2x30 min @
+  250 W\, 4-5 min let (150 W) mellem. 250 W er ca. 91 % af din FTP (275 W) 
+ – det er threshold-træning\, der løfter FTP\, ikke din race-watt (race
+ -watt = 210-215 W). Kan du ikke gennemføre sidste blok\, så stop og not
+ ér det. Indendørs på Zwift (Wahoo Kickr Core\, ERG-mode). Kadence 90-10
+ 0 rpm.
 END:VEVENT
 BEGIN:VEVENT
 UID:2027-02-26-fri_swim-52841569-7020-5567-8846-5d98088c40b0@ironman-filip
@@ -2529,16 +2477,14 @@ DESCRIPTION:40 min i alt. Opvarmning 300m. Sculling-serie (front/mid/hip sc
 END:VEVENT
 BEGIN:VEVENT
 UID:2027-02-28-sun_bike-8250e8d7-5f3c-5079-abee-3b08410c1669@ironman-filip
-DTSTAMP:20261108T221447Z
+DTSTAMP:20261129T074432Z
 DTSTART;TZID=Europe/Copenhagen:20270228T090000
 DTEND;TZID=Europe/Copenhagen:20270228T131500
 SUMMARY:Cykel: Cykel – Lang tur m. lange race-watt-blokke (uge 26)
-DESCRIPTION:255 min (4.2 t). Z2 (180-205 W) med 2x45 min @ race-watt (op mo
- d 250 W - højst ca. 80% af din aktuelle FTP)\, 10 min Z2 mellem. Simulere
- r race-pacing over lang tid. Direkte efter: 20 min brick-løb (se separat 
- pas). Indendørs på Zwift (Wahoo Kickr Core\, ERG-mode) - sæt wattmålen
- e herover direkte som et custom ERG-workout. Hold kadencen på din Garmin 
- RPM-sensor omkring 85-95 rpm.
+DESCRIPTION:255 min (4.2 t). Z2 (180-205 W) med 2x45 min @ race-watt 210-21
+ 5 W (76-78 % af aktuel FTP)\, 10 min Z2 mellem. Simulerer race-pacing over
+  lang tid. Direkte efter: 20 min brick-løb (se separat pas). Indendørs p
+ å Zwift (ERG-mode)\, kadence 85-95 rpm.
 END:VEVENT
 BEGIN:VEVENT
 UID:2027-02-28-sun_brick-62147ec4-0b5e-5637-9c7e-7219770e61ca@ironman-filip
@@ -2559,7 +2505,8 @@ DESCRIPTION:7 km i et stille\, roligt tempo (Z1-Z2\, ca. 36 min). Ren grund
  træning/restitution mellem de hårdere løbepas - ingen fartleg.
 END:VEVENT
 BEGIN:VEVENT
-UID:2027-03-01-mon_strength-b8e4103b-6489-58b8-ab9d-a108ebfc3c38@ironman-filip
+UID:2027-03-01-mon_strength-b8e4103b-6489-58b8-ab9d-a108ebfc3c38@ironman-fi
+ lip
 DTSTAMP:20261108T221447Z
 DTSTART;TZID=Europe/Copenhagen:20270301T180000
 DTEND;TZID=Europe/Copenhagen:20270301T183100
@@ -2591,21 +2538,6 @@ DESCRIPTION:28 km (2.4 t). Z2 base med 2x30 min @ maratontempo (4:35-4:45/k
   sko/tøj/nutrition som på racedagen.
 END:VEVENT
 BEGIN:VEVENT
-UID:2027-03-04-thu_bike-670cdacb-d6a2-5f89-b187-3705de25811b@ironman-filip
-DTSTAMP:20261108T221447Z
-DTSTART;TZID=Europe/Copenhagen:20270304T173000
-DTEND;TZID=Europe/Copenhagen:20270304T184500
-SUMMARY:Cykel: Cykel – 250W-intervaller (2x30 min) (uge 27)
-DESCRIPTION:75 min i alt. Opvarmning 15 min stigende. Hovedsæt: 2x30 min @
-  præcis 250 W i ERG\, 4-5 min let (150 W) mellem. Resten Z2. (250 W = ca.
-  91% af din nuværende FTP på ~275 W - procenten falder\, efterhånden so
- m FTP stiger.) Formålet er at vænne krop og hoved til race-watten. Kan d
- u ikke gennemføre sidste blok\, så stop den og notér det - det er et si
- gnal om at FTP endnu ikke er fulgt med. Indendørs på Zwift (Wahoo Kickr 
- Core\, ERG-mode) - sæt wattmålene herover direkte som et custom ERG-work
- out. Hold kadencen på din Garmin RPM-sensor omkring 90-100 rpm.
-END:VEVENT
-BEGIN:VEVENT
 UID:2027-03-04-thu_run-aa4f087f-08d7-5fcc-ac44-50a47ad93d0e@ironman-filip
 DTSTAMP:20261108T221447Z
 DTSTART;TZID=Europe/Copenhagen:20270304T063000
@@ -2613,6 +2545,19 @@ DTEND;TZID=Europe/Copenhagen:20270304T071500
 SUMMARY:Løb: Løb – Race-pace segmenter (uge 27)
 DESCRIPTION:9.0 km i alt (ca. 45 min). Hovedsæt: 3x10 min @ maratontempo (
  4:35-4:45/km)\, 2 min let jog mellem. Fokus på løbeøkonomi.
+END:VEVENT
+BEGIN:VEVENT
+UID:2027-03-04-thu_bike-670cdacb-d6a2-5f89-b187-3705de25811b@ironman-filip
+DTSTAMP:20261129T074432Z
+DTSTART;TZID=Europe/Copenhagen:20270304T173000
+DTEND;TZID=Europe/Copenhagen:20270304T184500
+SUMMARY:Cykel: Cykel – Threshold 250 W (2x30 min) (uge 27)
+DESCRIPTION:75 min i alt. Opvarmning 15 min stigende. Hovedsæt: 2x30 min @
+  250 W\, 4-5 min let (150 W) mellem. 250 W er ca. 91 % af din FTP (275 W) 
+ – det er threshold-træning\, der løfter FTP\, ikke din race-watt (race
+ -watt = 210-215 W). Kan du ikke gennemføre sidste blok\, så stop og not
+ ér det. Indendørs på Zwift (Wahoo Kickr Core\, ERG-mode). Kadence 90-10
+ 0 rpm.
 END:VEVENT
 BEGIN:VEVENT
 UID:2027-03-05-fri_swim-75e91f71-c3d5-5d3c-9304-827afe721180@ironman-filip
@@ -2637,16 +2582,14 @@ DESCRIPTION:40 min i alt. Opvarmning 300m. Sculling-serie (front/mid/hip sc
 END:VEVENT
 BEGIN:VEVENT
 UID:2027-03-07-sun_bike-5466befd-791f-50fb-93d5-f896183bd04d@ironman-filip
-DTSTAMP:20261108T221447Z
+DTSTAMP:20261129T074432Z
 DTSTART;TZID=Europe/Copenhagen:20270307T090000
 DTEND;TZID=Europe/Copenhagen:20270307T133000
 SUMMARY:Cykel: Cykel – Lang tur m. lange race-watt-blokke (uge 27)
-DESCRIPTION:270 min (4.5 t). Z2 (180-205 W) med 2x45 min @ race-watt (op mo
- d 250 W - højst ca. 80% af din aktuelle FTP)\, 10 min Z2 mellem. Simulere
- r race-pacing over lang tid. Direkte efter: 20 min brick-løb (se separat 
- pas). Indendørs på Zwift (Wahoo Kickr Core\, ERG-mode) - sæt wattmålen
- e herover direkte som et custom ERG-workout. Hold kadencen på din Garmin 
- RPM-sensor omkring 85-95 rpm.
+DESCRIPTION:270 min (4.5 t). Z2 (180-205 W) med 2x45 min @ race-watt 210-21
+ 5 W (76-78 % af aktuel FTP)\, 10 min Z2 mellem. Simulerer race-pacing over
+  lang tid. Direkte efter: 20 min brick-løb (se separat pas). Indendørs p
+ å Zwift (ERG-mode)\, kadence 85-95 rpm.
 END:VEVENT
 BEGIN:VEVENT
 UID:2027-03-07-sun_brick-1cab32d3-1b2a-5ea0-b262-0ae515a5aa6b@ironman-filip
@@ -2667,7 +2610,8 @@ DESCRIPTION:5 km i et stille\, roligt tempo (Z1-Z2\, ca. 26 min). Ren grund
  træning/restitution mellem de hårdere løbepas - ingen fartleg.
 END:VEVENT
 BEGIN:VEVENT
-UID:2027-03-08-mon_strength-d324a357-9087-5c5d-a0b2-4078319d4666@ironman-filip
+UID:2027-03-08-mon_strength-d324a357-9087-5c5d-a0b2-4078319d4666@ironman-fi
+ lip
 DTSTAMP:20261108T221447Z
 DTSTART;TZID=Europe/Copenhagen:20270308T180000
 DTEND;TZID=Europe/Copenhagen:20270308T182200
@@ -2696,6 +2640,15 @@ DESCRIPTION:15 km (1.3 t) jævnt Z2\, ingen maratontempo denne gang (restit
  utionsuge). Rolig\, sammenhængende distance.
 END:VEVENT
 BEGIN:VEVENT
+UID:2027-03-11-thu_run-b723da18-cb9c-54e1-ad61-3c940d5448f1@ironman-filip
+DTSTAMP:20261108T221447Z
+DTSTART;TZID=Europe/Copenhagen:20270311T063000
+DTEND;TZID=Europe/Copenhagen:20270311T070200
+SUMMARY:Løb: Løb – Race-pace segmenter (uge 28)
+DESCRIPTION:6.5 km i alt (ca. 32 min). Hovedsæt: 3x10 min @ maratontempo (
+ 4:35-4:45/km)\, 2 min let jog mellem. Fokus på løbeøkonomi.
+END:VEVENT
+BEGIN:VEVENT
 UID:2027-03-11-thu_bike-94581c74-d5a4-5226-86de-4746f654c25c@ironman-filip
 DTSTAMP:20261108T221447Z
 DTSTART;TZID=Europe/Copenhagen:20270311T173000
@@ -2705,15 +2658,6 @@ DESCRIPTION:45 min rolig Z1-Z2 (150-185 W) med 4x30s høj kadence (105+ rpm
  ). Restitutionsuge - ingen intervaller. Indendørs på Zwift (Wahoo Kickr 
  Core\, ERG-mode) - sæt wattmålene herover direkte som et custom ERG-work
  out. Hold kadencen på din Garmin RPM-sensor omkring 85-95 rpm.
-END:VEVENT
-BEGIN:VEVENT
-UID:2027-03-11-thu_run-b723da18-cb9c-54e1-ad61-3c940d5448f1@ironman-filip
-DTSTAMP:20261108T221447Z
-DTSTART;TZID=Europe/Copenhagen:20270311T063000
-DTEND;TZID=Europe/Copenhagen:20270311T070200
-SUMMARY:Løb: Løb – Race-pace segmenter (uge 28)
-DESCRIPTION:6.5 km i alt (ca. 32 min). Hovedsæt: 3x10 min @ maratontempo (
- 4:35-4:45/km)\, 2 min let jog mellem. Fokus på løbeøkonomi.
 END:VEVENT
 BEGIN:VEVENT
 UID:2027-03-13-sat_swim-1659ac31-134a-54c3-bfc0-7474599df673@ironman-filip
@@ -2756,7 +2700,8 @@ DESCRIPTION:7 km i et stille\, roligt tempo (Z1-Z2\, ca. 36 min). Ren grund
  træning/restitution mellem de hårdere løbepas - ingen fartleg.
 END:VEVENT
 BEGIN:VEVENT
-UID:2027-03-15-mon_strength-1cf1d9f0-860d-534e-93a0-8e9b7a9eaab7@ironman-filip
+UID:2027-03-15-mon_strength-1cf1d9f0-860d-534e-93a0-8e9b7a9eaab7@ironman-fi
+ lip
 DTSTAMP:20261108T221447Z
 DTSTART;TZID=Europe/Copenhagen:20270315T180000
 DTEND;TZID=Europe/Copenhagen:20270315T183200
@@ -2788,21 +2733,6 @@ DESCRIPTION:30 km (2.5 t). Z2 base med 70 min sammenhængende @ maratontemp
  ~4:37/km). Øv sko/tøj/nutrition som på racedagen.
 END:VEVENT
 BEGIN:VEVENT
-UID:2027-03-18-thu_bike-c95f72d4-b895-52be-98b3-7082abc55d49@ironman-filip
-DTSTAMP:20261108T221447Z
-DTSTART;TZID=Europe/Copenhagen:20270318T173000
-DTEND;TZID=Europe/Copenhagen:20270318T184500
-SUMMARY:Cykel: Cykel – 250W-intervaller (2x35 min) (uge 29)
-DESCRIPTION:75 min i alt. Opvarmning 15 min stigende. Hovedsæt: 2x35 min @
-  præcis 250 W i ERG\, 4-5 min let (150 W) mellem. Resten Z2. (250 W = ca.
-  91% af din nuværende FTP på ~275 W - procenten falder\, efterhånden so
- m FTP stiger.) Formålet er at vænne krop og hoved til race-watten. Kan d
- u ikke gennemføre sidste blok\, så stop den og notér det - det er et si
- gnal om at FTP endnu ikke er fulgt med. Indendørs på Zwift (Wahoo Kickr 
- Core\, ERG-mode) - sæt wattmålene herover direkte som et custom ERG-work
- out. Hold kadencen på din Garmin RPM-sensor omkring 90-100 rpm.
-END:VEVENT
-BEGIN:VEVENT
 UID:2027-03-18-thu_run-1d71a000-3b45-510b-a810-be61e42b63a0@ironman-filip
 DTSTAMP:20261108T221447Z
 DTSTART;TZID=Europe/Copenhagen:20270318T063000
@@ -2810,6 +2740,19 @@ DTEND;TZID=Europe/Copenhagen:20270318T071800
 SUMMARY:Løb: Løb – Race-pace segmenter (uge 29)
 DESCRIPTION:9.5 km i alt (ca. 48 min). Hovedsæt: 3x10 min @ maratontempo (
  4:35-4:45/km)\, 2 min let jog mellem. Fokus på løbeøkonomi.
+END:VEVENT
+BEGIN:VEVENT
+UID:2027-03-18-thu_bike-c95f72d4-b895-52be-98b3-7082abc55d49@ironman-filip
+DTSTAMP:20261129T074432Z
+DTSTART;TZID=Europe/Copenhagen:20270318T173000
+DTEND;TZID=Europe/Copenhagen:20270318T190000
+SUMMARY:Cykel: Cykel – Threshold 250 W (2x35 min) (uge 29)
+DESCRIPTION:90 min i alt. Opvarmning 15 min stigende. Hovedsæt: 2x35 min @
+  250 W\, 5 min let (150 W) mellem. 250 W er ca. 91 % af din FTP (275 W) 
+ – det er threshold-træning\, der løfter FTP\, ikke din race-watt (race
+ -watt = 210-215 W). Kan du ikke gennemføre sidste blok\, så stop og not
+ ér det. Indendørs på Zwift (Wahoo Kickr Core\, ERG-mode). Kadence 90-10
+ 0 rpm.
 END:VEVENT
 BEGIN:VEVENT
 UID:2027-03-19-fri_swim-cc08ea18-cda7-5029-9ecb-47c69f739dc6@ironman-filip
@@ -2834,16 +2777,14 @@ DESCRIPTION:42 min i alt. Opvarmning 300m. Sculling-serie (front/mid/hip sc
 END:VEVENT
 BEGIN:VEVENT
 UID:2027-03-21-sun_bike-446c92de-8a24-509e-b7f4-226c2f8ddb5f@ironman-filip
-DTSTAMP:20261108T221447Z
+DTSTAMP:20261129T074432Z
 DTSTART;TZID=Europe/Copenhagen:20270321T090000
 DTEND;TZID=Europe/Copenhagen:20270321T133000
 SUMMARY:Cykel: Cykel – Lang tur m. lange race-watt-blokke (uge 29)
-DESCRIPTION:270 min (4.5 t). Z2 (180-205 W) med 2x60 min @ race-watt (op mo
- d 250 W - højst ca. 80% af din aktuelle FTP)\, 10 min Z2 mellem. Simulere
- r race-pacing over lang tid. Direkte efter: 20 min brick-løb (se separat 
- pas). Indendørs på Zwift (Wahoo Kickr Core\, ERG-mode) - sæt wattmålen
- e herover direkte som et custom ERG-workout. Hold kadencen på din Garmin 
- RPM-sensor omkring 85-95 rpm.
+DESCRIPTION:270 min (4.5 t). Z2 (180-205 W) med 2x60 min @ race-watt 210-21
+ 5 W (76-78 % af aktuel FTP)\, 10 min Z2 mellem. Simulerer race-pacing over
+  lang tid. Direkte efter: 20 min brick-løb (se separat pas). Indendørs p
+ å Zwift (ERG-mode)\, kadence 85-95 rpm.
 END:VEVENT
 BEGIN:VEVENT
 UID:2027-03-21-sun_brick-8022ca58-6cab-51bb-9680-4293c9105d8b@ironman-filip
@@ -2864,7 +2805,8 @@ DESCRIPTION:7 km i et stille\, roligt tempo (Z1-Z2\, ca. 36 min). Ren grund
  træning/restitution mellem de hårdere løbepas - ingen fartleg.
 END:VEVENT
 BEGIN:VEVENT
-UID:2027-03-22-mon_strength-07bd4e3a-0286-5734-ab96-e00e098982ca@ironman-filip
+UID:2027-03-22-mon_strength-07bd4e3a-0286-5734-ab96-e00e098982ca@ironman-fi
+ lip
 DTSTAMP:20261108T221447Z
 DTSTART;TZID=Europe/Copenhagen:20270322T180000
 DTEND;TZID=Europe/Copenhagen:20270322T183300
@@ -2896,21 +2838,6 @@ DESCRIPTION:30 km (2.5 t). Z2 base med 70 min sammenhængende @ maratontemp
  ~4:37/km). Øv sko/tøj/nutrition som på racedagen.
 END:VEVENT
 BEGIN:VEVENT
-UID:2027-03-25-thu_bike-44baec90-a5a0-550b-80fd-628743b75cec@ironman-filip
-DTSTAMP:20261108T221447Z
-DTSTART;TZID=Europe/Copenhagen:20270325T173000
-DTEND;TZID=Europe/Copenhagen:20270325T184500
-SUMMARY:Cykel: Cykel – 250W-intervaller (2x35 min) (uge 30)
-DESCRIPTION:75 min i alt. Opvarmning 15 min stigende. Hovedsæt: 2x35 min @
-  præcis 250 W i ERG\, 4-5 min let (150 W) mellem. Resten Z2. (250 W = ca.
-  91% af din nuværende FTP på ~275 W - procenten falder\, efterhånden so
- m FTP stiger.) Formålet er at vænne krop og hoved til race-watten. Kan d
- u ikke gennemføre sidste blok\, så stop den og notér det - det er et si
- gnal om at FTP endnu ikke er fulgt med. Indendørs på Zwift (Wahoo Kickr 
- Core\, ERG-mode) - sæt wattmålene herover direkte som et custom ERG-work
- out. Hold kadencen på din Garmin RPM-sensor omkring 90-100 rpm.
-END:VEVENT
-BEGIN:VEVENT
 UID:2027-03-25-thu_run-d841cec9-c684-5068-b308-32a5da25cb34@ironman-filip
 DTSTAMP:20261108T221447Z
 DTSTART;TZID=Europe/Copenhagen:20270325T063000
@@ -2918,6 +2845,19 @@ DTEND;TZID=Europe/Copenhagen:20270325T071800
 SUMMARY:Løb: Løb – Race-pace segmenter (uge 30)
 DESCRIPTION:9.5 km i alt (ca. 48 min). Hovedsæt: 3x10 min @ maratontempo (
  4:35-4:45/km)\, 2 min let jog mellem. Fokus på løbeøkonomi.
+END:VEVENT
+BEGIN:VEVENT
+UID:2027-03-25-thu_bike-44baec90-a5a0-550b-80fd-628743b75cec@ironman-filip
+DTSTAMP:20261129T074432Z
+DTSTART;TZID=Europe/Copenhagen:20270325T173000
+DTEND;TZID=Europe/Copenhagen:20270325T190000
+SUMMARY:Cykel: Cykel – Threshold 250 W (2x35 min) (uge 30)
+DESCRIPTION:90 min i alt. Opvarmning 15 min stigende. Hovedsæt: 2x35 min @
+  250 W\, 5 min let (150 W) mellem. 250 W er ca. 91 % af din FTP (275 W) 
+ – det er threshold-træning\, der løfter FTP\, ikke din race-watt (race
+ -watt = 210-215 W). Kan du ikke gennemføre sidste blok\, så stop og not
+ ér det. Indendørs på Zwift (Wahoo Kickr Core\, ERG-mode). Kadence 90-10
+ 0 rpm.
 END:VEVENT
 BEGIN:VEVENT
 UID:2027-03-26-fri_swim-7ddd292b-0d9a-5317-9a20-3e9a52c4dc6b@ironman-filip
@@ -2942,16 +2882,14 @@ DESCRIPTION:42 min i alt. Opvarmning 300m. Sculling-serie (front/mid/hip sc
 END:VEVENT
 BEGIN:VEVENT
 UID:2027-03-28-sun_bike-d0f9eb5d-9237-5505-9589-e5c42eefe5f9@ironman-filip
-DTSTAMP:20261108T221447Z
+DTSTAMP:20261129T074432Z
 DTSTART;TZID=Europe/Copenhagen:20270328T090000
 DTEND;TZID=Europe/Copenhagen:20270328T134500
 SUMMARY:Cykel: Cykel – Lang tur m. lange race-watt-blokke (uge 30)
-DESCRIPTION:285 min (4.8 t). Z2 (180-205 W) med 2x60 min @ race-watt (op mo
- d 250 W - højst ca. 80% af din aktuelle FTP)\, 10 min Z2 mellem. Simulere
- r race-pacing over lang tid. Direkte efter: 20 min brick-løb (se separat 
- pas). Indendørs på Zwift (Wahoo Kickr Core\, ERG-mode) - sæt wattmålen
- e herover direkte som et custom ERG-workout. Hold kadencen på din Garmin 
- RPM-sensor omkring 85-95 rpm.
+DESCRIPTION:285 min (4.8 t). Z2 (180-205 W) med 2x60 min @ race-watt 210-21
+ 5 W (76-78 % af aktuel FTP)\, 10 min Z2 mellem. Simulerer race-pacing over
+  lang tid. Direkte efter: 20 min brick-løb (se separat pas). Indendørs p
+ å Zwift (ERG-mode)\, kadence 85-95 rpm.
 END:VEVENT
 BEGIN:VEVENT
 UID:2027-03-28-sun_brick-a0093622-2f94-5eae-9f64-9c1d351cd7f7@ironman-filip
@@ -2972,7 +2910,8 @@ DESCRIPTION:7 km i et stille\, roligt tempo (Z1-Z2\, ca. 36 min). Ren grund
  træning/restitution mellem de hårdere løbepas - ingen fartleg.
 END:VEVENT
 BEGIN:VEVENT
-UID:2027-03-29-mon_strength-6c93c8ea-c56f-5310-bdda-e0d8924e90eb@ironman-filip
+UID:2027-03-29-mon_strength-6c93c8ea-c56f-5310-bdda-e0d8924e90eb@ironman-fi
+ lip
 DTSTAMP:20261108T221447Z
 DTSTART;TZID=Europe/Copenhagen:20270329T180000
 DTEND;TZID=Europe/Copenhagen:20270329T183400
@@ -3004,21 +2943,6 @@ DESCRIPTION:30 km (2.5 t). Z2 base med 70 min sammenhængende @ maratontemp
  ~4:37/km). Øv sko/tøj/nutrition som på racedagen.
 END:VEVENT
 BEGIN:VEVENT
-UID:2027-04-01-thu_bike-d6afc39c-8b9f-5df8-a532-809c6638fa6c@ironman-filip
-DTSTAMP:20261108T221447Z
-DTSTART;TZID=Europe/Copenhagen:20270401T173000
-DTEND;TZID=Europe/Copenhagen:20270401T184500
-SUMMARY:Cykel: Cykel – 250W-intervaller (2x35 min) (uge 31)
-DESCRIPTION:75 min i alt. Opvarmning 15 min stigende. Hovedsæt: 2x35 min @
-  præcis 250 W i ERG\, 4-5 min let (150 W) mellem. Resten Z2. (250 W = ca.
-  91% af din nuværende FTP på ~275 W - procenten falder\, efterhånden so
- m FTP stiger.) Formålet er at vænne krop og hoved til race-watten. Kan d
- u ikke gennemføre sidste blok\, så stop den og notér det - det er et si
- gnal om at FTP endnu ikke er fulgt med. Indendørs på Zwift (Wahoo Kickr 
- Core\, ERG-mode) - sæt wattmålene herover direkte som et custom ERG-work
- out. Hold kadencen på din Garmin RPM-sensor omkring 90-100 rpm.
-END:VEVENT
-BEGIN:VEVENT
 UID:2027-04-01-thu_run-ad310076-9d31-598f-903f-73e5f98c60bc@ironman-filip
 DTSTAMP:20261108T221447Z
 DTSTART;TZID=Europe/Copenhagen:20270401T063000
@@ -3026,6 +2950,19 @@ DTEND;TZID=Europe/Copenhagen:20270401T071800
 SUMMARY:Løb: Løb – Race-pace segmenter (uge 31)
 DESCRIPTION:9.5 km i alt (ca. 48 min). Hovedsæt: 3x10 min @ maratontempo (
  4:35-4:45/km)\, 2 min let jog mellem. Fokus på løbeøkonomi.
+END:VEVENT
+BEGIN:VEVENT
+UID:2027-04-01-thu_bike-d6afc39c-8b9f-5df8-a532-809c6638fa6c@ironman-filip
+DTSTAMP:20261129T074432Z
+DTSTART;TZID=Europe/Copenhagen:20270401T173000
+DTEND;TZID=Europe/Copenhagen:20270401T190000
+SUMMARY:Cykel: Cykel – Threshold 250 W (2x35 min) (uge 31)
+DESCRIPTION:90 min i alt. Opvarmning 15 min stigende. Hovedsæt: 2x35 min @
+  250 W\, 5 min let (150 W) mellem. 250 W er ca. 91 % af din FTP (275 W) 
+ – det er threshold-træning\, der løfter FTP\, ikke din race-watt (race
+ -watt = 210-215 W). Kan du ikke gennemføre sidste blok\, så stop og not
+ ér det. Indendørs på Zwift (Wahoo Kickr Core\, ERG-mode). Kadence 90-10
+ 0 rpm.
 END:VEVENT
 BEGIN:VEVENT
 UID:2027-04-02-fri_swim-8944a70d-c2fe-55a5-b27f-2cd54447ad53@ironman-filip
@@ -3050,19 +2987,17 @@ DESCRIPTION:42 min i alt. Opvarmning 300m. Sculling-serie (front/mid/hip sc
 END:VEVENT
 BEGIN:VEVENT
 UID:2027-04-04-sun_bike-c747da2a-58a0-56f4-80ad-b8ec5d805615@ironman-filip
-DTSTAMP:20261108T221447Z
+DTSTAMP:20261129T074432Z
 DTSTART;TZID=Europe/Copenhagen:20270404T090000
 DTEND;TZID=Europe/Copenhagen:20270404T140000
 SUMMARY:Cykel: Cykel – 5-timers race-simulering #1 (uge 31)
-DESCRIPTION:300 min (5\,0 t). 30 min opvarmning i Z2\, derefter 3x60 min @ 
- race-watt med 10 min Z2 mellem\, resten Z2 (180-205 W). Race-watt = 250 W 
- hvis din FTP på det tidspunkt er ca. 315 W eller højere\, ellers ca. 78-
- 80% af din aktuelle FTP (med FTP 275 W i dag: ~215-220 W). Fuld race-nutri
- tion: 90 g kulhydrat/t\, væske og salt efter plan. Notér snitwatt\, NP o
- g hvordan benene føltes i sidste time. Direkte efter: 30 min brick-løb (
- se separat pas). Indendørs på Zwift (Wahoo Kickr Core\, ERG-mode) - sæt
-  wattmålene herover direkte som et custom ERG-workout. Hold kadencen på 
- din Garmin RPM-sensor omkring 85-95 rpm.
+DESCRIPTION:300 min (5\,0 t). 30 min Z2-opvarmning\, derefter 3x60 min @ ra
+ ce-watt 210-215 W (76-78 % af FTP 275 W – regnes om\, hvis FTP stiger ve
+ d testene) med 10 min Z2 mellem\, resten Z2 (180-205 W). Fuld race-nutriti
+ on: 90 g kulhydrat/t\, væske og salt. Notér snitwatt\, NP og hvordan ben
+ ene føltes i sidste time. Direkte efter: 30 min brick-løb (se separat pa
+ s). Udenfor med wattmåler (vejr tilladende) eller Zwift i ERG\, kadence 8
+ 5-95 rpm.
 END:VEVENT
 BEGIN:VEVENT
 UID:2027-04-04-sun_brick-4bfaba65-d9c0-5cff-b833-4d57f74049af@ironman-filip
@@ -3085,7 +3020,8 @@ DESCRIPTION:5 km i et stille\, roligt tempo (Z1-Z2\, ca. 26 min). Ren grund
  træning/restitution mellem de hårdere løbepas - ingen fartleg.
 END:VEVENT
 BEGIN:VEVENT
-UID:2027-04-05-mon_strength-58b35997-b856-58ad-916c-672e5693334c@ironman-filip
+UID:2027-04-05-mon_strength-58b35997-b856-58ad-916c-672e5693334c@ironman-fi
+ lip
 DTSTAMP:20261108T221447Z
 DTSTART;TZID=Europe/Copenhagen:20270405T180000
 DTEND;TZID=Europe/Copenhagen:20270405T182400
@@ -3114,6 +3050,15 @@ DESCRIPTION:16 km (1.4 t) jævnt Z2\, ingen maratontempo denne gang (restit
  utionsuge). Rolig\, sammenhængende distance.
 END:VEVENT
 BEGIN:VEVENT
+UID:2027-04-08-thu_run-b1c1822b-4511-59d2-a2b1-f6ea1bb013f0@ironman-filip
+DTSTAMP:20261108T221447Z
+DTSTART;TZID=Europe/Copenhagen:20270408T063000
+DTEND;TZID=Europe/Copenhagen:20270408T070200
+SUMMARY:Løb: Løb – Race-pace segmenter (uge 32)
+DESCRIPTION:6.5 km i alt (ca. 32 min). Hovedsæt: 3x10 min @ maratontempo (
+ 4:35-4:45/km)\, 2 min let jog mellem. Fokus på løbeøkonomi.
+END:VEVENT
+BEGIN:VEVENT
 UID:2027-04-08-thu_bike-8542cedc-3f6d-5150-8aad-2d74c7bf9fd2@ironman-filip
 DTSTAMP:20261108T221447Z
 DTSTART;TZID=Europe/Copenhagen:20270408T173000
@@ -3123,15 +3068,6 @@ DESCRIPTION:45 min rolig Z1-Z2 (150-185 W) med 4x30s høj kadence (105+ rpm
  ). Restitutionsuge - ingen intervaller. Kan nu køres udenfor igen (vejr t
  illadende) - brug cykelcomputeren/RPM-sensoren til at ramme de samme watt-
   og kadencemål som på traineren.
-END:VEVENT
-BEGIN:VEVENT
-UID:2027-04-08-thu_run-b1c1822b-4511-59d2-a2b1-f6ea1bb013f0@ironman-filip
-DTSTAMP:20261108T221447Z
-DTSTART;TZID=Europe/Copenhagen:20270408T063000
-DTEND;TZID=Europe/Copenhagen:20270408T070200
-SUMMARY:Løb: Løb – Race-pace segmenter (uge 32)
-DESCRIPTION:6.5 km i alt (ca. 32 min). Hovedsæt: 3x10 min @ maratontempo (
- 4:35-4:45/km)\, 2 min let jog mellem. Fokus på løbeøkonomi.
 END:VEVENT
 BEGIN:VEVENT
 UID:2027-04-10-sat_swim-005d0d2c-f835-5af5-8d77-a1950f1c81b7@ironman-filip
@@ -3173,7 +3109,8 @@ DESCRIPTION:7 km i et stille\, roligt tempo (Z1-Z2\, ca. 36 min). Ren grund
  træning/restitution mellem de hårdere løbepas - ingen fartleg.
 END:VEVENT
 BEGIN:VEVENT
-UID:2027-04-12-mon_strength-7a43f816-b4f5-5861-9013-d587552e8fd1@ironman-filip
+UID:2027-04-12-mon_strength-7a43f816-b4f5-5861-9013-d587552e8fd1@ironman-fi
+ lip
 DTSTAMP:20261108T221447Z
 DTSTART;TZID=Europe/Copenhagen:20270412T180000
 DTEND;TZID=Europe/Copenhagen:20270412T183500
@@ -3182,7 +3119,8 @@ DESCRIPTION:35 min. Vedligeholdelse - let belastning\, mobilitet og aktiver
  ing. Ikke tung styrke tæt på race-specifik belastning.
 END:VEVENT
 BEGIN:VEVENT
-UID:2027-04-13-tue_bike_test-2bfb7f37-9a12-5621-8f69-a3db44123bba@ironman-filip
+UID:2027-04-13-tue_bike_test-2bfb7f37-9a12-5621-8f69-a3db44123bba@ironman-f
+ ilip
 DTSTAMP:20261108T221447Z
 DTSTART;TZID=Europe/Copenhagen:20270413T173000
 DTEND;TZID=Europe/Copenhagen:20270413T183000
@@ -3203,6 +3141,16 @@ DESCRIPTION:32 km (2.7 t). Z2 base med 2x30 min @ maratontempo (4:35-4:45/k
  ætte ben. Maratontempo = dit Ironman-maratonmål på 3:15 (~4:37/km).
 END:VEVENT
 BEGIN:VEVENT
+UID:2027-04-15-thu_run-7beb8d8f-919e-5acb-b922-324254da01c8@ironman-filip
+DTSTAMP:20261108T221447Z
+DTSTART;TZID=Europe/Copenhagen:20270415T063000
+DTEND;TZID=Europe/Copenhagen:20270415T072000
+SUMMARY:Løb: Løb – Skarp kalibrering (uge 33)
+DESCRIPTION:10.0 km i alt (ca. 50 min). Hovedsæt: 6x3 min @ Z4\, 2 min let
+  jog. Kort og skarpt - ikke for langt så tæt på peak-belastning andre s
+ teder.
+END:VEVENT
+BEGIN:VEVENT
 UID:2027-04-15-thu_bike-a8845c2c-91d5-5887-ba4e-2cb1a2a1a5bd@ironman-filip
 DTSTAMP:20261108T221447Z
 DTSTART;TZID=Europe/Copenhagen:20270415T173000
@@ -3212,16 +3160,6 @@ DESCRIPTION:75 min jævnt Z2 (170-200 W). Testuge - ingen intervaller\, så
   testene ikke bliver påvirket. Kan nu køres udenfor igen (vejr tilladend
  e) - brug cykelcomputeren/RPM-sensoren til at ramme de samme watt- og kade
  ncemål som på traineren.
-END:VEVENT
-BEGIN:VEVENT
-UID:2027-04-15-thu_run-7beb8d8f-919e-5acb-b922-324254da01c8@ironman-filip
-DTSTAMP:20261108T221447Z
-DTSTART;TZID=Europe/Copenhagen:20270415T063000
-DTEND;TZID=Europe/Copenhagen:20270415T072000
-SUMMARY:Løb: Løb – Skarp kalibrering (uge 33)
-DESCRIPTION:10.0 km i alt (ca. 50 min). Hovedsæt: 6x3 min @ Z4\, 2 min let
-  jog. Kort og skarpt - ikke for langt så tæt på peak-belastning andre s
- teder.
 END:VEVENT
 BEGIN:VEVENT
 UID:2027-04-16-fri_swim-18dc092f-44c3-5af1-80fa-05da05f9cd41@ironman-filip
@@ -3235,7 +3173,8 @@ DESCRIPTION:60 min i alt. Opvarmning 300m. Hovedsæt: intervaller omkring C
  . Nedjog 200m.
 END:VEVENT
 BEGIN:VEVENT
-UID:2027-04-17-sat_swim_test-c270c4d3-46a9-577d-b157-ad23693557ef@ironman-filip
+UID:2027-04-17-sat_swim_test-c270c4d3-46a9-577d-b157-ad23693557ef@ironman-f
+ ilip
 DTSTAMP:20261108T221447Z
 DTSTART;TZID=Europe/Copenhagen:20270417T090000
 DTEND;TZID=Europe/Copenhagen:20270417T094500
@@ -3247,15 +3186,14 @@ DESCRIPTION:Opvarmning 300-400m. Svøm 400m all-out (noter tid)\, 5-8 min p
 END:VEVENT
 BEGIN:VEVENT
 UID:2027-04-18-sun_bike-e6d2bcfc-614e-54b8-863d-a7f224021842@ironman-filip
-DTSTAMP:20261108T221447Z
+DTSTAMP:20261129T074432Z
 DTSTART;TZID=Europe/Copenhagen:20270418T090000
 DTEND;TZID=Europe/Copenhagen:20270418T133000
 SUMMARY:Cykel: Cykel – Lang tur i race-watt (uge 33)
-DESCRIPTION:270 min (4.5 t). 2x75 min @ race-watt (op mod 250 W\, højst ca
- . 80% FTP)\, resten Z2. Race-nutrition. Direkte efter: 20 min brick-løb (
- se separat pas). Kan nu køres udenfor igen (vejr tilladende) - brug cykel
- computeren/RPM-sensoren til at ramme de samme watt- og kadencemål som på
-  traineren.
+DESCRIPTION:270 min (4.5 t). 2x75 min @ race-watt 210-215 W (76-78 % af FTP
+  – brug FTP fra testen tirsdag)\, resten Z2 (180-205 W). Race-nutrition 
+ 90 g kulhydrat/t. Direkte efter: 20 min brick-løb (se separat pas). Udenf
+ or med wattmåler (vejr tilladende) eller Zwift i ERG.
 END:VEVENT
 BEGIN:VEVENT
 UID:2027-04-18-sun_brick-b8c42c3e-15ed-5947-8886-5fabf6f51236@ironman-filip
@@ -3276,7 +3214,8 @@ DESCRIPTION:7 km i et stille\, roligt tempo (Z1-Z2\, ca. 36 min). Ren grund
  træning/restitution mellem de hårdere løbepas - ingen fartleg.
 END:VEVENT
 BEGIN:VEVENT
-UID:2027-04-19-mon_strength-47bfa55a-c2d0-51f6-8eb6-779642bbc069@ironman-filip
+UID:2027-04-19-mon_strength-47bfa55a-c2d0-51f6-8eb6-779642bbc069@ironman-fi
+ lip
 DTSTAMP:20261108T221447Z
 DTSTART;TZID=Europe/Copenhagen:20270419T180000
 DTEND;TZID=Europe/Copenhagen:20270419T183500
@@ -3286,15 +3225,13 @@ DESCRIPTION:35 min. Vedligeholdelse - let belastning\, mobilitet og aktiver
 END:VEVENT
 BEGIN:VEVENT
 UID:2027-04-20-tue_bike-ae6c13cc-fb25-56c5-9a4e-7efe43d3ae96@ironman-filip
-DTSTAMP:20261108T221447Z
+DTSTAMP:20261129T074432Z
 DTSTART;TZID=Europe/Copenhagen:20270420T173000
 DTEND;TZID=Europe/Copenhagen:20270420T184500
 SUMMARY:Cykel: Cykel – Race-pace kalibrering (uge 34)
 DESCRIPTION:75 min i alt. Opvarmning 15 min. Hovedsæt: 3x15 min @ race-wat
- t (op til 250 W\, højst ca. 80% af din aktuelle FTP)\, 5 min let mellem. 
- Øv race-nutrition (90 g kh/t). Kan nu køres udenfor igen (vejr tilladend
- e) - brug cykelcomputeren/RPM-sensoren til at ramme de samme watt- og kade
- ncemål som på traineren.
+ t 210-215 W (76-78 % af FTP)\, 5 min let mellem. Øv race-nutrition (90 g 
+ kulhydrat/t). Udenfor med wattmåler eller Zwift i ERG.
 END:VEVENT
 BEGIN:VEVENT
 UID:2027-04-21-wed_run-1d240baa-382f-5c2e-84a5-3761ceb6af67@ironman-filip
@@ -3307,21 +3244,6 @@ DESCRIPTION:33 km (2.8 t) - den længste løbetur i planen. 20-25 km (ca. 9
  alprøve på sko/tøj/nutrition.
 END:VEVENT
 BEGIN:VEVENT
-UID:2027-04-22-thu_bike-19a78d24-d878-5c55-9b32-128ef5224f37@ironman-filip
-DTSTAMP:20261108T221447Z
-DTSTART;TZID=Europe/Copenhagen:20270422T173000
-DTEND;TZID=Europe/Copenhagen:20270422T184500
-SUMMARY:Cykel: Cykel – 250W-intervaller (2x40 min) (uge 34)
-DESCRIPTION:75 min i alt. Opvarmning 15 min stigende. Hovedsæt: 2x40 min @
-  præcis 250 W i ERG\, 4-5 min let (150 W) mellem. Resten Z2. (250 W = ca.
-  91% af din nuværende FTP på ~275 W - procenten falder\, efterhånden so
- m FTP stiger.) Formålet er at vænne krop og hoved til race-watten. Kan d
- u ikke gennemføre sidste blok\, så stop den og notér det - det er et si
- gnal om at FTP endnu ikke er fulgt med. Kan nu køres udenfor igen (vejr t
- illadende) - brug cykelcomputeren/RPM-sensoren til at ramme de samme watt-
-  og kadencemål som på traineren.
-END:VEVENT
-BEGIN:VEVENT
 UID:2027-04-22-thu_run-a3fc01ac-edd4-5744-ba0f-2f005270ce01@ironman-filip
 DTSTAMP:20261108T221447Z
 DTSTART;TZID=Europe/Copenhagen:20270422T063000
@@ -3330,6 +3252,18 @@ SUMMARY:Løb: Løb – Skarp kalibrering (uge 34)
 DESCRIPTION:10.0 km i alt (ca. 50 min). Hovedsæt: 6x3 min @ Z4\, 2 min let
   jog. Kort og skarpt - ikke for langt så tæt på peak-belastning andre s
  teder.
+END:VEVENT
+BEGIN:VEVENT
+UID:2027-04-22-thu_bike-19a78d24-d878-5c55-9b32-128ef5224f37@ironman-filip
+DTSTAMP:20261129T074432Z
+DTSTART;TZID=Europe/Copenhagen:20270422T173000
+DTEND;TZID=Europe/Copenhagen:20270422T191000
+SUMMARY:Cykel: Cykel – Threshold 250 W (2x40 min) (uge 34)
+DESCRIPTION:100 min i alt. Opvarmning 15 min stigende. Hovedsæt: 2x40 min 
+ @ 250 W\, 5 min let (150 W) mellem. 250 W er ca. 91 % af FTP 275 W – thr
+ eshold-træning\, ikke race-watt (race-watt = 210-215 W). Er FTP steget ve
+ d testen i uge 33\, hæves watten tilsvarende. Kan køres udenfor med watt
+ måler eller på Zwift i ERG. Kadence 90-100 rpm.
 END:VEVENT
 BEGIN:VEVENT
 UID:2027-04-23-fri_swim-8ad6be3d-edec-591c-8bcd-95ce9c215a09@ironman-filip
@@ -3354,19 +3288,16 @@ DESCRIPTION:42 min i alt. Opvarmning 300m. Sculling-serie (front/mid/hip sc
 END:VEVENT
 BEGIN:VEVENT
 UID:2027-04-25-sun_bike-3ee27fef-ef8d-576e-9b14-9412aec6a181@ironman-filip
-DTSTAMP:20261108T221447Z
+DTSTAMP:20261129T074432Z
 DTSTART;TZID=Europe/Copenhagen:20270425T090000
 DTEND;TZID=Europe/Copenhagen:20270425T140000
 SUMMARY:Cykel: Cykel – 5-timers race-simulering #2 (uge 34)
-DESCRIPTION:300 min (5\,0 t). 30 min opvarmning i Z2\, derefter 3x60 min @ 
- race-watt med 10 min Z2 mellem\, resten Z2 (180-205 W). Race-watt = 250 W 
- hvis din FTP på det tidspunkt er ca. 315 W eller højere\, ellers ca. 78-
- 80% af din aktuelle FTP (med FTP 275 W i dag: ~215-220 W). Fuld race-nutri
- tion: 90 g kulhydrat/t\, væske og salt efter plan. Notér snitwatt\, NP o
- g hvordan benene føltes i sidste time. Direkte efter: 30 min brick-løb (
- se separat pas). Kan nu køres udenfor igen (vejr tilladende) - brug cykel
- computeren/RPM-sensoren til at ramme de samme watt- og kadencemål som på
-  traineren.
+DESCRIPTION:300 min (5\,0 t). 30 min Z2-opvarmning\, derefter 3x60 min @ ra
+ ce-watt 210-215 W (76-78 % af FTP fra testen i uge 33) med 10 min Z2 melle
+ m\, resten Z2 (180-205 W). Fuld race-nutrition: 90 g kulhydrat/t\, væske 
+ og salt. Notér snitwatt\, NP og hvordan benene føltes i sidste time. Dir
+ ekte efter: 30 min brick-løb (se separat pas). Udenfor med wattmåler (ve
+ jr tilladende) eller Zwift i ERG\, kadence 85-95 rpm.
 END:VEVENT
 BEGIN:VEVENT
 UID:2027-04-25-sun_brick-7a52b3ce-e779-57ec-9f00-731516d72efd@ironman-filip
@@ -3389,7 +3320,8 @@ DESCRIPTION:5 km i et stille\, roligt tempo (Z1-Z2\, ca. 26 min). Ren grund
  træning/restitution mellem de hårdere løbepas - ingen fartleg.
 END:VEVENT
 BEGIN:VEVENT
-UID:2027-04-26-mon_strength-a9f66241-5f91-5ba0-a14d-3cb45258baf4@ironman-filip
+UID:2027-04-26-mon_strength-a9f66241-5f91-5ba0-a14d-3cb45258baf4@ironman-fi
+ lip
 DTSTAMP:20261108T221447Z
 DTSTART;TZID=Europe/Copenhagen:20270426T180000
 DTEND;TZID=Europe/Copenhagen:20270426T182400
@@ -3418,6 +3350,16 @@ DESCRIPTION:18 km (1.5 t) jævnt Z2\, ingen maratontempo denne gang (restit
  utionsuge). Rolig\, sammenhængende distance.
 END:VEVENT
 BEGIN:VEVENT
+UID:2027-04-29-thu_run-22290adc-826d-52f3-bfec-3e77a4295280@ironman-filip
+DTSTAMP:20261108T221447Z
+DTSTART;TZID=Europe/Copenhagen:20270429T063000
+DTEND;TZID=Europe/Copenhagen:20270429T070000
+SUMMARY:Løb: Løb – Skarp kalibrering (uge 35)
+DESCRIPTION:6.0 km i alt (ca. 30 min). Hovedsæt: 6x3 min @ Z4\, 2 min let 
+ jog. Kort og skarpt - ikke for langt så tæt på peak-belastning andre st
+ eder.
+END:VEVENT
+BEGIN:VEVENT
 UID:2027-04-29-thu_bike-e76219c6-c89b-582b-ac31-455357866302@ironman-filip
 DTSTAMP:20261108T221447Z
 DTSTART;TZID=Europe/Copenhagen:20270429T173000
@@ -3427,16 +3369,6 @@ DESCRIPTION:45 min rolig Z1-Z2 (150-185 W) med 4x30s høj kadence (105+ rpm
  ). Restitutionsuge - ingen intervaller. Kan nu køres udenfor igen (vejr t
  illadende) - brug cykelcomputeren/RPM-sensoren til at ramme de samme watt-
   og kadencemål som på traineren.
-END:VEVENT
-BEGIN:VEVENT
-UID:2027-04-29-thu_run-22290adc-826d-52f3-bfec-3e77a4295280@ironman-filip
-DTSTAMP:20261108T221447Z
-DTSTART;TZID=Europe/Copenhagen:20270429T063000
-DTEND;TZID=Europe/Copenhagen:20270429T070000
-SUMMARY:Løb: Løb – Skarp kalibrering (uge 35)
-DESCRIPTION:6.0 km i alt (ca. 30 min). Hovedsæt: 6x3 min @ Z4\, 2 min let 
- jog. Kort og skarpt - ikke for langt så tæt på peak-belastning andre st
- eder.
 END:VEVENT
 BEGIN:VEVENT
 UID:2027-05-01-sat_swim-4bd31448-644a-53f7-ac35-8d70efb4e787@ironman-filip
@@ -3478,7 +3410,8 @@ DESCRIPTION:7 km i et stille\, roligt tempo (Z1-Z2\, ca. 36 min). Ren grund
  træning/restitution mellem de hårdere løbepas - ingen fartleg.
 END:VEVENT
 BEGIN:VEVENT
-UID:2027-05-03-mon_strength-efdc8bfb-cdbb-5e54-ad5b-ea7fb8445acb@ironman-filip
+UID:2027-05-03-mon_strength-efdc8bfb-cdbb-5e54-ad5b-ea7fb8445acb@ironman-fi
+ lip
 DTSTAMP:20261108T221447Z
 DTSTART;TZID=Europe/Copenhagen:20270503T180000
 DTEND;TZID=Europe/Copenhagen:20270503T183500
@@ -3488,15 +3421,13 @@ DESCRIPTION:35 min. Vedligeholdelse - let belastning\, mobilitet og aktiver
 END:VEVENT
 BEGIN:VEVENT
 UID:2027-05-04-tue_bike-9bf67d57-3191-5b33-b71a-0990f34b503a@ironman-filip
-DTSTAMP:20261108T221447Z
+DTSTAMP:20261129T074432Z
 DTSTART;TZID=Europe/Copenhagen:20270504T173000
 DTEND;TZID=Europe/Copenhagen:20270504T184500
 SUMMARY:Cykel: Cykel – Race-pace kalibrering (uge 36)
 DESCRIPTION:75 min i alt. Opvarmning 15 min. Hovedsæt: 3x15 min @ race-wat
- t (op til 250 W\, højst ca. 80% af din aktuelle FTP)\, 5 min let mellem. 
- Øv race-nutrition (90 g kh/t). Kan nu køres udenfor igen (vejr tilladend
- e) - brug cykelcomputeren/RPM-sensoren til at ramme de samme watt- og kade
- ncemål som på traineren.
+ t 210-215 W (76-78 % af FTP)\, 5 min let mellem. Øv race-nutrition (90 g 
+ kulhydrat/t). Udenfor med wattmåler eller Zwift i ERG.
 END:VEVENT
 BEGIN:VEVENT
 UID:2027-05-05-wed_run-f9187fc3-c9ac-5e1e-96af-cb3b5654b2a7@ironman-filip
@@ -3509,21 +3440,6 @@ DESCRIPTION:27 km (2.3 t). Z2 med 60 min sammenhængende @ maratontempo (4:
  ning. Race-nutrition (gels/væske som på dagen).
 END:VEVENT
 BEGIN:VEVENT
-UID:2027-05-06-thu_bike-117d0210-69cc-5a05-86b0-448f185c7d5e@ironman-filip
-DTSTAMP:20261108T221447Z
-DTSTART;TZID=Europe/Copenhagen:20270506T173000
-DTEND;TZID=Europe/Copenhagen:20270506T184500
-SUMMARY:Cykel: Cykel – 250W-intervaller (2x40 min) (uge 36)
-DESCRIPTION:75 min i alt. Opvarmning 15 min stigende. Hovedsæt: 2x40 min @
-  præcis 250 W i ERG\, 4-5 min let (150 W) mellem. Resten Z2. (250 W = ca.
-  91% af din nuværende FTP på ~275 W - procenten falder\, efterhånden so
- m FTP stiger.) Formålet er at vænne krop og hoved til race-watten. Kan d
- u ikke gennemføre sidste blok\, så stop den og notér det - det er et si
- gnal om at FTP endnu ikke er fulgt med. Kan nu køres udenfor igen (vejr t
- illadende) - brug cykelcomputeren/RPM-sensoren til at ramme de samme watt-
-  og kadencemål som på traineren.
-END:VEVENT
-BEGIN:VEVENT
 UID:2027-05-06-thu_run-d7f0e30a-c438-595e-b3cd-653bf4602d13@ironman-filip
 DTSTAMP:20261108T221447Z
 DTSTART;TZID=Europe/Copenhagen:20270506T063000
@@ -3532,6 +3448,18 @@ SUMMARY:Løb: Løb – Skarp kalibrering (uge 36)
 DESCRIPTION:8.0 km i alt (ca. 40 min). Hovedsæt: 6x3 min @ Z4\, 2 min let 
  jog. Kort og skarpt - ikke for langt så tæt på peak-belastning andre st
  eder.
+END:VEVENT
+BEGIN:VEVENT
+UID:2027-05-06-thu_bike-117d0210-69cc-5a05-86b0-448f185c7d5e@ironman-filip
+DTSTAMP:20261129T074432Z
+DTSTART;TZID=Europe/Copenhagen:20270506T173000
+DTEND;TZID=Europe/Copenhagen:20270506T191000
+SUMMARY:Cykel: Cykel – Threshold 250 W (2x40 min) (uge 36)
+DESCRIPTION:100 min i alt. Opvarmning 15 min stigende. Hovedsæt: 2x40 min 
+ @ 250 W\, 5 min let (150 W) mellem. 250 W er ca. 91 % af FTP 275 W – thr
+ eshold-træning\, ikke race-watt (race-watt = 210-215 W). Er FTP steget ve
+ d testen i uge 33\, hæves watten tilsvarende. Kan køres udenfor med watt
+ måler eller på Zwift i ERG. Kadence 90-100 rpm.
 END:VEVENT
 BEGIN:VEVENT
 UID:2027-05-07-fri_swim-4b4e47e9-ea22-5b77-a311-21c667acae34@ironman-filip
@@ -3556,20 +3484,17 @@ DESCRIPTION:38 min i alt. Opvarmning 300m. Sculling-serie (front/mid/hip sc
 END:VEVENT
 BEGIN:VEVENT
 UID:2027-05-09-sun_bike-298024ef-6376-5bfb-8146-05052ae732e3@ironman-filip
-DTSTAMP:20261108T221447Z
+DTSTAMP:20261129T074432Z
 DTSTART;TZID=Europe/Copenhagen:20270509T090000
 DTEND;TZID=Europe/Copenhagen:20270509T140000
 SUMMARY:Cykel: Cykel – 5-timers generalprøve (#3) (uge 36)
-DESCRIPTION:300 min (5\,0 t). 30 min opvarmning i Z2\, derefter 3x60 min @ 
- race-watt med 10 min Z2 mellem\, resten Z2 (180-205 W). Race-watt = 250 W 
- hvis din FTP på det tidspunkt er ca. 315 W eller højere\, ellers ca. 78-
- 80% af din aktuelle FTP (med FTP 275 W i dag: ~215-220 W). Fuld race-nutri
- tion: 90 g kulhydrat/t\, væske og salt efter plan. Notér snitwatt\, NP o
- g hvordan benene føltes i sidste time. Generalprøve: race-udstyr\, race-
- tøj\, race-morgenmad - alt som på dagen. Direkte efter: 40 min brick-lø
- b (se separat pas). Kan nu køres udenfor igen (vejr tilladende) - brug cy
- kelcomputeren/RPM-sensoren til at ramme de samme watt- og kadencemål som 
- på traineren.
+DESCRIPTION:300 min (5\,0 t). 30 min Z2-opvarmning\, derefter 3x60 min @ ra
+ ce-watt 210-215 W (76-78 % af FTP fra testen i uge 33) med 10 min Z2 melle
+ m\, resten Z2 (180-205 W). Fuld race-nutrition: 90 g kulhydrat/t\, væske 
+ og salt. Notér snitwatt\, NP og hvordan benene føltes i sidste time. Gen
+ eralprøve: race-udstyr\, race-tøj og race-morgenmad – alt som på dage
+ n. Direkte efter: 40 min brick-løb (se separat pas). Udenfor med wattmål
+ er (vejr tilladende) eller Zwift i ERG\, kadence 85-95 rpm.
 END:VEVENT
 BEGIN:VEVENT
 UID:2027-05-09-sun_brick-6e4919fa-4432-58f2-8396-be4ea5492e88@ironman-filip
@@ -3592,7 +3517,8 @@ DESCRIPTION:6 km i et stille\, roligt tempo (Z1-Z2\, ca. 31 min). Ren grund
  træning/restitution mellem de hårdere løbepas - ingen fartleg.
 END:VEVENT
 BEGIN:VEVENT
-UID:2027-05-10-mon_strength-999d75ff-344c-5e8b-83fd-2de20cc982a6@ironman-filip
+UID:2027-05-10-mon_strength-999d75ff-344c-5e8b-83fd-2de20cc982a6@ironman-fi
+ lip
 DTSTAMP:20261108T221447Z
 DTSTART;TZID=Europe/Copenhagen:20270510T180000
 DTEND;TZID=Europe/Copenhagen:20270510T183500
@@ -3622,6 +3548,15 @@ DESCRIPTION:20 km (1.7 t) let Z1-Z2 med 30 min @ maratontempo (4:35-4:45/km
  ættes.
 END:VEVENT
 BEGIN:VEVENT
+UID:2027-05-13-thu_run-ab91eb72-4494-521f-8cef-ff9c5a5528ba@ironman-filip
+DTSTAMP:20261108T221447Z
+DTSTART;TZID=Europe/Copenhagen:20270513T063000
+DTEND;TZID=Europe/Copenhagen:20270513T070000
+SUMMARY:Løb: Løb – Åbner (uge 37)
+DESCRIPTION:6.0 km (ca. 30 min) let Z1-Z2 med 4-6x20s strides. Hold benene 
+ friske.
+END:VEVENT
+BEGIN:VEVENT
 UID:2027-05-13-thu_bike-5a6ebf47-6ebf-58cb-b955-080854d27642@ironman-filip
 DTSTAMP:20261108T221447Z
 DTSTART;TZID=Europe/Copenhagen:20270513T173000
@@ -3631,15 +3566,6 @@ DESCRIPTION:60 min i alt. Rolig Z2 med 3x5 min @ race-watt og 3x1 min @ Z4
  (275 W)\, lang pause mellem. Benene skal føles skarpe\, ikke trætte. Kan
   nu køres udenfor igen (vejr tilladende) - brug cykelcomputeren/RPM-senso
  ren til at ramme de samme watt- og kadencemål som på traineren.
-END:VEVENT
-BEGIN:VEVENT
-UID:2027-05-13-thu_run-ab91eb72-4494-521f-8cef-ff9c5a5528ba@ironman-filip
-DTSTAMP:20261108T221447Z
-DTSTART;TZID=Europe/Copenhagen:20270513T063000
-DTEND;TZID=Europe/Copenhagen:20270513T070000
-SUMMARY:Løb: Løb – Åbner (uge 37)
-DESCRIPTION:6.0 km (ca. 30 min) let Z1-Z2 med 4-6x20s strides. Hold benene 
- friske.
 END:VEVENT
 BEGIN:VEVENT
 UID:2027-05-15-sat_swim-fcc3dfac-3afa-57a2-be16-678b243f7c21@ironman-filip
@@ -3681,7 +3607,8 @@ DESCRIPTION:5 km i et stille\, roligt tempo (Z1-Z2\, ca. 26 min). Ren grund
  træning/restitution mellem de hårdere løbepas - ingen fartleg.
 END:VEVENT
 BEGIN:VEVENT
-UID:2027-05-17-mon_strength-7c0f8dc7-7cea-5139-b956-d81892b11ccb@ironman-filip
+UID:2027-05-17-mon_strength-7c0f8dc7-7cea-5139-b956-d81892b11ccb@ironman-fi
+ lip
 DTSTAMP:20261108T221447Z
 DTSTART;TZID=Europe/Copenhagen:20270517T180000
 DTEND;TZID=Europe/Copenhagen:20270517T183500
@@ -3711,6 +3638,15 @@ DESCRIPTION:14 km (1.2 t) let Z1-Z2 med 20 min @ maratontempo (4:35-4:45/km
  ættes.
 END:VEVENT
 BEGIN:VEVENT
+UID:2027-05-20-thu_run-053dbf95-60f2-56f7-9b98-eed952c92665@ironman-filip
+DTSTAMP:20261108T221447Z
+DTSTART;TZID=Europe/Copenhagen:20270520T063000
+DTEND;TZID=Europe/Copenhagen:20270520T065500
+SUMMARY:Løb: Løb – Åbner (uge 38)
+DESCRIPTION:5.0 km (ca. 25 min) let Z1-Z2 med 4-6x20s strides. Hold benene 
+ friske.
+END:VEVENT
+BEGIN:VEVENT
 UID:2027-05-20-thu_bike-094144af-d211-5b48-87e2-c6fd5950211d@ironman-filip
 DTSTAMP:20261108T221447Z
 DTSTART;TZID=Europe/Copenhagen:20270520T173000
@@ -3720,15 +3656,6 @@ DESCRIPTION:45 min i alt. Rolig Z2 med 3x5 min @ race-watt og 3x1 min @ Z4
  (275 W)\, lang pause mellem. Benene skal føles skarpe\, ikke trætte. Kan
   nu køres udenfor igen (vejr tilladende) - brug cykelcomputeren/RPM-senso
  ren til at ramme de samme watt- og kadencemål som på traineren.
-END:VEVENT
-BEGIN:VEVENT
-UID:2027-05-20-thu_run-053dbf95-60f2-56f7-9b98-eed952c92665@ironman-filip
-DTSTAMP:20261108T221447Z
-DTSTART;TZID=Europe/Copenhagen:20270520T063000
-DTEND;TZID=Europe/Copenhagen:20270520T065500
-SUMMARY:Løb: Løb – Åbner (uge 38)
-DESCRIPTION:5.0 km (ca. 25 min) let Z1-Z2 med 4-6x20s strides. Hold benene 
- friske.
 END:VEVENT
 BEGIN:VEVENT
 UID:2027-05-22-sat_swim-7ad2d47f-f2cc-558f-9e85-91aa60b8c6e9@ironman-filip
@@ -3770,7 +3697,8 @@ DESCRIPTION:4 km i et stille\, roligt tempo (Z1-Z2\, ca. 21 min). Ren grund
  træning/restitution mellem de hårdere løbepas - ingen fartleg.
 END:VEVENT
 BEGIN:VEVENT
-UID:2027-05-24-mon_strength-1d5e8500-c8c0-5b3e-9b47-dd41dbad60a7@ironman-filip
+UID:2027-05-24-mon_strength-1d5e8500-c8c0-5b3e-9b47-dd41dbad60a7@ironman-fi
+ lip
 DTSTAMP:20261108T221447Z
 DTSTART;TZID=Europe/Copenhagen:20270524T180000
 DTEND;TZID=Europe/Copenhagen:20270524T183500
@@ -3800,6 +3728,15 @@ DESCRIPTION:8 km (0.7 t) let Z1-Z2 med 10 min @ maratontempo (4:35-4:45/km)
  ttes.
 END:VEVENT
 BEGIN:VEVENT
+UID:2027-05-27-thu_run-6134a7f1-0e0d-5c1c-9e33-41855e3b7e77@ironman-filip
+DTSTAMP:20261108T221447Z
+DTSTART;TZID=Europe/Copenhagen:20270527T063000
+DTEND;TZID=Europe/Copenhagen:20270527T065500
+SUMMARY:Løb: Løb – Åbner (uge 39)
+DESCRIPTION:4.0 km (ca. 25 min) let Z1-Z2 med 4-6x20s strides. Hold benene 
+ friske.
+END:VEVENT
+BEGIN:VEVENT
 UID:2027-05-27-thu_bike-d3fdf3c3-4306-5961-befc-6d32b50d750b@ironman-filip
 DTSTAMP:20261108T221447Z
 DTSTART;TZID=Europe/Copenhagen:20270527T173000
@@ -3809,15 +3746,6 @@ DESCRIPTION:40 min i alt. Rolig Z2 med 3x5 min @ race-watt og 3x1 min @ Z4
  (275 W)\, lang pause mellem. Benene skal føles skarpe\, ikke trætte. Kan
   nu køres udenfor igen (vejr tilladende) - brug cykelcomputeren/RPM-senso
  ren til at ramme de samme watt- og kadencemål som på traineren.
-END:VEVENT
-BEGIN:VEVENT
-UID:2027-05-27-thu_run-6134a7f1-0e0d-5c1c-9e33-41855e3b7e77@ironman-filip
-DTSTAMP:20261108T221447Z
-DTSTART;TZID=Europe/Copenhagen:20270527T063000
-DTEND;TZID=Europe/Copenhagen:20270527T065500
-SUMMARY:Løb: Løb – Åbner (uge 39)
-DESCRIPTION:4.0 km (ca. 25 min) let Z1-Z2 med 4-6x20s strides. Hold benene 
- friske.
 END:VEVENT
 BEGIN:VEVENT
 UID:2027-05-29-sat_swim-b69b6a9c-2bfd-53eb-b8a1-277ef4410890@ironman-filip
@@ -3876,7 +3804,8 @@ SUMMARY:Løb: Løb – Åbner (uge 40)
 DESCRIPTION:30 min let Z1-Z2 med 4-6x20s strides. Hold benene friske.
 END:VEVENT
 BEGIN:VEVENT
-UID:2027-06-04-fri_travel-8a9f5230-95c8-5e1b-ab05-2831c9e4cfde@ironman-filip
+UID:2027-06-04-fri_travel-8a9f5230-95c8-5e1b-ab05-2831c9e4cfde@ironman-fili
+ p
 DTSTAMP:20261108T221447Z
 DTSTART;TZID=Europe/Copenhagen:20270604T090000
 DTEND;TZID=Europe/Copenhagen:20270604T093000
@@ -3885,7 +3814,8 @@ DESCRIPTION:Rejse til race-lokation\, tjek ind\, briefing. Ingen eller mini
  mal træning.
 END:VEVENT
 BEGIN:VEVENT
-UID:2027-06-05-sat_shakeout-098da87c-0731-584c-a5f7-0c1a6ff41918@ironman-filip
+UID:2027-06-05-sat_shakeout-098da87c-0731-584c-a5f7-0c1a6ff41918@ironman-fi
+ lip
 DTSTAMP:20261108T221447Z
 DTSTART;TZID=Europe/Copenhagen:20270605T090000
 DTEND;TZID=Europe/Copenhagen:20270605T091000
